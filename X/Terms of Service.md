@@ -4,8 +4,6 @@
 Terms of Service
 ================
 
-[Download PDF](https://cdn.sanity.io/files/kjy2lb0k/production/c84588fc8e524e14bfbc2373aff065bd643bd18c.pdf)
-
 Table of contents
 
 *   [Summary of our Terms](#summary-of-our-terms)
