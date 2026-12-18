@@ -6,7 +6,7 @@
 
 Effective: January 15, 2026
 
-[Download PDF](https://cdn.sanity.io/files/kjy2lb0k/production/730fefe0bbf2cb8305fbf5fd746e8db4945d6b57.pdf)
+[Download PDF](https://legal.x.com/assets/privacy/en/2026-01-15/x-privacy-policy-2026-09-21.pdf)
 
 Table of contents
 
