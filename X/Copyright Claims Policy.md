@@ -3,7 +3,7 @@ Copyright policy
 
 ‎\>x<‎ is committed to respecting copyright. This article explains how ‎\>x<‎ responds to copyright complaints under the Digital Millennium Copyright Act and the procedures for reporting infringement and submitting counter-notices.
 
-*   ###### What types of copyright complaints does >x< respond to?
+*   ###### What types of copyright complaints does ‎\>x<‎ respond to?
     
     ‎\>x<‎ responds to copyright complaints submitted under the Digital Millennium Copyright Act (“DMCA”) or other applicable copyright notice-and-takedown laws. For example, Section 512 of the DMCA outlines the statutory requirements necessary for formally reporting copyright infringement, as well as providing instructions on how an affected party can appeal a removal by submitting a compliant counter-notice. Similar requirements are provided under various notice-and-takedown laws.
     
