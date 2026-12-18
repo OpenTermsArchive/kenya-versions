@@ -1,10 +1,47 @@
-X Privacy Policy
-================
+1.  [Legal](https://legal.x.com/en)/
+2.  ‎\>x<‎ Privacy Policy
 
-**Effective: January 15, 2026**
+‎\>x<‎ Privacy Policy
+=====================
 
-Before you scroll, read this
-----------------------------
+Effective: January 15, 2026
+
+[Download PDF](https://cdn.sanity.io/files/kjy2lb0k/production/730fefe0bbf2cb8305fbf5fd746e8db4945d6b57.pdf)
+
+Table of contents
+
+*   [Before you scroll, read this](#before-you-scroll-read-this)
+*   [1\. Information We Collect](#1-information-we-collect)
+*   [1.1 Information you provide us](#1-1-information-you-provide-us)
+*   [1.2 Information we collect when you use ‎\>x<‎](#1-2-information-we-collect-when-you-use-x)
+*   [1.3 Information we receive from third parties](#1-3-information-we-receive-from-third-parties)
+*   [2\. How We Use Information](#2-how-we-use-information)
+*   [2.1 Operate, improve, and personalize our services](#2-1-operate-improve-and-personalize-our-services)
+*   [2.2 Foster safety and security](#2-2-foster-safety-and-security)
+*   [2.3 Measure, analyze and make our services better](#2-3-measure-analyze-and-make-our-services-better)
+*   [2.4 Communicate with you about our services](#2-4-communicate-with-you-about-our-services)
+*   [2.5 Research](#2-5-research)
+*   [3\. Sharing Information](#3-sharing-information)
+*   [3.1 When you post and share](#3-1-when-you-post-and-share)
+*   [3.2 With third parties and third-party integrations](#3-2-with-third-parties-and-third-party-integrations)
+*   [3.3 When required by law, to prevent harm, or in the public interest](#3-3-when-required-by-law-to-prevent-harm-or-in-the-public-interest)
+*   [3.4 With our affiliates](#3-4-with-our-affiliates)
+*   [3.5 As a result of a change in ownership](#3-5-as-a-result-of-a-change-in-ownership)
+*   [4\. How Long We Keep Information](#4-how-long-we-keep-information)
+*   [5\. Take Control](#5-take-control)
+*   [5.1 Access, correction, and portability](#5-1-access-correction-and-portability)
+*   [5.2 Deleting your information](#5-2-deleting-your-information)
+*   [5.3 Objecting to, restricting, or withdrawing your consent](#5-3-objecting-to-restricting-or-withdrawing-your-consent)
+*   [5.4 Authorized agent requests](#5-4-authorized-agent-requests)
+*   [6\. Your Rights And Ours](#6-your-rights-and-ours)
+*   [6.1 We have specific legal bases to use your information](#6-1-we-have-specific-legal-bases-to-use-your-information)
+*   [6.2 We move your data to make ‎\>x<‎ work for you](#6-2-we-move-your-data-to-make-x-work-for-you)
+*   [7\. ‎\>x<‎'s Audience](#7-x-s-audience)
+*   [8\. Changes To This Privacy Policy](#8-changes-to-this-privacy-policy)
+*   [9\. General](#9-general)
+*   [10\. How To Contact ‎\>x<‎](#10-how-to-contact-x)
+
+### Before you scroll, read this
 
 It’s really hard to make everyone happy with a Privacy Policy. Most people who use X want something short and easy to understand. While we wish we could fit everything you need to know into a post, our regulators ask us to meet our legal obligations by describing them all in a lot of detail.
 
@@ -12,80 +49,47 @@ With that in mind, we’ve written our Privacy Policy as simply as possible to e
 
 So if you skip reading every word of the Privacy Policy, at least know this:
 
-**X is a public platform**
+###### ‎\>x<‎ is a public platform
 
-**[Learn what’s viewable & searchable](#chapter3 "3.1 When you post and share")**
+[**Learn what’s viewable & searchable**](#chapter3)
 
-**We collect some data  
-about you**
+###### We collect some data  
+about you
 
-**[Learn what we collect & how](#chapter1 "1. Information We Collect")**
+[**Learn what we collect & how**](#chapter1)
 
-**Affiliate services may have their own policies**
+###### Affiliate services may have their own policies
 
-**[Learn about affiliates](https://help.x.com/rules-and-policies/x-services-and-corporate-affiliates "Affiliates on help.x.com")**
+[**Learn about affiliates**](https://help.x.com/rules-and-policies/x-services-and-corporate-affiliates)
 
-**We use your data to make X better**
+###### We use your data to make ‎\>x<‎ better
 
-[**Learn how we make your info work**](#chapter2 "2.1 Operate, improve, and personalize our services.")
+[**Learn how we make your info work**](#chapter2)
 
-**You can control your experience**
+###### You can control your experience
 
-**[Learn how to update your settings](https://x.com/settings/account "View your settings on x.com")**
+[**Learn how to update your settings**](https://x.com/settings/account)
 
-**If you have questions about how we use data, just ask**
+###### If you have questions about how we use data, just ask
 
-[**Learn how to contact us**](#chapter10 "How to contact X")
+[**Learn how to contact us**](#chapter10)
 
-Privacy Policy
+### 1\. Information We Collect
 
-*   [1\. Information We Collect](#chapter1)
-*   [2\. How We Use Information](#chapter2)
-*   [3\. Sharing Information](#chapter3)
-*   [4\. How Long We Keep Information](#chapter4)
-*   [5\. Take Control](#chapter5)
-*   [6\. Your Rights And Ours](#chapter6)
-*   [7\. X's Audience](#chapter7)
-*   [8\. Changes To This Privacy Policy](#chapter8)
-*   [9\. General](#chapter9)
-*   [10\. How To Contact X](#chapter10)
+The information we collect when you use X falls into three categories.
 
-Privacy Policy 
-
-*   [1\. Information We Collect](#chapter1)
-*   [2\. How We Use Information](#chapter2)
-*   [3\. Sharing Information](#chapter3)
-*   [4\. How Long We Keep Information](#chapter4)
-*   [5\. Take Control](#chapter5)
-*   [6\. Your Rights And Ours](#chapter6)
-*   [7\. X's Audience](#chapter7)
-*   [8\. Changes To This Privacy Policy](#chapter8)
-*   [9\. General](#chapter9)
-*   [10\. How To Contact X](#chapter10)
-
-1\. Information We Collect
---------------------------
-
-The information we collect when you use X falls into three categories.  
-
-**1.1 Information you provide us.**
+##### 1.1 Information you provide us
 
 To use some of our products and services you need to have an account, and to create an account, you need to provide us certain information. Likewise, if you use our paid products and services, we cannot provide them to you without getting payment information. Basically, certain information is necessary if you want to use many of our products and services.
 
 *   **Personal accounts.** If you create an account, you must provide us with some information so that we can provide our services to you. This includes a display name (for example, “Creators”); a username (for example, @XCreators); a password; an email address or phone number; a date of birth; your display language; and third-party single sign-in information (if you choose this sign-in method). You can also choose to share your location in your profile and posts, and to upload your address book to X to help find people you may know. Your profile information, which includes your display name and username, is always public, but you can use either your real name or a pseudonym. And remember, you can create multiple X accounts, for example, to express different parts of your identity, professional or otherwise. 
-    
 *   **Professional Accounts.** If you create a [Professional Account](https://business.x.com/help/account-setup/professional-accounts.html), you also need to provide us with a professional category, and may provide us with other information, including street address, contact email address, and contact phone number, all of which will always be public. 
-    
 *   **Payment information.** In order to purchase ads or other offerings provided as part of our paid products and services you will need to provide us payment information, including your credit or debit card number, card expiration date, CVV code, and billing address.
-    
 *   **Preferences.** When you set your preferences using your [settings](https://x.com/settings), we collect that information so that we can respect your preferences.
-    
 *   **Biometric information.** Based on your consent, we may collect and use your biometric information for safety, security, and identification purposes.
-    
 *   **Job applications / recommendations.** We may collect and use your personal information (such as your biographical information, employment history, educational history, employment preferences, skills and abilities, and job search activity and engagement, in addition to the information we already collect as disclosed in the “Information we collect when you use X” section of our Privacy Policy below) to recommend potential jobs to you, to share with potential employers when you apply for a job, to enable connections for professional opportunities, and to show you more relevant advertising.
-    
 
-**1.2 Information we collect when you use X.**
+##### 1.2 Information we collect when you use ‎\>x<‎
 
 When you use our services, we collect information about how you use our products and services. We use that information to provide you with products and services, to help keep X more secure and respectful for everyone, and more relevant to you.
 
@@ -97,7 +101,7 @@ When you use our services, we collect information about how you use our products
 *   If you communicate with us, such as through email, we will collect information about the communication and its content.
 *   We collect information on links you interact with across our services (including in our emails sent to you).
 
-**Purchase and payments.** To allow you to make a payment or send money using X features or services, including through an intermediary, we may receive information about your transaction such as when it was made, when a subscription is set to expire or auto-renew, and amounts paid or received.  
+**Purchase and payments.** To allow you to make a payment or send money using X features or services, including through an intermediary, we may receive information about your transaction such as when it was made, when a subscription is set to expire or auto-renew, and amounts paid or received.
 
 **Device information.** We collect information from and about the devices you use to access X, including:
 
@@ -123,20 +127,19 @@ When you use our services, we collect information about how you use our products
 
 **Interactions with our content on third-party sites.** When you view our content on third-party websites that integrate X content, such as embedded timelines or post buttons, we may receive log information that includes the web page you visited.
 
-**1.3 Information we receive from third parties.**
+##### 1.3 Information we receive from third parties
 
 When you use other online products and services, they may share information about that usage with us.**  
   
-Ad partners, developers, and publishers.** Our ad and business partners share information with us such as browser cookie IDs, X-generated identifiers, [](https://twitter.com/en/privacy#overlay-chapter2.6.1)mobile device IDs, hashed user information like email addresses, demographic or interest data, and content viewed or actions taken on a website or app. Some of our ad partners, particularly our advertisers, also enable us to collect similar information directly from their website or app by integrating our advertising technology. Information shared by ad partners and affiliates or collected by X from the websites and apps of ad partners and affiliates may be combined with the other information you share with X and that X receives, generates, or infers about you described elsewhere in this Privacy Policy.
+Ad partners, developers, and publishers.** Our ad and business partners share information with us such as browser cookie IDs, X-generated identifiers, mobile device IDs, hashed user information like email addresses, demographic or interest data, and content viewed or actions taken on a website or app. Some of our ad partners, particularly our advertisers, also enable us to collect similar information directly from their website or app by integrating our advertising technology. Information shared by ad partners and affiliates or collected by X from the websites and apps of ad partners and affiliates may be combined with the other information you share with X and that X receives, generates, or infers about you described elsewhere in this Privacy Policy.
 
 **Other third parties, account connections, and integrations.** We may receive information about you from third parties who are not our ad partners, such as other X users, developers, and partners who help us evaluate the safety and quality of content on our platform, our [corporate affiliates](https://help.x.com/rules-and-policies/x-services-and-corporate-affiliates), and other services you link to your X account. You may choose to connect your X account to your account on another service, and that other service may send us information about your account on that service.
 
-2\. How We Use Information
---------------------------
+### 2\. How We Use Information
 
-Breaking down how we use the information we collect is not simple because of the way the systems that bring our services to you work. For example, the same piece of information may be used differently for different purposes to ultimately deliver a single service. We think it’s most useful to describe the five main ways we use information and if you have questions that are not answered, you can always [contact us](https://help.x.com/forms/privacy). Here we go:  
+Breaking down how we use the information we collect is not simple because of the way the systems that bring our services to you work. For example, the same piece of information may be used differently for different purposes to ultimately deliver a single service. We think it’s most useful to describe the five main ways we use information and if you have questions that are not answered, you can always [contact us](https://help.x.com/forms/privacy). Here we go:
 
-**2.1 Operate, improve, and personalize our services.**
+##### 2.1 Operate, improve, and personalize our services
 
 We use the information we collect to provide and operate X products and services. We also use the information we collect to improve and personalize our products and services so that you have a better experience on X, including by showing you more relevant content and ads, suggesting people and topics to follow, enabling and helping you discover [affiliates](https://help.x.com/rules-and-policies/x-services-and-corporate-affiliates), third-party apps, and services. We may use the information we collect and publicly available information to help train our machine learning or artificial intelligence models for the purposes outlined in this policy.  
   
@@ -146,28 +149,27 @@ We use your contact information to help others find your account if your setting
 
 We use your information to provide our advertising and sponsored content services subject to your [settings](https://x.com/settings/account), which helps make ads on X more relevant to you. We also use this information to measure the effectiveness of ads and to help recognize your devices to serve you ads on and off of X. Some of our ad partners also enable us to collect similar information directly from their website or app by integrating our advertising technology. Information shared by ad partners and affiliates or collected by X from the websites and apps of ad partners and affiliates may be combined with the other information you share with X and that X receives, generates, or infers about you, as described elsewhere in our Privacy Policy.
 
-**2.2 Foster safety and security.**
+##### 2.2 Foster safety and security
 
 We use information we collect to provide for the safety and security of our users, our products, services, and your account. This includes verifying your identity, authenticating your account, estimating or verifying your age as may be required under law, and defending against fraud, unauthorized use, and illegal activity. We also use the information to evaluate and affect the safety and quality of content on X - this includes investigating and enforcing our policies and terms, as well as applicable law.
 
-**2.3 Measure, analyze and make our services better.**
+##### 2.3 Measure, analyze and make our services better
 
 We use the information we collect to measure and analyze the effectiveness of our products and services and to better understand how you use them in order to make them better.
 
-**2.4 Communicate with you about our services.**
+##### 2.4 Communicate with you about our services
 
 We use the information we collect to communicate with you about our products and services, including about product updates and changes to our policies and terms. If you’re open to hearing from us, we may also send you marketing messages from time to time.
 
-**2.5 Research.**
+##### 2.5 Research
 
 We use information you share with us, or that we collect to conduct research, surveys, product testing, and troubleshooting to help us operate and improve our products and services.
 
-3\. Sharing Information
------------------------
+### 3\. Sharing Information
 
-You should know the ways we share your information, why we share it, and how you can control it. There are five general ways we share your information.  
+You should know the ways we share your information, why we share it, and how you can control it. There are five general ways we share your information.
 
-**3.1 When you post and share.**
+##### 3.1 When you post and share
 
 **With the general public**. You are directing us to disclose that information as broadly as possible. X content, including your profile information (e.g., name/pseudonym, username, profile pictures), is available for viewing by the general public. The public does not need to be signed in to view some content on X. They may also find X content off of X: for example, from search query results on Internet search engines or videos downloaded and reshared elsewhere (depending on your [settings](https://help.x.com/using-x/x-videos)).  
   
@@ -178,7 +180,7 @@ You should know the ways we share your information, why we share it, and how you
 
 **With partners.** Depending on your [settings](https://x.com/settings/account), we also provide certain third parties with information to help us offer or operate our products and services. You can learn more about these partnerships in our [Help Center](https://help.x.com/safety-and-security/data-through-partnerships). You can control whether X shares your personal information with these partners by using the “Data sharing with business partners” option in your [Privacy and Safety settings](https://x.com/settings/privacy_and_safety). (This setting does not control sharing described elsewhere in this Privacy Policy, such as when we share information with our service providers, or through partnerships other than as described in this [Help Center](https://help.x.com/safety-and-security/data-through-partnerships) article.)
 
-**3.2 With third parties and third-party integrations.**
+##### 3.2 With third parties and third-party integrations
 
 **With service providers.** We may share your information with our [service providers](https://privacy.x.com/subprocessors) that perform functions and provide services on our behalf, including payment services providers who facilitate payments; service providers that host our various blogs and wikis; service providers that help us understand the use of our services; applicant tracking system providers to send and receive applicant and job data to potential employers; service providers supporting age assurance solutions; and those that provide fraud detection services. 
 
@@ -190,7 +192,7 @@ You should know the ways we share your information, why we share it, and how you
 
 **Through our APIs.** We use technology like [APIs](https://help.x.com/rules-and-policies/x-api) and embeds to make public X information available to websites, apps, and others for their use, for example, displaying posts on a news website or analyzing what people say on X. We generally make this content available in limited quantities for free and charge licensing fees for large-scale access. We have [standard terms](https://developer.x.com/developer-terms) that govern how this information can be used, and a compliance program to enforce these terms. But these individuals and companies are not affiliated with X, and their offerings may not reflect updates you make on X. For more information about how we make public data on X available to the world, visit [https://developer.x.com](https://developer.x.com/).
 
-**3.3 When required by law, to prevent harm, or in the public interest.**
+##### 3.3 When required by law, to prevent harm, or in the public interest
 
 We may preserve, use, share, or disclose your information if we believe that it is reasonably necessary to:
 
@@ -202,18 +204,17 @@ We may preserve, use, share, or disclose your information if we believe that it 
 
 We may also use different signals and your data to infer, preserve, use, share, or disclose your age and identity information in order to comply with regulatory requirements as well as for safety, security, fraud, know-your-customer, know-your-business, and identity verification, as the case may be. We may also share or disclose your age and identity information with our partners, service providers, and others for these purposes.
 
-**3.4 With our affiliates.**
+##### 3.4 With our affiliates
 
 We may share information amongst our [affiliates](https://help.x.com/rules-and-policies/x-services-and-corporate-affiliates) to provide our products and services.
 
-**3.5 As a result of a change in ownership.**
+##### 3.5 As a result of a change in ownership
 
 We may share, sell, or transfer information about you in connection with a merger, acquisition, reorganization, sale of assets, or bankruptcy. This Privacy Policy will apply to your personal information that is shared with (before and after the close of any transaction) or transferred to the new entity.
 
-4\. How Long We Keep Information
---------------------------------
+### 4\. How Long We Keep Information
 
-We keep different types of information for different periods of time, depending on how long we need to retain it in order to provide you with our products and services, to comply with our legal requirements and for safety and security reasons. For example:  
+We keep different types of information for different periods of time, depending on how long we need to retain it in order to provide you with our products and services, to comply with our legal requirements and for safety and security reasons. For example:
 
 *   We keep your profile information, such as your display name, user name, password and email address for the duration of your account. We cannot provide you with our products and services without retaining this information.
 *   We keep your usage information, such as the content you post, your interactions with other users’ content and how you interact with others on the platform for the duration of your account or until such content is removed.
@@ -232,42 +233,38 @@ We may need to keep certain information longer than our policies specify in orde
 
 Remember public content can exist elsewhere even after it is removed from X. For example, search engines and other third parties may retain copies of your posts longer, based upon their own privacy policies, even after they are deleted or expire on X. You can read more about search visibility [here](https://help.x.com/safety-and-security/remove-x-profile-from-google-search).
 
-5\. Take Control
-----------------
+### 5\. Take Control
 
-**5.1 Access, correction, and portability.**
+##### 5.1 Access, correction, and portability
 
 You can access, correct, or modify the information you provided to us by editing your profile and adjusting your account [settings](https://x.com/settings/account).
 
-*   You can learn more about the information we have collected or inferred about you in [](https://twitter.com/settings/your_twitter_data)[Your X Data](https://x.com/settings/your_twitter_data) and request access to additional information [](https://help.twitter.com/forms/privacy)[here](https://help.x.com/forms/privacy).
-    
+*   You can learn more about the information we have collected or inferred about you in [Your X Data](https://x.com/settings/your_twitter_data) and request access to additional information [here](https://help.x.com/forms/privacy).
 *   You can download a copy of your information, such as your posts, by following the instructions [here](https://help.x.com/managing-your-account/how-to-download-your-x-archive).
-    
 
-To protect your privacy and maintain security, we take steps to verify your identity before granting you access to your personal information or complying with a deletion, portability, or other related request. We may, in certain situations, reject your request for access, correction, or portability, for example, we may reject access where you are unable to verify your identity.  
+To protect your privacy and maintain security, we take steps to verify your identity before granting you access to your personal information or complying with a deletion, portability, or other related request. We may, in certain situations, reject your request for access, correction, or portability, for example, we may reject access where you are unable to verify your identity.
 
-**5.2 Deleting your information.**
+##### 5.2 Deleting your information
 
 If you follow the instructions [here](https://help.x.com/managing-your-account/how-to-deactivate-x-account), your account will be deactivated and your data will be queued for deletion. When deactivated, your X account, including your display name, username, and public profile, will no longer be viewable on X.com, X for iOS, and X for Android. For up to 30 days after deactivation it is still possible to restore your X account if it was accidentally or wrongfully deactivated.
 
-**5.3 Objecting to, restricting, or withdrawing your consent.**
+##### 5.3 Objecting to, restricting, or withdrawing your consent
 
-You can manage your privacy settings and other account features [](https://twitter.com/settings/account)[here](https://x.com/settings/account). If you change your settings it may take some time for your choices to be fully reflected throughout our systems. You may also notice changes in your X experience or limitations in your ability to access certain features depending on the settings you’ve adjusted. You may also manage additional settings when interacting with certain content and features on different parts of the platform, such as whether a [Space](https://help.x.com/using-x/spaces) is recorded, or whether [videos you upload](https://help.x.com/using-x/x-videos) are downloadable by others.  
+You can manage your privacy settings and other account features [here](https://x.com/settings/account). If you change your settings it may take some time for your choices to be fully reflected throughout our systems. You may also notice changes in your X experience or limitations in your ability to access certain features depending on the settings you’ve adjusted. You may also manage additional settings when interacting with certain content and features on different parts of the platform, such as whether a [Space](https://help.x.com/using-x/spaces) is recorded, or whether [videos you upload](https://help.x.com/using-x/x-videos) are downloadable by others.
 
-**5.4 Authorized agent requests.**
+##### 5.4 Authorized agent requests
 
 To submit a request related to access, modification, or deletion of your information, or someone else’s information if you are their authorized agent, you may also contact us as specified in the How To Contact X section of our Privacy Policy below. We may require you to provide additional information for verification.
 
-6\. Your Rights And Ours
-------------------------
+### 6\. Your Rights And Ours
 
-We provide X to people all over the world and provide many of the same privacy tools and controls to all of our users regardless of where they live. However, your experience may be slightly different than users in other countries to ensure X respects local requirements.  
+We provide X to people all over the world and provide many of the same privacy tools and controls to all of our users regardless of where they live. However, your experience may be slightly different than users in other countries to ensure X respects local requirements.
 
-**6.1 We have specific legal bases to use your information.**
+##### 6.1 We have specific legal bases to use your information
 
 X has carefully considered the legal reasons it is permitted to collect, use, share and otherwise process your information. If you want to dig in to learn more and better understand the nuances, we’d encourage you to check out [this additional information about data processing](https://help.x.com/rules-and-policies/data-processing-legal-bases). And no, we don’t sell your personal information. 
 
-**6.2 We move your data to make X work for you.**
+##### 6.2 We move your data to make ‎\>x<‎ work for you
 
 Just as you use X to seamlessly participate in global conversations with people in countries all over the world, X must move information across borders and to different countries around the world to support the safe and reliable service you depend on. For example, if you live in Europe and are having a conversation with someone in the United States, information has to move between those countries to provide that experience – it’s what you expect from us.
 
@@ -275,37 +272,28 @@ We also use data centers and cloud providers, and engage [our affiliates](https:
 
 X is a [participant](https://www.dataprivacyframework.gov/list) in the EU-US Data Privacy Framework (DPF), the Swiss-US DPF and the UK Extension to the EU-US DPF. X complies with the DPF Principles for all its processing of personal data received from the European Union, Switzerland and the UK, in reliance on the EU-US DPF, Swiss-US DPF and UK Extension to the EU-US DPF, respectively. If you have an inquiry or complaint related to our participation in the DPF, please contact us [here](https://help.x.com/forms/privacy). As part of our participation in the DPF, if you have a dispute with us about our adherence to the DPF Principles, we will seek to resolve it through our internal complaint resolution process, alternatively through the US-based independent dispute resolution body [JAMS](https://www.jamsadr.com/DPF-Dispute-Resolution), and under certain conditions, through the DPF Arbitration Process following the procedures and subject to the conditions described in [Annex 1](https://www.dataprivacyframework.gov/framework-article/ANNEX-I-introduction) to the DPF Principles. DPF participants are subject to the investigatory and enforcement powers of the US Federal Trade Commission and other authorized statutory bodies. Under certain circumstances, participants may be liable for the transfer of personal data from the EU, Switzerland and the UK to third parties outside the EU, Switzerland and the UK. Learn more about the EU-US DPF, the Swiss-US DPF and the UK Extension to the EU-US DPF [here](https://www.dataprivacyframework.gov/s/).
 
-7\. X's Audience
-----------------
+### 7\. ‎\>x<‎'s Audience
 
-Our services are not directed to children, and you may not use our services if you are under the age of 13. You must also be old enough to consent to the processing of your personal data in your country (in some countries we may allow your [parent or guardian to do so on your behalf](https://help.x.com/using-x/parental-consent)). We do not knowingly collect personal information from children under 13. If you become aware that your child has provided us with personal information without your consent, please contact us [here](https://help.x.com/forms/privacy). If we become aware that a child under 13 has provided us with personal information, we take steps to remove such information and terminate the child’s account. You can find additional resources for parents and teens [here](https://help.x.com/rules-and-policies/uk-information-for-parents-and-minor-users).  
+### 8\. Changes To This Privacy Policy
 
-Our services are not directed to children, and you may not use our services if you are under the age of 13. You must also be old enough to consent to the processing of your personal data in your country (in some countries we may allow your [parent or guardian to do so on your behalf](https://help.x.com/using-x/parental-consent)). We do not knowingly collect personal information from children under 13. If you become aware that your child has provided us with personal information without your consent, please contact us [here](https://help.x.com/forms/privacy). If we become aware that a child under 13 has provided us with personal information, we take steps to remove such information and terminate the child’s account. You can find additional resources for parents and teens [here](https://help.x.com/rules-and-policies/information-for-parents-and-minor-users).  
-
-8\. Changes To This Privacy Policy
-----------------------------------
-
-The most current version of this Privacy Policy governs our processing of your personal data and we may revise this Privacy Policy from time to time as needed.  
+The most current version of this Privacy Policy governs our processing of your personal data and we may revise this Privacy Policy from time to time as needed.
 
 If we do revise this Privacy Policy and make changes that are determined by us to be material, we will provide you notice and an opportunity to review the revised Privacy Policy before you continue to use X.
 
-9\. General
------------
+### 9\. General
 
-The X Privacy Policy is written in English but is made available in multiple languages through translations. X strives to make the translations as accurate as possible to the original English version. However, in case of any discrepancies or inconsistencies, the English language version of the X Privacy Policy shall take precedence. You acknowledge that English shall be the language of reference for interpreting and constructing the terms of the X Privacy Policy.   
+The X Privacy Policy is written in English but is made available in multiple languages through translations. X strives to make the translations as accurate as possible to the original English version. However, in case of any discrepancies or inconsistencies, the English language version of the X Privacy Policy shall take precedence. You acknowledge that English shall be the language of reference for interpreting and constructing the terms of the X Privacy Policy. 
 
-10\. How To Contact X
----------------------
+### 10\. How To Contact ‎\>x<‎
 
-We want to hear from you if you have thoughts or questions about this Privacy Policy. You can contact us via our [Privacy Policy Inquiries](https://help.x.com/forms/privacy) page or by writing to us at the appropriate address below. Information about our handling of California Consumer Privacy Act (CCPA) requests is available [here](https://privacy.x.com/en/ccpa). Information about our handling of “Consumer Health Data” and associated requests as defined under Washington State’s My Health My Data Act and other similar state laws is available [here](https://privacy.x.com/for-our-users/x-consumer-health-data-policy). For Oregon residents, more information about our handling of personal information described in this Privacy Policy and associated requests and appeals under Oregon’s Consumer Privacy Act (OCPA) is available [here](https://privacy.x.com/for-our-users/ocpa).  
+We want to hear from you if you have thoughts or questions about this Privacy Policy. You can contact us via our [Privacy Policy Inquiries](https://help.x.com/forms/privacy) page or by writing to us at the appropriate address below. Information about our handling of California Consumer Privacy Act (CCPA) requests is available [here](https://privacy.x.com/en/ccpa). Information about our handling of “Consumer Health Data” and associated requests as defined under Washington State’s My Health My Data Act and other similar state laws is available [here](https://privacy.x.com/for-our-users/x-consumer-health-data-policy). For Oregon residents, more information about our handling of personal information described in this Privacy Policy and associated requests and appeals under Oregon’s Consumer Privacy Act (OCPA) is available [here](https://privacy.x.com/for-our-users/ocpa).
 
 If you live in the United States or any other country outside of the European Union, EFTA States, or the United Kingdom, the data controller responsible for your personal data is X Corp., with an address of:
 
 **X Corp.  
 Attn: Privacy Policy Inquiry  
 800 W Cesar Chavez St.  
-Austin, TX 78701  
-**
+Austin, TX 78701**
 
 If you live in the European Union, EFTA States, or the United Kingdom, the data controller responsible for your personal data is X Internet Unlimited Company, with an address of:
 
@@ -314,8 +302,8 @@ Attn: Data Protection Officer
 One Cumberland Place, Fenian Street  
 Dublin 2, D02 AX07 IRELAND**
 
-If you live in Switzerland, you can also contact our appointed representative at the following address:  
-  
+If you live in Switzerland, you can also contact our appointed representative at the following address:
+
 **X Switzerland GmbH  
 Attn: Data Protection Officer  
 c/o Wasag Treuhand AG  
@@ -323,12 +311,103 @@ Normannenstrasse 8
 Postfach 783  
 3018 Bern, SWITZERLAND**
 
-  
 If you wish to raise a concern about our [data processing practices](https://help.x.com/rules-and-policies/data-processing-legal-bases), you have the right to do so with your local supervisory authority. If you live in the European Union, you may contact X Internet Unlimited Company’s lead supervisory authority, the Irish Data Protection Commission, using the [contact details](https://www.dataprotection.ie/contact/how-contact-us) listed on their website.
 
 **Effective:** January 15, 2026
 
 [View previous policies](https://x.com/privacy/previous)
+
+### Take control of your privacyAdjust your settings
+
+[Settings](https://twitter.com/settings/privacy_and_safety)
+
+*   [Before you scroll, read this](#before-you-scroll-read-this)
+*   [1\. Information We Collect](#1-information-we-collect)
+*   [1.1 Information you provide us](#1-1-information-you-provide-us)
+*   [1.2 Information we collect when you use ‎\>x<‎](#1-2-information-we-collect-when-you-use-x)
+*   [1.3 Information we receive from third parties](#1-3-information-we-receive-from-third-parties)
+*   [2\. How We Use Information](#2-how-we-use-information)
+*   [2.1 Operate, improve, and personalize our services](#2-1-operate-improve-and-personalize-our-services)
+*   [2.2 Foster safety and security](#2-2-foster-safety-and-security)
+*   [2.3 Measure, analyze and make our services better](#2-3-measure-analyze-and-make-our-services-better)
+*   [2.4 Communicate with you about our services](#2-4-communicate-with-you-about-our-services)
+*   [2.5 Research](#2-5-research)
+*   [3\. Sharing Information](#3-sharing-information)
+*   [3.1 When you post and share](#3-1-when-you-post-and-share)
+*   [3.2 With third parties and third-party integrations](#3-2-with-third-parties-and-third-party-integrations)
+*   [3.3 When required by law, to prevent harm, or in the public interest](#3-3-when-required-by-law-to-prevent-harm-or-in-the-public-interest)
+*   [3.4 With our affiliates](#3-4-with-our-affiliates)
+*   [3.5 As a result of a change in ownership](#3-5-as-a-result-of-a-change-in-ownership)
+*   [4\. How Long We Keep Information](#4-how-long-we-keep-information)
+*   [5\. Take Control](#5-take-control)
+*   [5.1 Access, correction, and portability](#5-1-access-correction-and-portability)
+*   [5.2 Deleting your information](#5-2-deleting-your-information)
+*   [5.3 Objecting to, restricting, or withdrawing your consent](#5-3-objecting-to-restricting-or-withdrawing-your-consent)
+*   [5.4 Authorized agent requests](#5-4-authorized-agent-requests)
+*   [6\. Your Rights And Ours](#6-your-rights-and-ours)
+*   [6.1 We have specific legal bases to use your information](#6-1-we-have-specific-legal-bases-to-use-your-information)
+*   [6.2 We move your data to make ‎\>x<‎ work for you](#6-2-we-move-your-data-to-make-x-work-for-you)
+*   [7\. ‎\>x<‎'s Audience](#7-x-s-audience)
+*   [8\. Changes To This Privacy Policy](#8-changes-to-this-privacy-policy)
+*   [9\. General](#9-general)
+*   [10\. How To Contact ‎\>x<‎](#10-how-to-contact-x)
+
+© 2026 ‎\>x<‎ Corp.
+
+Your privacy choices
+
+Theme
+
+English
+
+###### ‎\>x<‎ Platform
+
+*   [‎\>x<‎.com](https://x.com/)
+*   [Status](https://docs.x.com/status)
+*   [Accessibility](https://help.x.com/resources/accessibility)
+*   [Embed a post](https://publish.x.com/)
+*   [Privacy center](https://privacy.x.com/)
+*   [Transparency center](https://transparency.x.com/)
+*   [Download the ‎\>x<‎ app](https://x.com/download)
+*   [Try Grok.com](https://grok.com/)
+
+###### ‎\>x<‎ Corp
+
+*   [About the company](https://about.x.com/)
+*   [Company news](https://blog.x.com/)
+*   [Brand toolkit](https://about.x.com/en/who-we-are/brand-toolkit)
+*   [Jobs and internships](https://careers.x.com/)
+*   [Investors](https://investor.x.com/)
+
+###### Help
+
+*   [Help Center](https://help.x.com/en/business-and-advertising)
+*   [Using ‎\>x<‎](https://help.x.com/using-x)
+*   [Managing your account](https://help.x.com/managing-your-account)
+*   [Rules and policies](https://help.x.com/rules-and-policies)
+*   [Contact us](https://help.x.com/forms)
+
+###### Developer resources
+
+*   [Developer home](https://developer.x.com/)
+*   [Documentation](https://docs.x.com/)
+*   [Forums](https://devcommunity.x.com/)
+*   [Communities](https://developer.x.com/en/community)
+*   [Engineering blog](https://blog.x.com/engineering)
+*   [Developer terms](https://developer.x.com/en/developer-terms)
+
+###### Business resources
+
+*   [Advertise](https://ads.x.com/)
+*   [‎\>x<‎ for business](https://business.x.com/)
+*   [Resources and guides](https://business.x.com/resources)
+*   [1-833-GET-XADS](tel:+18334389237)
+
+###### Legal
+
+*   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
+*   [Privacy](https://x.com/privacy)
+*   [Terms and conditions](https://x.com/tos)
 
 - - -
 
