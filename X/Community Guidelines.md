@@ -2614,7 +2614,7 @@ _More benefits to come:_
     *   The account must have been active in the past 30 days
     *   The account must be in compliance with the ‎\>x<‎ Terms of Service.
     
-*   ###### What data does >x< collect?
+*   ###### What data does ‎\>x<‎ collect?
     
     For users that complete the ID verification flow, we collect an image of the ID and the selfie, which include face data and data extracted from the ID.
     
@@ -2622,7 +2622,7 @@ _More benefits to come:_
     
     Persona delete images of the IDs, selfies and data extracted from the ID after 30 days. This helps ‎\>x<‎ provide you an opportunity to appeal a verification decision and for ‎\>x<‎ to review your appeal. For creators, Stripe will retain the data as long as the user remains a creator.
     
-*   ###### Does >x< retain this data or share it with any third parties?
+*   ###### Does ‎\>x<‎ retain this data or share it with any third parties?
     
     ‎\>x<‎ does not directly retain this data in connection with the User Experience Enhancement and the Safety and Security Purposes noted above. ‎\>x<‎ will retain full name, address, when possible, and a hash of the document ID number in connection with the Creator Subscription and Ads Revenue Share identity verification process. We share face data and data extracted from the ID with our third party processors who process and store the data as detailed above.
     
