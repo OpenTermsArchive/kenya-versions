@@ -30,8 +30,8 @@ Memorialised profiles are a place for friends and family to gather and share mem
 
 *   The word **Remembering** will be shown next to the person's name on their profile.
 *   Depending on the privacy settings of the profile, friends can share memories on the memorialised timeline.
-*   Content the person shared (e.g. photos, posts) stays on Facebook and is visible on Facebook to the audience that it was shared with.
-*   Memorialised profiles don't appear in suggestions for people you may know, ads or birthday reminders.
+*   Content that the person shared (e.g. photos, posts) stays on Facebook and is visible on Facebook to the audience that it was shared with.
+*   Memorialised profiles don't appear in suggestions for People you may know, ads or birthday reminders.
 *   No one can log in to the account of a memorialised profile.
 *   Memorialised profiles that don't have a legacy contact can't be changed.
 *   Pages with a sole admin whose profile was memorialised will be removed from Facebook if we receive a valid memorialisation request.
@@ -72,7 +72,7 @@ Manage your memorialisation preference in Accounts Centre
 ---------------------------------------------------------
 
 1.  From your main profile, click your profile photo in the top right of Facebook.
-2.  Select **Settings & privacy**, then click **Settings**.
+2.  Select **Settings and privacy**, then click **Settings**.
 3.  Click **Accounts Centre**, then click **Profiles and personal details**.
     
 4.  Click **Account ownership and control**, then click **Memorialisation** and select your account.
@@ -85,7 +85,7 @@ Request that your account be deleted
 ------------------------------------
 
 1.  From your main profile, click your profile photo in the top right of Facebook.
-2.  Select **Settings & privacy**, then click **Settings**.
+2.  Select **Settings and privacy**, then click **Settings**.
 3.  Click **Accounts Centre**, then click **Personal details**.
 4.  Click **Account ownership and control**, then click **Memorialisation** and select your profile.
 5.  Click **Delete after death**, then click **Next** to confirm.
