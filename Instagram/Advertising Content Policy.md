@@ -3548,11 +3548,7 @@ To help prevent discrimination, our Discriminatory Practices advertising policy 
 
 Watch a video to learn tips to fix ads rejected due to this policy:
 
-Play
-
 \-3:33
-
-Enter fullscreen
 
 Something went wrong
 
