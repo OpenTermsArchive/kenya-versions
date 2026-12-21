@@ -803,11 +803,11 @@ Afterwards, a prompt will appear to let you know that you cannot use the account
 **Desktop/Browser:**
 --------------------
 
-![Screen_Shot_2022-08-01_at_9.40.27_AM.png](/hc/article_attachments/35064550313239)
+![Screen\_Shot\_2022-08-01\_at\_9.40.27\_AM.png](/hc/article_attachments/35064550313239)
 
 **Mobile:**
 -----------
 
-![IMG_1372.jpeg](/hc/article_attachments/35064558269079)
+![IMG\_1372.jpeg](/hc/article_attachments/35064558269079)
 
 Disabling your account will let you come back to Discord whenever you’d like. Whenever you’d like to come back to Discord, your servers, friends, and more will be there waiting for you.
