@@ -454,7 +454,7 @@ Additionally, LinkedIn provides an [API program](https://learn.microsoft.com/en-
 
 *   LinkedIn will only provide your own personal data and not that of other members. 
     *   Beginning December 20, 2026, we will update the connections export to ensure you continue to have access to your own data while also improving the privacy protections of your connections. This means you will no longer receive the email address, current company, and title of the members you are connected with in your data downloads. You will still be able to download information about your connections, including their name, LinkedIn profile URL, and the date you connected with them. As part of your LinkedIn product experience, you will still have access to the information your connections choose to share with you. 
-    *   Until December 20, 2026, your connections' privacy settings will continue to determine whether their email addresses are included in your connections export.
+    *   **Note:** Until connection's email availability is deprecated, your connections' privacy settings will continue to determine whether their email addresses are included in your connections export.
 *   You should only download your data from a personal computer and not a public computer.
 *   This feature is currently not available on mobile.
 *   You will only receive the categories of data that are applicable to your account and activities on LinkedIn. For example, if you don't have certifications listed on your profile, you won't receive a Certifications file.
@@ -516,7 +516,7 @@ Available within 48 hours
 | AI-powered conversations | Contains information relating to your conversations with some of LinkedIn's AI-powered chat and voice experiences, including AI-powered onboarding conversations, insights on jobs, and writing assistant. |
 | Calendar | Contains the calendar source, owner, and last sync date of the member's calendar. |
 | Comments | Contains comments a member has made to posts, articles, shares, and collaborative articles. This includes the date and URL. |
-| Connections | Contains the first and last name, public profile URL, email address, company, position, and connection date for all 1st degree connections. An email address for the connection will be included only when authorized by the connection in their privacy settings. |
+| Connections | Contains the first and last name, public profile URL and connection date for all 1st degree connections. |
 | Contacts | Contacts imported on LinkedIn, including name, phone numbers, and email addresses. |
 | Email Addresses | History of email addresses associated with the member's account, past, or present. |
 | Groups | LinkedIn groups that the member is a part of. |
@@ -541,7 +541,7 @@ Available within 48 hours
 | Topical Profile Inference | Inferences LinkedIn has made, based on data the member added to their profile, about presence in their industry and potential knowledge on topics of professional interest. To learn more about inferences, see [Inferences we make about you](https://www.linkedin.com/help/linkedin/answer/a1337820). You can request additional details through [this form](https://www.linkedin.com/help/linkedin/ask/TS-DCR). |
 | Volunteering | Contains volunteering experience. This includes an organization's name, role, cause, start and end date, and description. |
 | Votes | Contains information related to polls members have created and voted on. Information includes the member's voting date, URL of the poll voted on, and voting selection. |
-| Other | If you would like access to data that's not included in the data files described above, you may complete [LinkedIn's Data Access Request  Form](https://www.linkedin.com/help/linkedin/ask/TS-DCR). Completed forms will automatically be sent to us for review, but note that it may take several days to receive a response. |
+| Other | If you would like access to data that's not included in the data files described above, you may complete [LinkedIn's Data Access Request Form](https://www.linkedin.com/help/linkedin/ask/TS-DCR). Completed forms will automatically be sent to us for review, but note that it may take several days to receive a response. |
 
 **Additional Information:**
 
@@ -550,6 +550,11 @@ Available within 48 hours
 *   In addition to downloading your data, under the California Consumer Privacy Act, you also can request that we disclose how we’ve collected, used, and shared your personal information since January 1, 2022.
     
 *   To see information about your Microsoft personal account, please visit the [Microsoft Privacy Dashboard](https://account.microsoft.com/account/privacy).
+    
+
+**Learn more**
+
+*   [View contact information of a connection](https://www.linkedin.com/help/linkedin/answer/a543988)
 
 - - -
 
