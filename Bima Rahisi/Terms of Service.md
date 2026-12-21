@@ -122,5 +122,5 @@ Any dispute or claim arising out of or in connection with the Website shall be g
 
 P O Box 30153-00100  
 Nairobi-Kenya  
-Tel: [+254 7030 65065](tel:+254 7030 65065)  
+Tel: [+254 7030 65065](<tel:+254 7030 65065>)  
 Email: [info@bimarahisi.com](mailto:info@bimarahisi.com)
