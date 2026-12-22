@@ -7,14 +7,14 @@ Terms of Service
 Table of contents
 
 *   [Summary of our Terms](#summary-of-our-terms)
-*   [‎\>x<‎ Terms of Service](#x-terms-of-service)
+*   [‎\>x<‎‎ Terms of Service](#x-terms-of-service)
 *   [1\. Who May Use the Services](#1-who-may-use-the-services)
 *   [2\. Privacy](#2-privacy)
 *   [3\. Content on the Services](#3-content-on-the-services)
 *   [4\. Using the Services](#4-using-the-services)
 *   [5\. Disclaimers and Limitations of Liability](#5-disclaimers-and-limitations-of-liability)
 *   [6\. General](#6-general)
-*   [‎\>x<‎ Terms of Service](#x-terms-of-service-2)
+*   [‎\>x<‎‎ Terms of Service](#x-terms-of-service-2)
 *   [1\. Who May Use the Services](#1-who-may-use-the-services-2)
 *   [2\. Privacy](#2-privacy-2)
 *   [3\. Content on the Services](#3-content-on-the-services-2)
@@ -22,14 +22,14 @@ Table of contents
 *   [5\. Limitations of Liability](#5-limitations-of-liability)
 *   [6\. General](#6-general-2)
 *   [Summary of our Terms](#summary-of-our-terms-2)
-*   [‎\>x<‎ Terms of Service](#x-terms-of-service-3)
+*   [‎\>x<‎‎ Terms of Service](#x-terms-of-service-3)
 *   [1\. Who May Use the Services](#1-who-may-use-the-services-3)
 *   [2\. Privacy](#2-privacy-3)
 *   [3\. Content on the Services](#3-content-on-the-services-3)
 *   [4\. Using the Services](#4-using-the-services-3)
 *   [5\. Disclaimers and Limitations of Liability](#5-disclaimers-and-limitations-of-liability-2)
 *   [6\. General](#6-general-3)
-*   [‎\>x<‎ Terms of Service](#x-terms-of-service-4)
+*   [‎\>x<‎‎ Terms of Service](#x-terms-of-service-4)
 *   [1\. Who May Use the Services](#1-who-may-use-the-services-4)
 *   [2\. Privacy](#2-privacy-4)
 *   [3\. Content on the Services](#3-content-on-the-services-4)
@@ -61,7 +61,7 @@ Please also note that these Terms incorporate our Privacy Policy ([https://x.com
 
 **If you live in the European Union, EFTA States, or the United Kingdom,** the X User Agreement comprises these [Terms of Service](https://x.com/tos#intlTerms), our [Privacy Policy](https://x.com/privacy), our [Rules and Policies](https://help.x.com/rules-and-policies), and all incorporated policies.
 
-### ‎\>x<‎ Terms of Service
+### ‎\>x<‎‎ Terms of Service
 
 ###### **If you live outside the European Union, EFTA States, or the United Kingdom, including if you live in the United States**
 
@@ -192,7 +192,7 @@ If you have any questions about these Terms, please contact [us](https://help.x.
 
 [Archive of Previous Terms](https://x.com/tos/previous)
 
-### ‎\>x<‎ Terms of Service
+### ‎\>x<‎‎ Terms of Service
 
 ###### **If you live in the European Union, EFTA States, or the United Kingdom**
 
@@ -329,7 +329,7 @@ Please also note that these Terms incorporate our Privacy Policy ([https://x.com
 
 **If you live in the European Union, EFTA States, or the United Kingdom,** the X User Agreement comprises these [Terms of Service](https://x.com/tos#intlTerms-version23), our [Privacy Policy](https://x.com/privacy), our [Rules and Policies](https://help.x.com/rules-and-policies), and all incorporated policies.
 
-### ‎\>x<‎ Terms of Service
+### ‎\>x<‎‎ Terms of Service
 
 ###### **If you live outside the European Union, EFTA States, or the United Kingdom, including if you live in the United States**
 
@@ -454,7 +454,7 @@ If you have any questions about these Terms, please contact [us](https://help.x.
 
 [Archive of Previous Terms](https://x.com/tos/previous)
 
-### ‎\>x<‎ Terms of Service
+### ‎\>x<‎‎ Terms of Service
 
 ###### **If you live in the European Union, EFTA States, or the United Kingdom**
 
@@ -564,14 +564,14 @@ If you have any questions about these Terms, please contact [us](https://help.x.
 [Archive of Previous Terms](https://x.com/tos/previous)
 
 *   [Summary of our Terms](#summary-of-our-terms)
-*   [‎\>x<‎ Terms of Service](#x-terms-of-service)
+*   [‎\>x<‎‎ Terms of Service](#x-terms-of-service)
 *   [1\. Who May Use the Services](#1-who-may-use-the-services)
 *   [2\. Privacy](#2-privacy)
 *   [3\. Content on the Services](#3-content-on-the-services)
 *   [4\. Using the Services](#4-using-the-services)
 *   [5\. Disclaimers and Limitations of Liability](#5-disclaimers-and-limitations-of-liability)
 *   [6\. General](#6-general)
-*   [‎\>x<‎ Terms of Service](#x-terms-of-service-2)
+*   [‎\>x<‎‎ Terms of Service](#x-terms-of-service-2)
 *   [1\. Who May Use the Services](#1-who-may-use-the-services-2)
 *   [2\. Privacy](#2-privacy-2)
 *   [3\. Content on the Services](#3-content-on-the-services-2)
@@ -579,14 +579,14 @@ If you have any questions about these Terms, please contact [us](https://help.x.
 *   [5\. Limitations of Liability](#5-limitations-of-liability)
 *   [6\. General](#6-general-2)
 *   [Summary of our Terms](#summary-of-our-terms-2)
-*   [‎\>x<‎ Terms of Service](#x-terms-of-service-3)
+*   [‎\>x<‎‎ Terms of Service](#x-terms-of-service-3)
 *   [1\. Who May Use the Services](#1-who-may-use-the-services-3)
 *   [2\. Privacy](#2-privacy-3)
 *   [3\. Content on the Services](#3-content-on-the-services-3)
 *   [4\. Using the Services](#4-using-the-services-3)
 *   [5\. Disclaimers and Limitations of Liability](#5-disclaimers-and-limitations-of-liability-2)
 *   [6\. General](#6-general-3)
-*   [‎\>x<‎ Terms of Service](#x-terms-of-service-4)
+*   [‎\>x<‎‎ Terms of Service](#x-terms-of-service-4)
 *   [1\. Who May Use the Services](#1-who-may-use-the-services-4)
 *   [2\. Privacy](#2-privacy-4)
 *   [3\. Content on the Services](#3-content-on-the-services-4)
@@ -594,7 +594,7 @@ If you have any questions about these Terms, please contact [us](https://help.x.
 *   [5\. Limitations of Liability](#5-limitations-of-liability-2)
 *   [6\. General](#6-general-4)
 
-© 2026 ‎\>x<‎ Corp.
+© 2026 ‎\>x<‎‎ Corp.
 
 Your privacy choices
 
@@ -602,18 +602,18 @@ Theme
 
 English
 
-###### ‎\>x<‎ Platform
+###### ‎\>x<‎‎ Platform
 
-*   [‎\>x<‎.com](https://x.com/)
+*   [‎\>x<‎‎.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
 *   [Accessibility](https://help.x.com/resources/accessibility)
 *   [Embed a post](https://publish.x.com/)
 *   [Privacy center](https://privacy.x.com/)
 *   [Transparency center](https://transparency.x.com/)
-*   [Download the ‎\>x<‎ app](https://x.com/download)
+*   [Download the ‎\>x<‎‎ app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-###### ‎\>x<‎ Corp
+###### ‎\>x<‎‎ Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -624,7 +624,7 @@ English
 ###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
-*   [Using ‎\>x<‎](https://help.x.com/using-x)
+*   [Using ‎\>x<‎‎](https://help.x.com/using-x)
 *   [Managing your account](https://help.x.com/managing-your-account)
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
@@ -641,7 +641,7 @@ English
 ###### Business resources
 
 *   [Advertise](https://ads.x.com/)
-*   [‎\>x<‎ for business](https://business.x.com/)
+*   [‎\>x<‎‎ for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
