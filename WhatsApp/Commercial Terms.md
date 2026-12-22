@@ -298,7 +298,7 @@ Ireland
 WhatsApp Business Messaging Policy
 ==================================
 
-Last updated: September 23, 2026
+Last updated: January 1, 2026
 
 #### Table of Contents
 
@@ -405,7 +405,6 @@ Online Gambling and Gaming – Allowed Countries
 
 WhatsApp Business messaging that promotes online gambling and gaming must comply with all applicable local laws, required or established industry codes, guidelines, licenses and must comply with age and country requirements consistent with applicable local laws. Messaging may not be sent to people under 18 years of age.
 
-*   Australia
 *   Japan
 *   Colombia
 *   Mexico
@@ -594,7 +593,7 @@ WhatsApp Business messaging that promotes alcohol must comply with all applicabl
 
 To message users to promote online gambling and gaming (a subset of real money gambling and gaming), organizations will need to:
 
-*   Request permission from Meta Platforms, Inc. using this [**application form**](https://www.facebook.com/help/contact/1162151368428352). Note that businesses can only apply to message people in certain countries.
+*   Request permission from Meta Platforms, Inc. using this [**application form**](https://business.facebook.com/latest/settings/authorizations_verifications). Note that businesses can only apply to message people in certain countries.
 *   Provide evidence that the online gambling and gaming activities are appropriately licensed by a regulator, or otherwise established as lawful in the countries listed in Section 5 that the business wants to send messages to.
 
 We define online gambling and gaming as any product or service where anything of monetary value is included as part of entry or prize. Monetary value includes, but is not limited to, cash or digital currencies like Bitcoin.
