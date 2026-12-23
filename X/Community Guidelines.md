@@ -1,7 +1,7 @@
-The ‎\>x<‎ Rules
-================
+The ‎\>x<‎‎ Rules
+=================
 
-‎\>x<‎'s purpose is to serve the public conversation. Violence, harassment and other similar types of behavior discourage people from expressing themselves, and ultimately diminish the value of global public conversation. Our rules are to ensure all people can participate in the public conversation freely and safely.
+‎\>x<‎‎'s purpose is to serve the public conversation. Violence, harassment and other similar types of behavior discourage people from expressing themselves, and ultimately diminish the value of global public conversation. Our rules are to ensure all people can participate in the public conversation freely and safely.
 
 ##### Safety
 
@@ -27,13 +27,13 @@ The ‎\>x<‎ Rules
 
 **Violent & Hateful Entities:** You can’t affiliate with or promote the activities of violent and hateful entities. [Learn more](https://help.x.com/rules-and-policies/violent-entities.html).
 
-**Authenticity:** You may not engage in inauthentic activity that undermines the integrity of ‎\>x<‎. [Learn more](https://help.x.com/en/rules-and-policies/authenticity.html).
+**Authenticity:** You may not engage in inauthentic activity that undermines the integrity of ‎\>x<‎‎. [Learn more](https://help.x.com/en/rules-and-policies/authenticity.html).
 
-*   **Platform Manipulation and Spam:** You may not use ‎\>x<‎’s services in a manner intended to artificially amplify or suppress information or engage in behavior that manipulates or disrupts people’s experience on ‎\>x<‎.
-*   **Civic Integrity:** You may not use ‎\>x<‎’s services for the purpose of manipulating or interfering in elections or other civic processes. This includes posting or sharing content that may suppress participation or mislead people about when, where, or how to participate in a civic process.
-*   **Misleading and Deceptive Identities:** You may not impersonate individuals, groups, or organizations to mislead, confuse, or deceive others, nor use a fake identity in a manner that disrupts the experience of others on ‎\>x<‎.
+*   **Platform Manipulation and Spam:** You may not use ‎\>x<‎‎’s services in a manner intended to artificially amplify or suppress information or engage in behavior that manipulates or disrupts people’s experience on ‎\>x<‎‎.
+*   **Civic Integrity:** You may not use ‎\>x<‎‎’s services for the purpose of manipulating or interfering in elections or other civic processes. This includes posting or sharing content that may suppress participation or mislead people about when, where, or how to participate in a civic process.
+*   **Misleading and Deceptive Identities:** You may not impersonate individuals, groups, or organizations to mislead, confuse, or deceive others, nor use a fake identity in a manner that disrupts the experience of others on ‎\>x<‎‎.
 *   **Synthetic and Manipulated Media:** You may not deceptively share synthetic or manipulated media that are likely to cause harm. In addition, we may label posts containing synthetic and manipulated media to help people understand their authenticity and to provide additional context.
-*   **Account Compromise:** You may not use or attempt to use credentials, passwords, tokens, keys, cookies or other data to log into or otherwise access, add, delete or modify the private information or account features of any ‎\>x<‎ account other than your own (or those you have been directly authorized to do so via ‎\>x<‎’s Teams authorization, OAuth authorization or similar mechanism).
+*   **Account Compromise:** You may not use or attempt to use credentials, passwords, tokens, keys, cookies or other data to log into or otherwise access, add, delete or modify the private information or account features of any ‎\>x<‎‎ account other than your own (or those you have been directly authorized to do so via ‎\>x<‎‎’s Teams authorization, OAuth authorization or similar mechanism).
 
 **Copyright and Trademark:** You may not violate others’ intellectual property rights, including copyright and trademark. Learn more about our [trademark policy](https://help.x.com/en/rules-and-policies/x-trademark-policy) and [copyright policy](https://help.x.com/en/rules-and-policies/copyright-policy.html).
 
@@ -48,7 +48,7 @@ Learn more about [our approach to enforcement](https://help.x.com/en/rules-and-p
 Violent Content Policy
 ======================
 
-‎\>x<‎ allows graphic media with warnings, but prohibits violent speech that threatens, incites, glorifies, or expresses desire for harm. Highly visible areas like profiles and live video have stricter restrictions.
+‎\>x<‎‎ allows graphic media with warnings, but prohibits violent speech that threatens, incites, glorifies, or expresses desire for harm. Highly visible areas like profiles and live video have stricter restrictions.
 
 ##### Violent Content
 
@@ -56,7 +56,7 @@ Violent Content Policy
 
 You may share graphic media if it is properly labeled, not prominently displayed and is not excessively gory or depicting sexual violence, but explicitly threatening, inciting, glorifying, or expressing desire for violence is not allowed.
 
-‎\>x<‎ is a place where people can express themselves, show and learn about what’s happening, and debate global issues, often sharing images and videos as part of the conversation. However, healthy conversations can’t thrive when Violent Speech is used to deliver a message, and not every participant wishes to be exposed to Violent Media. As a result, we may remove or reduce the visibility of Violent Content to ensure the safety of our users and prevent the normalization or glorification of violent actions. We also do not allow sharing Violent Content in highly visible places such as profile photos, banners or bio.
+‎\>x<‎‎ is a place where people can express themselves, show and learn about what’s happening, and debate global issues, often sharing images and videos as part of the conversation. However, healthy conversations can’t thrive when Violent Speech is used to deliver a message, and not every participant wishes to be exposed to Violent Media. As a result, we may remove or reduce the visibility of Violent Content to ensure the safety of our users and prevent the normalization or glorification of violent actions. We also do not allow sharing Violent Content in highly visible places such as profile photos, banners or bio.
 
 ##### How we define Violent Content
 
@@ -73,11 +73,11 @@ We prohibit Violent Speech that we consider high in severity and likelihood of h
 *   Incitement of Violence: Inciting, promoting or encouraging others to commit acts of violence or harm, including encouraging others to hurt themselves or inciting others to commit atrocity crimes such as crimes against humanity, war crimes or genocide;
 *   Glorification of Violence: Glorifying, praising, or celebrating acts of violence where harm occurred, including expressing gratitude or praising that someone experienced physical harm by Violent Entities. This also includes glorifying animal abuse or cruelty.
 
-We also prohibit Violent Speech within areas that are highly visible on ‎\>x<‎, such as in live video, profile, header, bio, list banner images, or community cover photos.
+We also prohibit Violent Speech within areas that are highly visible on ‎\>x<‎‎, such as in live video, profile, header, bio, list banner images, or community cover photos.
 
 ###### Restricted Reach
 
-We ensure we take proportionate action based on the severity and likelihood of harm. Therefore, in certain cases, we may make the violative content less visible by restricting its reach on ‎\>x<‎. This includes when we assessed:
+We ensure we take proportionate action based on the severity and likelihood of harm. Therefore, in certain cases, we may make the violative content less visible by restricting its reach on ‎\>x<‎‎. This includes when we assessed:
 
 *   Harm is minor or non-deliberate;
 *   context is self-defense or military conflict;
@@ -104,7 +104,7 @@ We prohibit Violent Media that we consider high in severity and likelihood of ha
 *   Moment of Death: We may request the removal of images or videos that were taken at the point of, immediately before, or after an identifiable individual's death, if we receive a request from their family or an authorized representative.
 *   Bestiality & Necrophilia: Media that depicts sexual acts between a human and an animal or sexual acts between a living human and a human corpse.
 
-We also prohibit Violent Media within areas that are highly visible on ‎\>x<‎, such as in live video, profile, header, list banner images, or community cover photos or targeting someone nonconsensually with unwanted Violent Media.
+We also prohibit Violent Media within areas that are highly visible on ‎\>x<‎‎, such as in live video, profile, header, list banner images, or community cover photos or targeting someone nonconsensually with unwanted Violent Media.
 
 ###### Restricted Reach
 
@@ -118,7 +118,7 @@ You’re allowed to post the following Violent Media provided it’s properly la
 *   media of humans or animals that depicts death, violence, medical procedures, or serious physical injury in graphic detail but does not rise to the threshold of excessively gory; or
 *   excessively gory media that is otherwise removed may remain on the platform if it is associated with newsworthy events, to raise awareness or to call for political action, and is properly labeled with a content warning.
 
-‎\>x<‎ takes public interest factors into account when reviewing reports related to images and videos that depict deceased individuals. In limited circumstances, we might not remove this media and/or limit its exposure, even on receipt of a valid report.
+‎\>x<‎‎ takes public interest factors into account when reviewing reports related to images and videos that depict deceased individuals. In limited circumstances, we might not remove this media and/or limit its exposure, even on receipt of a valid report.
 
 ###### Allowed
 
@@ -134,11 +134,11 @@ We seek to evaluate and understand contextual nuances surrounding the content be
 
 ##### How to mark your content
 
-If you regularly post Graphic Media on ‎\>x<‎, we ask that you [adjust](https://help.x.com/rules-and-policies/media-settings) your media settings. Doing so places all your images and videos behind a content warning that needs to be acknowledged before your media can be viewed. You can also add a one-time content warning on individual posts. If you continue to fail marking your posts, we will adjust your account settings for you.
+If you regularly post Graphic Media on ‎\>x<‎‎, we ask that you [adjust](https://help.x.com/rules-and-policies/media-settings) your media settings. Doing so places all your images and videos behind a content warning that needs to be acknowledged before your media can be viewed. You can also add a one-time content warning on individual posts. If you continue to fail marking your posts, we will adjust your account settings for you.
 
 Users under 18 or viewers who do not include a birth date on their profile cannot click to view marked content. Learn more about age restricted content [here](https://help.x.com/rules-and-policies/notices-on-x.html).
 
-You may begin to see new media content warnings on posts that ‎\>x<‎ has designated as containing Graphic Media (instead of a generic sensitive media label). When these new content warnings are available for you to use, please be sure to continue marking your media accordingly.
+You may begin to see new media content warnings on posts that ‎\>x<‎‎ has designated as containing Graphic Media (instead of a generic sensitive media label). When these new content warnings are available for you to use, please be sure to continue marking your media accordingly.
 
 ##### How to report
 
@@ -155,13 +155,13 @@ If you believe we made a mistake, you can [submit an appeal](https://help.x.com/
 Violent and hateful entities policy
 ===================================
 
-‎\>x<‎ removes accounts of violent and hateful entities including terrorist organizations. Users may not promote, recruit for, or share propaganda from such groups unless they've reformed or engaged in peaceful resolution.
+‎\>x<‎‎ removes accounts of violent and hateful entities including terrorist organizations. Users may not promote, recruit for, or share propaganda from such groups unless they've reformed or engaged in peaceful resolution.
 
 ##### Overview
 
 **April 2023**
 
-There is no place on ‎\>x<‎ for violent and hateful entities, including (but not limited to) terrorist organizations, violent extremist groups, [perpetrators of violent attacks](https://help.x.com/rules-and-policies/perpetrators-of-violent-attacks), or individuals who affiliate with and promote their illicit activities. The violence and hate these entities engage in and/or promote jeopardizes the physical safety of those targeted.
+There is no place on ‎\>x<‎‎ for violent and hateful entities, including (but not limited to) terrorist organizations, violent extremist groups, [perpetrators of violent attacks](https://help.x.com/rules-and-policies/perpetrators-of-violent-attacks), or individuals who affiliate with and promote their illicit activities. The violence and hate these entities engage in and/or promote jeopardizes the physical safety of those targeted.
 
 **You may not threaten terrorism and/or violent extremism, nor promote violent and hateful entities.**
 
@@ -188,7 +188,7 @@ Additionally, any discussions of violent and hateful entities for clearly educat
 
 ##### Who can report violations of this policy?
 
-Anyone can report potential violations of this policy, whether they have an ‎\>x<‎ account or not.
+Anyone can report potential violations of this policy, whether they have an ‎\>x<‎‎ account or not.
 
 ##### How can I report violations of this policy?
 
@@ -239,17 +239,17 @@ Child safety
 
 Our Child Safety policy is designed to protect minors from sexual and physical abuse, as well as psychological harm that may result from sharing such content. With this principle in mind, Child Safety content is any content that contains Child Sexual Exploitation, Physical Child Abuse Media and Media of Minors in Physical Altercation, as defined below.
 
-We encourage our users to come to ‎\>x<‎ to share stories, raise awareness, and speak their mind - including calling attention to the exploitation of children and minors. However, even when shared with the intent to bring awareness or justice, to express outrage or sharing content in a humoristic context, posting media of children experiencing sexual abuse or certain types of physical abuse can contribute to their revictimization and may even lead to the normalization of sexual or physical violence against children. When this content is shared on ‎\>x<‎, we may remove it even if it was shared with good intent. Our priority is to protect minors from physical and psychological harm irrespective of the context in which the content may be shared.
+We encourage our users to come to ‎\>x<‎‎ to share stories, raise awareness, and speak their mind - including calling attention to the exploitation of children and minors. However, even when shared with the intent to bring awareness or justice, to express outrage or sharing content in a humoristic context, posting media of children experiencing sexual abuse or certain types of physical abuse can contribute to their revictimization and may even lead to the normalization of sexual or physical violence against children. When this content is shared on ‎\>x<‎‎, we may remove it even if it was shared with good intent. Our priority is to protect minors from physical and psychological harm irrespective of the context in which the content may be shared.
 
 We use the terms children and minors interchangeably in any of our policies and define them as any person under the age of 18.
 
 ###### Child Sexual Exploitation
 
-‎\>x<‎ has zero tolerance towards any material that features or promotes child sexual exploitation. This may include real media, text, illustrated, or computer-generated media - including generative AI media. Regardless of the intent, anyone viewing, sharing, linking, or engaging with any kind of child sexual exploitation material contributes to the re-victimization of the depicted children and puts children at an extreme risk of being harmed. This also applies to content that may further contribute to victimization of children through the promotion or glorification of child sexual exploitation.
+‎\>x<‎‎ has zero tolerance towards any material that features or promotes child sexual exploitation. This may include real media, text, illustrated, or computer-generated media - including generative AI media. Regardless of the intent, anyone viewing, sharing, linking, or engaging with any kind of child sexual exploitation material contributes to the re-victimization of the depicted children and puts children at an extreme risk of being harmed. This also applies to content that may further contribute to victimization of children through the promotion or glorification of child sexual exploitation.
 
 ###### Not allowed
 
-Any content that depicts or promotes child sexual exploitation is strictly prohibited on ‎\>x<‎. This includes, but is not limited to, directly or indirectly sharing, requesting, linking to, engaging with (such as liking or reposting, or following accounts that distribute), expressing a desire for, or describing:
+Any content that depicts or promotes child sexual exploitation is strictly prohibited on ‎\>x<‎‎. This includes, but is not limited to, directly or indirectly sharing, requesting, linking to, engaging with (such as liking or reposting, or following accounts that distribute), expressing a desire for, or describing:
 
 *   depictions of a child engaging in sexually explicit or suggestive acts, which may include edits of such media, such as obscuring faces or body parts;
 *   sexualized commentaries about or directed at a known (or unknown) minor;
@@ -309,7 +309,7 @@ If we decide to allow this media on the platform, we will require it to be place
 
 ###### For violations of our Physical Child Abuse Media policy, we may:
 
-Make the content less visible on ‎\>x<‎ by:
+Make the content less visible on ‎\>x<‎‎ by:
 
 *   applying a content warning; or
 *   requiring post removal. For example, we may ask someone to remove the violating content and serve a period of time in read-only mode before they can post again. Subsequent violations may lead to account suspension.
@@ -336,7 +336,7 @@ We will make limited exceptions to media depicting children in physical altercat
 
 ###### How to Report
 
-Anyone can report violations of this policy using our dedicated in-app reporting flow or via our [Help Center](https://help.x.com/en/forms/safety-and-sensitive-content/cse). An ‎\>x<‎ account is not needed to report potential violations.
+Anyone can report violations of this policy using our dedicated in-app reporting flow or via our [Help Center](https://help.x.com/en/forms/safety-and-sensitive-content/cse). An ‎\>x<‎‎ account is not needed to report potential violations.
 
 If you believe a child is at immediate risk of harm or death, please reach out to your local law enforcement. Additionally, after reporting potential violations of our Child Sexual Exploitation policy to us, you can also notify the National Center for Missing & Exploited Children (NCMEC) by using their [CyberTipline](https://report.cybertip.org/) portal or calling 1-800-843-5678.
 
@@ -350,14 +350,14 @@ If you believe we made a mistake, you can [submit an appeal](https://help.x.com/
 
 *   ###### More Information
     
-    We are constantly seeking feedback and input from trusted organizations that are aligned in the mission to combat online child sexual exploitation. To learn more about our partnerships [read the update on our work to tackle Child Sexual Exploitation on ‎\>x<‎](https://blog.x.com/en_us/topics/company/2023/an-update-on-our-work-to-tackle-child-sexual-exploitation-on-x).
+    We are constantly seeking feedback and input from trusted organizations that are aligned in the mission to combat online child sexual exploitation. To learn more about our partnerships [read the update on our work to tackle Child Sexual Exploitation on ‎\>x<‎‎](https://blog.x.com/en_us/topics/company/2023/an-update-on-our-work-to-tackle-child-sexual-exploitation-on-x).
 
 - - -
 
 Abuse and harassment
 ====================
 
-‎\>x<‎'s policy against harassment and abusive behavior.
+‎\>x<‎‎'s policy against harassment and abusive behavior.
 
 ##### Overview
 
@@ -365,9 +365,9 @@ Abuse and harassment
 
 **You may not target others with abuse or harassment, or encourage other people to do so.**
 
-‎\>x<‎'s mission is to give everyone the power to create and share ideas and information, as well as express their opinions and beliefs without barriers. Free expression is a human right – we believe that everyone has a voice, and the right to use it. Our role is to serve the public conversation, which requires representation of a diverse range of perspectives.
+‎\>x<‎‎'s mission is to give everyone the power to create and share ideas and information, as well as express their opinions and beliefs without barriers. Free expression is a human right – we believe that everyone has a voice, and the right to use it. Our role is to serve the public conversation, which requires representation of a diverse range of perspectives.
 
-We recognize that if anyone, regardless of background, experiences harassment on ‎\>x<‎, it can jeopardize their ability to express themselves and cause harm. To facilitate healthy dialogue on the platform, and empower individuals to express diverse opinions and beliefs, we prohibit behavior and content that harasses, shames, or degrades others. In addition to posing risks to people’s safety, these types of behavior may also lead to physical and emotional hardship for those affected.
+We recognize that if anyone, regardless of background, experiences harassment on ‎\>x<‎‎, it can jeopardize their ability to express themselves and cause harm. To facilitate healthy dialogue on the platform, and empower individuals to express diverse opinions and beliefs, we prohibit behavior and content that harasses, shames, or degrades others. In addition to posing risks to people’s safety, these types of behavior may also lead to physical and emotional hardship for those affected.
 
 ##### What is in violation of this policy?
 
@@ -390,7 +390,7 @@ We prohibit behavior that encourages others to harass or target specific individ
 
 ###### Unwanted Sexual Content & Graphic Objectification
 
-While some [consensual nudity and adult content is permitted](https://help.x.com/en/rules-and-policies/adult-content) on ‎\>x<‎, we prohibit unwanted sexual conduct and graphic objectification that sexually objectifies an individual without their consent. This includes, but is not limited to:
+While some [consensual nudity and adult content is permitted](https://help.x.com/en/rules-and-policies/adult-content) on ‎\>x<‎‎, we prohibit unwanted sexual conduct and graphic objectification that sexually objectifies an individual without their consent. This includes, but is not limited to:
 
 *   sending someone unsolicited and/or unwanted adult media (images, videos, and GIFs)
 *   unwanted sexual discussion of someone’s body
@@ -419,7 +419,7 @@ Anyone can report violations of this policy using our dedicated reporting flow. 
 
 When determining the penalty for violating this policy, we consider a number of factors including, but not limited to the severity of the violation, whether someone has been targeted (such as being mentioned, referred to by full name, referenced with a photo, etc), and an individual’s previous record of rule violations. The following is a list of potential enforcement options for content that violates this policy:
 
-*   Making content less visible on ‎\>x<‎ by:
+*   Making content less visible on ‎\>x<‎‎ by:
     *   Removing the post from search results, in-product recommendations, trends, notifications, and home timelines
     *   Restricting the post discoverability to the author’s profile
     *   Downranking the post in replies
@@ -445,13 +445,13 @@ Targeted abuse based on race, ethnicity, gender, religion, age or disability is 
 
 You may not directly attack other people on the basis of race, ethnicity, national origin, caste, sexual orientation, gender, gender identity, religious affiliation, age, disability, or serious disease.
 
-‎\>x<‎'s mission is to give everyone the power to create and share ideas and information, and to express their opinions and beliefs without barriers. Free expression is a human right – we believe that everyone has a voice, and the right to use it. Our role is to serve the public conversation, which requires representation of a diverse range of perspectives.
+‎\>x<‎‎'s mission is to give everyone the power to create and share ideas and information, and to express their opinions and beliefs without barriers. Free expression is a human right – we believe that everyone has a voice, and the right to use it. Our role is to serve the public conversation, which requires representation of a diverse range of perspectives.
 
-We recognize that if people experience abuse on ‎\>x<‎, it can jeopardize their ability to express themselves. Research has shown that some groups of people are disproportionately targeted with abuse online. For those who identify with multiple underrepresented groups, abuse may be more common, more severe in nature, and more harmful.
+We recognize that if people experience abuse on ‎\>x<‎‎, it can jeopardize their ability to express themselves. Research has shown that some groups of people are disproportionately targeted with abuse online. For those who identify with multiple underrepresented groups, abuse may be more common, more severe in nature, and more harmful.
 
 We are committed to combating abuse motivated by hatred, prejudice or intolerance, particularly abuse that seeks to silence the voices of those who have been historically marginalized. For this reason, we prohibit behavior that targets individuals or groups with abuse based on their perceived membership in a protected category.
 
-If you see something on ‎\>x<‎ that you believe violates this policy, please [report it to us](https://help.x.com/en/forms/safety-and-sensitive-content/abuse.html).
+If you see something on ‎\>x<‎‎ that you believe violates this policy, please [report it to us](https://help.x.com/en/forms/safety-and-sensitive-content/abuse.html).
 
 ##### What is in violation of this policy?
 
@@ -498,7 +498,7 @@ Media depicting hateful imagery is not permitted within live video, account bio,
 
 You may not use hateful images or symbols in your profile image or profile header. You also may not use your username, display name, or profile bio to engage in abusive behavior, such as targeted harassment or expressing hate towards a person, group, or protected category.
 
-##### Do I need to be the target of this content for it to be a violation of the ‎\>x<‎ Rules?
+##### Do I need to be the target of this content for it to be a violation of the ‎\>x<‎‎ Rules?
 
 Some Posts may appear to be hateful when viewed in isolation, but may not be when viewed in the context of a larger conversation. For example, members of a protected category may refer to each other using terms that are typically considered as slurs. When used consensually, the context behind these terms is not abusive, but a means to reclaim terms that were historically used to demean individuals.
 
@@ -514,7 +514,7 @@ Under this policy, we take action against behavior that targets individuals or a
 
 When determining the penalty for violating this policy, we consider a number of factors including, but not limited to the severity of the violation and an individual’s previous record of rule violations. The following is a list of potential enforcement options for content that violates this policy:
 
-*   Making content less visible on ‎\>x<‎ by:
+*   Making content less visible on ‎\>x<‎‎ by:
     *   Removing the Post from search results, in-product recommendations, trends, notifications, and home timelines
     *   Restricting the Post discoverability to the author’s profile
     *   Downranking the Post in replies
@@ -542,7 +542,7 @@ We remove accounts of people who commit terrorist, violent extremist, or mass vi
 
 We will remove any accounts maintained by individual perpetrators of terrorist, violent extremist, or mass violent attacks, as well as any accounts glorifying the perpetrator(s), or dedicated to sharing manifestos and/or third party links where related content is hosted. We may also remove Posts disseminating manifestos or other content produced by perpetrators.
 
-We want ‎\>x<‎ to be a place where people can find reliable information and express themselves freely and safely without feeling burdened by unhealthy content. In the aftermath of terrorist, violent extremist and mass violent attacks, we know many want to express compassion for victims, condemn the attacks and/or the perpetrators, and discuss how these incidents impact people and their communities. Some might also wish to share manifestos or other similar content produced by the attack’s apparent perpetrator or an accomplice, either to express outrage or condemnation of the perpetrator’s possible motives.
+We want ‎\>x<‎‎ to be a place where people can find reliable information and express themselves freely and safely without feeling burdened by unhealthy content. In the aftermath of terrorist, violent extremist and mass violent attacks, we know many want to express compassion for victims, condemn the attacks and/or the perpetrators, and discuss how these incidents impact people and their communities. Some might also wish to share manifestos or other similar content produced by the attack’s apparent perpetrator or an accomplice, either to express outrage or condemnation of the perpetrator’s possible motives.
 
 The violence that these perpetrators engage in, and the rationale they outline in manifestos or other means that normalizes hatred and discrimination, may further jeopardize the physical safety and well-being of those who are targeted, and has the potential to inspire future attacks. Exposure to these materials may also cause harm to those that view them.
 
@@ -590,7 +590,7 @@ We may put a sensitive media interstitial over some media. The interstitial plac
 *   Media depicting a perpetrator
 *   Excerpts of the attacker’s manifesto that are shared as part of a news report
 
-We may label URLs linking directly to documents believed to be a manifesto to prevent these URLs from being shared on ‎\>x<‎.
+We may label URLs linking directly to documents believed to be a manifesto to prevent these URLs from being shared on ‎\>x<‎‎.
 
 We may denylist hashtags identifying perpetrators on trends to reduce the visibility of perpetrators’ identities, as well as all hashtags that are used uniquely to surface manifestos.
 
@@ -611,7 +611,7 @@ We may denylist hashtags identifying perpetrators on trends to reduce the visibi
 
 ##### Who can report violations of this policy?
 
-Anyone can report potential violations of this policy, whether they have an ‎\>x<‎ account or not.
+Anyone can report potential violations of this policy, whether they have an ‎\>x<‎‎ account or not.
 
 ##### What happens if I violate this policy?
 
@@ -634,7 +634,7 @@ March 2026
 
 You may share content that seeks support, discusses recovery, raises awareness, or builds communities for mental health support. However, content that encourages, promotes, actively engages in, or depicts self-harm behaviors is against our Rules.
 
-At ‎\>x<‎, we believe in fostering open conversations about mental health, recovery, and support. We also recognize the need to protect people from the potential harm caused by exposure to content that could promote or encourage self-harm. That’s why our policy prohibits content that promotes or encourages self-harming behaviors and provides support to those undergoing experiences with self-harm or suicidal thoughts.
+At ‎\>x<‎‎, we believe in fostering open conversations about mental health, recovery, and support. We also recognize the need to protect people from the potential harm caused by exposure to content that could promote or encourage self-harm. That’s why our policy prohibits content that promotes or encourages self-harming behaviors and provides support to those undergoing experiences with self-harm or suicidal thoughts.
 
 ##### How we define Self-harm
 
@@ -664,7 +664,7 @@ Violations of this policy include, but are not limited to:
 
 Content or accounts exhibiting predatory behavior targeting children (especially ones exhibiting Self-harm Behaviors) is not allowed. If minors appear to be interacting with known predators, we may suspend their accounts as a protective measure. If you believe a child is at immediate risk of harm or death, please reach out to your local law enforcement
 
-Violations of this policy can occur via posts, images or videos. You also can’t include this content within areas that are highly visible on ‎\>x<‎, including in live video, profile pictures, headers, List banners, or Community cover photos. Such content must be removed and subsequent violations may result in the account being placed in read-only mode or suspended.
+Violations of this policy can occur via posts, images or videos. You also can’t include this content within areas that are highly visible on ‎\>x<‎‎, including in live video, profile pictures, headers, List banners, or Community cover photos. Such content must be removed and subsequent violations may result in the account being placed in read-only mode or suspended.
 
 ##### Allowed (No Action, With Support)
 
@@ -699,7 +699,7 @@ If you believe we made a mistake, you can [submit an appeal](https://help.x.com/
 Adult Content Policy
 ====================
 
-Consensually produced adult nudity or sexual content is allowed on ‎\>x<‎ when labeled with a content warning, kept out of highly visible areas, and reported if unmarked or in violation.
+Consensually produced adult nudity or sexual content is allowed on ‎\>x<‎‎ when labeled with a content warning, kept out of highly visible areas, and reported if unmarked or in violation.
 
 Adult Content
 
@@ -746,9 +746,9 @@ The following content is not considered Adult Content and does not need a conten
 
 ##### Not Allowed
 
-You can’t include Adult Content within areas that are highly visible on ‎\>x<‎, including in live video, profile pictures, headers, List banners, or Community cover photos. Such content must be removed and subsequent violations may result in the account being placed in read-only mode or suspended.
+You can’t include Adult Content within areas that are highly visible on ‎\>x<‎‎, including in live video, profile pictures, headers, List banners, or Community cover photos. Such content must be removed and subsequent violations may result in the account being placed in read-only mode or suspended.
 
-Adult Content must also comply with all ‎\>x<‎ rules that result in content removal or account suspensions, including:
+Adult Content must also comply with all ‎\>x<‎‎ rules that result in content removal or account suspensions, including:
 
 *   Non-consensual nudity
 *   Promoting or soliciting sexual services
@@ -759,11 +759,11 @@ Adult Content must also comply with all ‎\>x<‎ rules that result in content 
 
 ##### How to mark your content
 
-If you regularly post adult content on ‎\>x<‎, we ask that you please [adjust](https://help.x.com/en/rules-and-policies/media-settings) your media settings. Doing so places all your images and videos behind a content warning that needs to be acknowledged before your media can be viewed. You can also add a one-time content warning on individual posts. If you continue to fail marking your posts, we will adjust your account settings for you.
+If you regularly post adult content on ‎\>x<‎‎, we ask that you please [adjust](https://help.x.com/en/rules-and-policies/media-settings) your media settings. Doing so places all your images and videos behind a content warning that needs to be acknowledged before your media can be viewed. You can also add a one-time content warning on individual posts. If you continue to fail marking your posts, we will adjust your account settings for you.
 
 Users under 18 or viewers who do not include a birth date on their profile cannot click to view marked content. Learn more about age restricted content [here](https://help.x.com/en/rules-and-policies/notices-on-x).
 
-You may begin to see new media content warnings on posts that ‎\>x<‎ has designated as containing Adult Content (instead of a generic sensitive media label). When these new content warnings are available for you to use, please be sure to continue marking your media accordingly.
+You may begin to see new media content warnings on posts that ‎\>x<‎‎ has designated as containing Adult Content (instead of a generic sensitive media label). When these new content warnings are available for you to use, please be sure to continue marking your media accordingly.
 
 ##### How to report
 
@@ -775,20 +775,20 @@ If you believe we made a mistake, you can [submit an appeal](https://help.x.com/
 
 - - -
 
-‎\>x<‎ Shopping Policy
-======================
+‎\>x<‎‎ Shopping Policy
+=======================
 
-‎\>x<‎ Shopping enables professionals and organizations to showcase merchandise on ‎\>x<‎. Merchants must comply with relevant laws and platform policies.
+‎\>x<‎‎ Shopping enables professionals and organizations to showcase merchandise on ‎\>x<‎‎. Merchants must comply with relevant laws and platform policies.
 
 Updated: October 30, 2025
 
-‎\>x<‎ Shopping enables professionals and organizations to showcase their merchandise to their customers — and potential customers — on ‎\>x<‎. While ‎\>x<‎ isn't involved in facilitating the purchase, sale or delivery of goods, we want people to have a positive experience in connection with the merchandise they interact with on the platform. Merchants are responsible for making sure they follow all relevant laws, regulations and industry codes when they use our service. Merchants are also responsible for handling and responding to all purchases, deliveries, customer service questions, complaints, problems and disputes.
+‎\>x<‎‎ Shopping enables professionals and organizations to showcase their merchandise to their customers — and potential customers — on ‎\>x<‎‎. While ‎\>x<‎‎ isn't involved in facilitating the purchase, sale or delivery of goods, we want people to have a positive experience in connection with the merchandise they interact with on the platform. Merchants are responsible for making sure they follow all relevant laws, regulations and industry codes when they use our service. Merchants are also responsible for handling and responding to all purchases, deliveries, customer service questions, complaints, problems and disputes.
 
-All merchants who list their merchandise on ‎\>x<‎’s Shopping products must also comply with ‎\>x<‎’s Shopping Policy detailed on this page. Please note that ‎\>x<‎ may modify this policy at any time.
+All merchants who list their merchandise on ‎\>x<‎‎’s Shopping products must also comply with ‎\>x<‎‎’s Shopping Policy detailed on this page. Please note that ‎\>x<‎‎ may modify this policy at any time.
 
-In addition, all people who use ‎\>x<‎ must adhere to [‎\>x<‎’s User Agreement](https://x.com/en/tos.html), which includes the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Advertisers must also follow [‎\>x<‎’s Ads Policies](https://help.x.com/en/business-and-advertising/ads-policies), and publishers participating in [‎\>x<‎’s Amplify Program](https://help.x.com/en/business-and-advertising/amplify-publisher-faqs) must also comply with [‎\>x<‎’s Content Monetization Policy](https://help.x.com/en/business-and-advertising/content-monetization-policy).
+In addition, all people who use ‎\>x<‎‎ must adhere to [‎\>x<‎‎’s User Agreement](https://x.com/en/tos.html), which includes the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Advertisers must also follow [‎\>x<‎‎’s Ads Policies](https://help.x.com/en/business-and-advertising/ads-policies), and publishers participating in [‎\>x<‎‎’s Amplify Program](https://help.x.com/en/business-and-advertising/amplify-publisher-faqs) must also comply with [‎\>x<‎‎’s Content Monetization Policy](https://help.x.com/en/business-and-advertising/content-monetization-policy).
 
-_‎\>x<‎’s Shopping products are currently available to select merchants and managed partners._
+_‎\>x<‎‎’s Shopping products are currently available to select merchants and managed partners._
 
 *   [Merchant Eligibility Criteria](#merchant-eligibility-criteria)
     *   [Merchant Business Qualifications](#merchant-business-qualifications)
@@ -802,7 +802,7 @@ _‎\>x<‎’s Shopping products are currently available to select merchants an
 
 ##### Merchant Eligibility Criteria
 
-Eligibility requirements to utilize ‎\>x<‎’s Shopping features are defined below.
+Eligibility requirements to utilize ‎\>x<‎‎’s Shopping features are defined below.
 
 ###### Merchant Business Qualifications
 
@@ -814,10 +814,10 @@ Your business meets the following requirements:
 
 ###### Account and Website Requirements
 
-Your ‎\>x<‎ account meets the following requirements:
+Your ‎\>x<‎‎ account meets the following requirements:
 
-*   You must have a [‎\>x<‎ Premium](https://help.x.com/en/using-x/x-premium), [‎\>x<‎ Premium Business](https://help.x.com/en/using-x/premium-business) or [Professional Account](https://help.x.com/en/rules-and-policies/professional-account-policy.html).
-*   Your ‎\>x<‎ account is [public](https://help.x.com/en/safety-and-security/how-to-make-x-private-and-public).
+*   You must have a [‎\>x<‎‎ Premium](https://help.x.com/en/using-x/x-premium), [‎\>x<‎‎ Premium Business](https://help.x.com/en/using-x/premium-business) or [Professional Account](https://help.x.com/en/rules-and-policies/professional-account-policy.html).
+*   Your ‎\>x<‎‎ account is [public](https://help.x.com/en/safety-and-security/how-to-make-x-private-and-public).
 
 Your website meets the following requirements:
 
@@ -828,7 +828,7 @@ Your website meets the following requirements:
 
 ##### Merchant Conduct Standards
 
-Merchants participating in ‎\>x<‎’s Shopping products are prohibited from engaging in the following activity:
+Merchants participating in ‎\>x<‎‎’s Shopping products are prohibited from engaging in the following activity:
 
 *   Listing merchandise that violates [legal or regulatory requirements](https://help.x.com/en/rules-and-policies/illegal-regulated-behaviors.html) in your market.
 *   Listing merchandise that violates any third party’s [intellectual property rights](https://help.x.com/en/rules-and-policies#intellectual-property). Examples include counterfeit goods and pirated copies of copyrighted works.
@@ -855,7 +855,7 @@ You are required to comply with the following technical requirements for merchan
 
 ###### Quality Standards
 
-To ensure that Shoppers have a positive experience on ‎\>x<‎, you must adhere to the following editorial guidelines:
+To ensure that Shoppers have a positive experience on ‎\>x<‎‎, you must adhere to the following editorial guidelines:
 
 *   Do not link to disruptive landing pages. Examples include automatic downloads, multiple pop ups that cannot be closed, interstitials or other content that interferes with a Shopper’s access.
 *   Do not use excessive capitalization, punctuation, and symbols in merchandise descriptors.
@@ -884,14 +884,14 @@ Your merchandise and its descriptors must not include the following:
     
     ###### United States
     
-    Gambling: Online gambling, sports betting, lotto scratchers, fantasy sports, and bingo games may be permitted with restrictions. Please contact your ‎\>x<‎ Sales representative.
+    Gambling: Online gambling, sports betting, lotto scratchers, fantasy sports, and bingo games may be permitted with restrictions. Please contact your ‎\>x<‎‎ Sales representative.
     
 
 ##### Enforcement Philosophy
 
-All merchants who list their merchandise through ‎\>x<‎ Shopping must comply with the requirements described and referenced on this page. If you violate any of these requirements, act in a manner directly counter to ‎\>x<‎’s purpose or principles, or otherwise act in a way potentially harmful to ‎\>x<‎ or its customers, we may take some or all of the enforcement actions outlined below — depending on the context, severity, and history of violative behavior:
+All merchants who list their merchandise through ‎\>x<‎‎ Shopping must comply with the requirements described and referenced on this page. If you violate any of these requirements, act in a manner directly counter to ‎\>x<‎‎’s purpose or principles, or otherwise act in a way potentially harmful to ‎\>x<‎‎ or its customers, we may take some or all of the enforcement actions outlined below — depending on the context, severity, and history of violative behavior:
 
-*   Pause or permanently revoke your access to ‎\>x<‎’s Shopping features, ‎\>x<‎’s Professional Account features, ‎\>x<‎’s advertising suite, or to ‎\>x<‎.
+*   Pause or permanently revoke your access to ‎\>x<‎‎’s Shopping features, ‎\>x<‎‎’s Professional Account features, ‎\>x<‎‎’s advertising suite, or to ‎\>x<‎‎.
 *   Hide violating content while it is awaiting removal.
 *   Remove, or require you to remove, violative content.
 *   Limit amplification of your account via recommendations to accounts that do not follow you.
@@ -901,7 +901,7 @@ All merchants who list their merchandise through ‎\>x<‎ Shopping must comply
 Private information policy
 ==========================
 
-‎\>x<‎ prohibits sharing someone's private information or media without their consent, a practice known as doxxing.
+‎\>x<‎‎ prohibits sharing someone's private information or media without their consent, a practice known as doxxing.
 
 ##### Private Content
 
@@ -913,13 +913,13 @@ You may not threaten to expose, incentivize others to expose, or publish or post
 
 Sharing someone’s private information online without their permission, sometimes called “doxxing,” is a breach of their privacy and can pose serious safety and security risks for those affected.
 
-Additionally, posting images is an important part of our users' experience on ‎\>x<‎. However, where individuals have a reasonable expectation of privacy in an individual piece of media, we believe they should be able to determine whether or not it is shared. When we are notified by individuals depicted, or their authorized representative, that they did not consent to having media shared, we will remove the media. This policy is not applicable to public figures.
+Additionally, posting images is an important part of our users' experience on ‎\>x<‎‎. However, where individuals have a reasonable expectation of privacy in an individual piece of media, we believe they should be able to determine whether or not it is shared. When we are notified by individuals depicted, or their authorized representative, that they did not consent to having media shared, we will remove the media. This policy is not applicable to public figures.
 
 When reviewing reports under our Private Content policies, we consider a number of things, including:
 
 *   **What type of information is being shared?** Certain types of private information carry higher risks than others, if they’re shared without permission. Our primary goal is to protect individuals from potential physical harm as a result of their information being shared, so we consider information such as physical location and phone numbers to be a higher risk than other types of information.
 *   **Who is sharing the information?** It’s important to consider who is sharing the reported information and whether or not they have the consent of the person it belongs to. We know there are times when people may want some forms of their personal information to be shared publicly, such as for professional networking, coordinating social events, or seeking help after a natural disaster.
-*   **Is the information available elsewhere online?** If the reported information was shared somewhere else before it was shared on ‎\>x<‎, such as someone sharing their personal phone number on their own publicly accessible website, we may not consider this information to be private, as the owner has made it publicly available elsewhere. However, we may take action against home addresses being shared, even if they are publicly available, due to the potential for physical harm.
+*   **Is the information available elsewhere online?** If the reported information was shared somewhere else before it was shared on ‎\>x<‎‎, such as someone sharing their personal phone number on their own publicly accessible website, we may not consider this information to be private, as the owner has made it publicly available elsewhere. However, we may take action against home addresses being shared, even if they are publicly available, due to the potential for physical harm.
 *   **Why is the information being shared?** The intent of the person sharing the information is also important to assess before taking action. For example, if we believe that someone is sharing information with abusive intent, or to harass another person, we will take action. On the other hand, if someone is sharing information in an effort to help someone involved in a crisis situation, we may not take action.
 
 ###### What is in violation of this policy?
@@ -1010,7 +1010,7 @@ We prohibit sharing intimate photos or videos of someone without their consent. 
 
 **You may not share, create, manipulate, distribute or threaten to distribute content that sexualizes or exposes an identifiable real adult without their explicit consent.**
 
-Sharing explicit sexual images or videos of someone online without their consent is a severe violation of their privacy and the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Sometimes referred to as revenge porn, this content poses serious safety and security risks for people affected and can lead to physical, emotional, and financial hardship.
+Sharing explicit sexual images or videos of someone online without their consent is a severe violation of their privacy and the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Sometimes referred to as revenge porn, this content poses serious safety and security risks for people affected and can lead to physical, emotional, and financial hardship.
 
 ##### **How we define Non-Consensual Intimate Content**
 
@@ -1099,23 +1099,23 @@ If you believe we made a mistake, you can [submit an appeal](https://help.x.com/
 Authenticity
 ============
 
-To maintain a trustworthy platform, ‎\>x<‎ requires accounts to be authentic. This article explains our authenticity policy and what constitutes inauthentic behavior like account manipulation, impersonation, and misuse.
+To maintain a trustworthy platform, ‎\>x<‎‎ requires accounts to be authentic. This article explains our authenticity policy and what constitutes inauthentic behavior like account manipulation, impersonation, and misuse.
 
 ##### April 2025
 
-You may not engage in inauthentic activity that undermines the integrity of ‎\>x<‎.
+You may not engage in inauthentic activity that undermines the integrity of ‎\>x<‎‎.
 
-We want ‎\>x<‎ to be a place where people have authentic experiences. To make that possible, we do not allow any activity that attempts to manipulate our platform or disrupt our services through inauthentic accounts, behaviorsorcontent.
+We want ‎\>x<‎‎ to be a place where people have authentic experiences. To make that possible, we do not allow any activity that attempts to manipulate our platform or disrupt our services through inauthentic accounts, behaviorsorcontent.
 
 ##### Inauthentic Accounts
 
-Accounts on ‎\>x<‎ must be authentic. Under this policy, you may not create, operate, or mass-register accounts that are not legitimate, genuine and transparent as to their source, identity, and popularity. This includes:
+Accounts on ‎\>x<‎‎ must be authentic. Under this policy, you may not create, operate, or mass-register accounts that are not legitimate, genuine and transparent as to their source, identity, and popularity. This includes:
 
 **Unauthorized automation:** Automated or scripted accounts that do not comply with our [Developer Policy](https://developer.x.com/en/developer-terms/agreement-and-policy). Please note that as a user you are ultimately responsible for third-party applications you may authorize to access or use your account.
 
 **Fake personas:** You may not use manufactured identities to engage in disruptive or deceptive behavior. This may include using stock, stolen or AI-generated profile photos, copied or stolen profile bios, and/or misleading profile information for the purpose of deceiving others.
 
-**Impersonation:** You may not impersonate other identities of individuals, groups, or organizations to deceive others. Although you are not required to display your real identity on your profile, your account should not use false profile information to impersonate others. We allow compliant Parody, Commentary, and Fan (PCF) accounts on ‎\>x<‎ only if the purpose is to discuss, satirize or share information. If you believe an account is posing as you or your brand, you can file a report [here](https://help.x.com/forms/impersonation).
+**Impersonation:** You may not impersonate other identities of individuals, groups, or organizations to deceive others. Although you are not required to display your real identity on your profile, your account should not use false profile information to impersonate others. We allow compliant Parody, Commentary, and Fan (PCF) accounts on ‎\>x<‎‎ only if the purpose is to discuss, satirize or share information. If you believe an account is posing as you or your brand, you can file a report [here](https://help.x.com/forms/impersonation).
 
 Accounts may depict another entity as long as they clearly indicate that they are unaffiliated. If your account is a Parody, Commentary, or Fan account (PCF), you must meet ALL of the following requirements to clarify its purpose and avoid misleading others about its affiliation:
 
@@ -1126,7 +1126,7 @@ Accounts may depict another entity as long as they clearly indicate that they ar
 
 Learn more about how to add a PCF label [here](https://help.x.com/en/rules-and-policies/profile-labels).
 
-**Multiple Accounts and Coordination:** We prohibit coordinated inauthentic activity that artificially influences conversations or disrupts ‎\>x<‎.
+**Multiple Accounts and Coordination:** We prohibit coordinated inauthentic activity that artificially influences conversations or disrupts ‎\>x<‎‎.
 
 ###### Not Allowed
 
@@ -1142,7 +1142,7 @@ Operating multiple accounts that post substantially similar or identical content
 *   content across multiple accounts (content that is cross-posted but localized into another language is permitted); and
 *   similar or duplicate content to the same trending topics or hashtags.
 
-Employing workarounds to exceed the technical limits of account creation (e.g., account phone number limits). ‎\>x<‎ allows users to create and/or operate up to ten (10) accounts for different, non-duplicative purposes.
+Employing workarounds to exceed the technical limits of account creation (e.g., account phone number limits). ‎\>x<‎‎ allows users to create and/or operate up to ten (10) accounts for different, non-duplicative purposes.
 
 ###### Allowed
 
@@ -1152,33 +1152,33 @@ Operating multiple accounts with distinct identities, purposes, or use cases tha
 *   accounts sharing news about different professional teams in the same sport or league, e.g. NFL, NBA, Premier League;
 *   accounts for personal projects, hobbies/interests, or for your business(es);
 *   accounts for branded entities specific to unique locations or languages, e.g. brand accounts in English, Spanish and French;
-*   control multiple accounts on behalf of a third-party (e.g. “Social Media Managers”), provided that no violations of ‎\>x<‎ Rules (including this policy) occurs;
+*   control multiple accounts on behalf of a third-party (e.g. “Social Media Managers”), provided that no violations of ‎\>x<‎‎ Rules (including this policy) occurs;
 *   organizations with related but separate chapters or branches, such as a business with multiple locations; and
 *   operating a personal account in addition to pseudonymous accounts or accounts associated with your hobbies or initiatives.
 
 Authentically coordinating with others to express ideas, viewpoints, support, or opposition towards a cause in a non-violative manner.
 
-**Ban Evasion:** You may not circumvent ‎\>x<‎ enforcement actions.
+**Ban Evasion:** You may not circumvent ‎\>x<‎‎ enforcement actions.
 
 ###### Not Allowed
 
-Attempting to evade ‎\>x<‎ enforcement actions by, for example:
+Attempting to evade ‎\>x<‎‎ enforcement actions by, for example:
 
 *   creating new accounts;
 *   imitating a suspended account to replace it;
 *   repurposing an already-existing account; and
 *   having someone else operate an account on your behalf.
 
-If an account has been suspended for violations of the ‎\>x<‎ Rules, ‎\>x<‎ reserves the right to also suspend any other account we believe the same account holder or entity may be operating in violation of our earlier suspension, regardless of when the other account was created.
+If an account has been suspended for violations of the ‎\>x<‎‎ Rules, ‎\>x<‎‎ reserves the right to also suspend any other account we believe the same account holder or entity may be operating in violation of our earlier suspension, regardless of when the other account was created.
 
-**Account Compromise:** The unauthorized access or modification of someone’s ‎\>x<‎ account is strictly prohibited.
+**Account Compromise:** The unauthorized access or modification of someone’s ‎\>x<‎‎ account is strictly prohibited.
 
 Account compromise may occur when:
 
 *   your login data (such as credentials, passwords, tokens, keys, cookies) are shared with a potential malicious third-party application or website;
 *   you use a weak or reused password;
 *   viruses or malware were installed on your computer to collect passwords; or
-*   you logged in to your ‎\>x<‎ account on a compromised network.
+*   you logged in to your ‎\>x<‎‎ account on a compromised network.
 
 If unauthorized updates appear in your account, it could signify a potential compromise of your account security. Learn more about how to keep your [account secure](https://help.x.com/en/safety-and-security/account-security-tips).
 
@@ -1186,7 +1186,7 @@ If you suspect that your account has been compromised, you can find a guide on h
 
 ##### Inauthentic Behaviors
 
-You may not engage in behaviors that manipulate ‎\>x<‎ or artificially impact how content is discovered and amplified. This includes:
+You may not engage in behaviors that manipulate ‎\>x<‎‎ or artificially impact how content is discovered and amplified. This includes:
 
 **Content Spam:** You may not share or post content in a bulk, duplicative, irrelevant or unsolicited manner that disrupts people's experience.
 
@@ -1202,29 +1202,29 @@ You may not engage in behaviors that manipulate ‎\>x<‎ or artificially impac
 *   deceptively editing to artificially amplify content or deceive people, by, for example, using a post's existing engagement to amplify substantially different content (e.g. editing a post from “What’s better? Pancakes or waffles?” to “Thousands of people trust my service. Like my post and subscribe to my channel to get tips on investing”); and
 *   editing links (URLs) so that the final destination page has significantly changed, either in content or location (e.g. domain, URL path).
 
-**Engagement Spam:** We prohibit inauthentic use of ‎\>x<‎ engagement features to artificially impact traffic or disrupt people’s experience.
+**Engagement Spam:** We prohibit inauthentic use of ‎\>x<‎‎ engagement features to artificially impact traffic or disrupt people’s experience.
 
 ###### Not Allowed
 
-*   Trading, buying, selling (either through monetary or virtual compensation) or soliciting access of ‎\>x<‎ accounts, including the temporary or permanent transfer or sales of accounts, username or ‎\>x<‎ (e.g. “pay for affiliation” schemes) products;
-*   coordinating to exchange engagement in any ‎\>x<‎ features, such as Likes, Polls, Replies, Reposts, Lists, Views, or Follows;
-*   coordinating with and/or compensating others to conduct account metric inflation in any ‎\>x<‎ features, including Likes, Polls, Replies, Reposts, Lists, Views, or Follows;
+*   Trading, buying, selling (either through monetary or virtual compensation) or soliciting access of ‎\>x<‎‎ accounts, including the temporary or permanent transfer or sales of accounts, username or ‎\>x<‎‎ (e.g. “pay for affiliation” schemes) products;
+*   coordinating to exchange engagement in any ‎\>x<‎‎ features, such as Likes, Polls, Replies, Reposts, Lists, Views, or Follows;
+*   coordinating with and/or compensating others to conduct account metric inflation in any ‎\>x<‎‎ features, including Likes, Polls, Replies, Reposts, Lists, Views, or Follows;
 *   engaging in “follow churn” – following and then unfollowing large numbers of accounts in an effort to inflate one’s own follower count;
 *   engaging in indiscriminate following – following and/or unfollowing a large number of unrelated accounts in a short time period, particularly by automated means;
 *   engaging with posts aggressively or through the use of automation to drive traffic or attention to accounts, websites, products, services, or initiatives;
 *   engaging in aggressively adding users to Lists or Moments;
 *   duplicating another account’s followers, particularly using automation;
 *   using or promoting third-party services to perform any of the transactions described in this policy;
-*   engaging with ‎\>x<‎ report features or forms, whether manually or through the use of automation, in order to submit duplicate or false reports in large numbers, including repeatedly reporting the same post(s) or accounts; and
-*   coordinating and/or encouraging others to misuse ‎\>x<‎ reporting features to harass others under false pretenses or hope to cause their account(s) or post(s) to be restricted or removed.
+*   engaging with ‎\>x<‎‎ report features or forms, whether manually or through the use of automation, in order to submit duplicate or false reports in large numbers, including repeatedly reporting the same post(s) or accounts; and
+*   coordinating and/or encouraging others to misuse ‎\>x<‎‎ reporting features to harass others under false pretenses or hope to cause their account(s) or post(s) to be restricted or removed.
 
 ###### Allowed
 
-*   Obtaining prior consent from ‎\>x<‎ if you are a Law Enforcement Organizations (“LEO”) or Non-Governmental Organizations (“NGO”) to use automation to submit reports, provided you identify as such organizations, either by submitting reports through their official email domain or in the application through a verified account representing their affiliated entity.
+*   Obtaining prior consent from ‎\>x<‎‎ if you are a Law Enforcement Organizations (“LEO”) or Non-Governmental Organizations (“NGO”) to use automation to submit reports, provided you identify as such organizations, either by submitting reports through their official email domain or in the application through a verified account representing their affiliated entity.
 *   manually submitting reports in good faith that you believe may violate our policies; and
-*   encouraging others to engage in good faith with ‎\>x<‎ reporting features for customer support queries.
+*   encouraging others to engage in good faith with ‎\>x<‎‎ reporting features for customer support queries.
 
-**Scams:** You may not use ‎\>x<‎ to engage in scam tactics to obtain money, property, or private information.
+**Scams:** You may not use ‎\>x<‎‎ to engage in scam tactics to obtain money, property, or private information.
 
 ###### Not Allowed
 
@@ -1237,15 +1237,15 @@ Some examples of deceptive tactics that are prohibited under this policy include
 
 ###### Allowed
 
-‎\>x<‎ does not intervene in financial disputes between individuals who use ‎\>x<‎, such as:
+‎\>x<‎‎ does not intervene in financial disputes between individuals who use ‎\>x<‎‎, such as:
 
-*   claims relating to the sale of goods on ‎\>x<‎;
+*   claims relating to the sale of goods on ‎\>x<‎‎;
 *   disputed refunds from individuals or brands; and
 *   complaints of poor quality goods received.
 
 ##### Inauthentic Content
 
-You may not share inauthentic content on ‎\>x<‎ that may deceive people or lead to harm. This includes:
+You may not share inauthentic content on ‎\>x<‎‎ that may deceive people or lead to harm. This includes:
 
 **Synthetic and Manipulated Media:** You may not share inauthentic media, including, manipulated, or out-of-context media that may result in widespread confusion on public issues, impact public safety, or cause serious harm (“misleading media”). We may use our own technology or receive reports through partnerships with third parties in order to determine if media have been manipulated or presented out of context. In situations where we are unable to reliably determine if it is misleading media, we may not take action.
 
@@ -1268,7 +1268,7 @@ Out-of-context: Media that is not manipulated, but is shared in a deceptive mann
 
 *   Sharing manipulated or out-of-context media in non-deceptive ways.
 
-**Malicious URLs:** You may not post malicious, harmful, or deceptive links on ‎\>x<‎ that may cause harm. This includes posting links that may damage or disrupt another person’s browser (malware), compromise a person’s privacy (phishing), and deceptive links that redirect people to unexpected destinations or mislead people about the website’s content.
+**Malicious URLs:** You may not post malicious, harmful, or deceptive links on ‎\>x<‎‎ that may cause harm. This includes posting links that may damage or disrupt another person’s browser (malware), compromise a person’s privacy (phishing), and deceptive links that redirect people to unexpected destinations or mislead people about the website’s content.
 
 ##### How we enforce
 
@@ -1279,7 +1279,7 @@ The following is a list of potential enforcement options for content that violat
 *   **Anti-spam challenges:** When we detect suspicious levels of activity, accounts may be locked and prompted to provide additional information (e.g., a phone number) or to solve a puzzle.
 *   **Denylisting URLs:** We denylist or provide warnings about URLs we believe to be unsafe. Read more about [unsafe links](https://help.x.com/en/safety-and-security/phishing-spam-and-malware-links.html), including how to appeal if we’ve falsely identified your URL as unsafe.
 *   **Restricting Reach:** This may include excluding posts from search results, trends, and recommended notifications, removing posts from the For You and Following timelines, restricting a post's discoverability to the author’s profile, restricting likes, replies, reposts, quote posts, bookmarks, share, pin to profile, or edit post, and downranking the post in replies.
-*   **Temporary loss of access to ‎\>x<‎ features or products:** We may temporarily limit or restrict access to ‎\>x<‎ features or products, including (but not limited to) posts, Edit post, Direct Messages, Spaces, Communities, or Live.
+*   **Temporary loss of access to ‎\>x<‎‎ features or products:** We may temporarily limit or restrict access to ‎\>x<‎‎ features or products, including (but not limited to) posts, Edit post, Direct Messages, Spaces, Communities, or Live.
 *   **Profile Modifications:** If your account is potentially confusing in terms of its affiliation, including as a non-compliant parody, commentary or fan account, we may require you to edit the content on your profile. If you violate this policy again after your first warning, your account may be suspended.
 *   **Suspension:** For severe violations, accounts will be permanently suspended at first detection. If the offense is an isolated incident or first offense, we may take a number of actions ranging from requiring deletion of one or more posts to temporarily locking account(s). In the case of a violation centering around the use of multiple accounts, you may be asked to choose one account to keep. The remaining accounts will be suspended.
 
@@ -1293,10 +1293,10 @@ If you believe we made a mistake, you can [submit an appeal](https://help.x.com/
 
 - - -
 
-‎\>x<‎'s civic integrity policy
-===============================
+‎\>x<‎‎'s civic integrity policy
+================================
 
-‎\>x<‎ enforces policies to prevent misleading information, suppression attempts, and intimidation during elections and other civic processes.
+‎\>x<‎‎ enforces policies to prevent misleading information, suppression attempts, and intimidation during elections and other civic processes.
 
 Civic Integrity
 
@@ -1308,7 +1308,7 @@ The Civic Integrity policy addresses misleading content that could affect partic
 
 ##### How we define Civic Processes
 
-‎\>x<‎ defines civic processes as events or procedures mandated, organized, and conducted by the governing and/or electoral body of a country, state, region, district, or municipality to address a matter of common concern through public participation. Some examples of civic processes may include:
+‎\>x<‎‎ defines civic processes as events or procedures mandated, organized, and conducted by the governing and/or electoral body of a country, state, region, district, or municipality to address a matter of common concern through public participation. Some examples of civic processes may include:
 
 *   Political elections
 *   Censuses
@@ -1345,12 +1345,12 @@ This includes, but is not limited to:
 
 ###### How we Support Civic Participation
 
-To support civic participation and transparency, ‎\>x<‎ relies on a combination of community-driven participation and platform moderation to promote accurate information and reduce the spread of misleading content:
+To support civic participation and transparency, ‎\>x<‎‎ relies on a combination of community-driven participation and platform moderation to promote accurate information and reduce the spread of misleading content:
 
 *   **Community Notes**
-*   Community Notes is a community-driven system that adds helpful, informative context to posts that may contain misleading information. Notes are written and rated by contributors, not by ‎\>x<‎. Notes are not used to enforce ‎\>x<‎ rules, do not represent ‎\>x<‎’s viewpoint and cannot be edited or modified by our teams. When enough contributors with diverse perspectives rate a note as helpful, it appears directly on the post. Notes do not trigger removals, labels, or reduced distribution.
+*   Community Notes is a community-driven system that adds helpful, informative context to posts that may contain misleading information. Notes are written and rated by contributors, not by ‎\>x<‎‎. Notes are not used to enforce ‎\>x<‎‎ rules, do not represent ‎\>x<‎‎’s viewpoint and cannot be edited or modified by our teams. When enough contributors with diverse perspectives rate a note as helpful, it appears directly on the post. Notes do not trigger removals, labels, or reduced distribution.
 *   **Civic Integrity Label**
-*   In certain cases, ‎\>x<‎ may apply a Civic Integrity label to posts that violate our Civic Integrity policy. This label is reserved for critical escalations. Posts that receive this label will have their reach restricted on ‎\>x<‎ by:
+*   In certain cases, ‎\>x<‎‎ may apply a Civic Integrity label to posts that violate our Civic Integrity policy. This label is reserved for critical escalations. Posts that receive this label will have their reach restricted on ‎\>x<‎‎ by:
     *   Excluding the post from search results, trends, and recommended notifications
     *   Removing the post from the For You and Following timelines
     *   Restricting the post’s visibility to the author’s profile only
@@ -1368,7 +1368,7 @@ Users can report content using our in-app reporting flow. When you select “Civ
 Trademark policy
 ================
 
-‎\>x<‎ protects intellectual property rights on the platform. Using another's trademark in a way that may mislead people about affiliation violates this policy.
+‎\>x<‎‎ protects intellectual property rights on the platform. Using another's trademark in a way that may mislead people about affiliation violates this policy.
 
 ##### Overview
 
@@ -1384,14 +1384,14 @@ Using another’s trademark in a way that may mislead or confuse people about yo
 
 ##### What is not a violation of this policy?
 
-Referencing another’s trademark is not automatically a violation of ‎\>x<‎'s trademark policy. Examples of non-violations include:
+Referencing another’s trademark is not automatically a violation of ‎\>x<‎‎'s trademark policy. Examples of non-violations include:
 
 *   using a trademark in a way that is outside the scope of the trademark registration e.g., in a different territory, or a different class of goods or services than that identified in the registration; and
 *   using a trademark in a nominative or other fair use manner. For more information, see our [Misleading and deceptive identities policy](https://help.x.com/en/rules-and-policies/authenticity).[](https://help.x.com/en/rules-and-policies/authenticity)
 
 ##### Who can report violations of this policy?
 
-‎\>x<‎ only investigates requests that are submitted by the trademark holder or their authorized representative e.g., a legal representative or other representative for a brand.
+‎\>x<‎‎ only investigates requests that are submitted by the trademark holder or their authorized representative e.g., a legal representative or other representative for a brand.
 
 ##### How can I report violations of this policy?
 
@@ -1414,9 +1414,9 @@ Learn more about [our range of enforcement options](https://help.x.com/rules-and
 Username squatting policy
 =========================
 
-Username squatting is prohibited on ‎\>x<‎. Inactive accounts with no profile image and no misleading intent are typically allowed, but buying or selling usernames violates the policy.
+Username squatting is prohibited on ‎\>x<‎‎. Inactive accounts with no profile image and no misleading intent are typically allowed, but buying or selling usernames violates the policy.
 
-Username squatting is prohibited by the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
+Username squatting is prohibited by the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
 
 Please note that if an account has had no updates, no profile image, and there is no intent to mislead, it typically means there's no name-squatting or impersonation. Note that we will not release squatted usernames except in cases of trademark infringement. If your report involves [trademark infringement](https://help.x.com/en/rules-and-policies/x-trademark-policy), please consult those policies for instructions for reporting these accounts.
 
@@ -1427,9 +1427,9 @@ Attempts to sell, buy, or solicit other forms of payment in exchange for usernam
 Abusive profile information
 ===========================
 
-‎\>x<‎'s policy against abusive behavior in profile names and bios.
+‎\>x<‎‎'s policy against abusive behavior in profile names and bios.
 
-[**‎\>x<‎ Rules:**](https://help.x.com/en/rules-and-policies/x-rules#hateful-conduct) You may not use your username, display name, or profile bio to engage in abusive behavior, such as targeted harassment or expressing hate towards a person, group, or protected category.
+[**‎\>x<‎‎ Rules:**](https://help.x.com/en/rules-and-policies/x-rules#hateful-conduct) You may not use your username, display name, or profile bio to engage in abusive behavior, such as targeted harassment or expressing hate towards a person, group, or protected category.
 
 ##### Rationale
 
@@ -1446,7 +1446,7 @@ We will review and take enforcement action against accounts that target an indiv
 
 We will not consider insults under this policy. However, we will still take action against these accounts if we receive reports about posts or Direct Messages that are in violation of our other policies. As always, context matters when we evaluate for abusive behavior and in determining appropriate enforcement actions.
 
-###### Do I need to be the target of this content for it to be a violation of the ‎\>x<‎ Rules?
+###### Do I need to be the target of this content for it to be a violation of the ‎\>x<‎‎ Rules?
 
 No, we review both first-person and bystander reports of such content.
 
@@ -1463,9 +1463,9 @@ If someone believes their account was suspended in error, they can [submit an ap
 Automated copyright claims for live video
 =========================================
 
-‎\>x<‎ and Periscope are testing technology designed to help copyright owners find and control unauthorized uses of their content on our platforms.
+‎\>x<‎‎ and Periscope are testing technology designed to help copyright owners find and control unauthorized uses of their content on our platforms.
 
-‎\>x<‎ and Periscope broadcasts that match copyrighted content may be disabled or have limited visibility.
+‎\>x<‎‎ and Periscope broadcasts that match copyrighted content may be disabled or have limited visibility.
 
 ##### What happens when a broadcast is claimed?
 
@@ -1473,37 +1473,37 @@ If one of your broadcasts is claimed because of an automated match, you will hav
 
 A claim may result in the removal of a broadcast, but will not create long-term penalties on your account. If we receive repeated claims within a few hours, we may temporarily limit your ability to broadcast.
 
-If you are a ‎\>x<‎ business partner and have questions regarding automated copyright claims, please reach out to your account manager.
+If you are a ‎\>x<‎‎ business partner and have questions regarding automated copyright claims, please reach out to your account manager.
 
 - - -
 
 Counterfeit policy
 ==================
 
-‎\>x<‎ prohibits the sale of or promoting the sale of counterfeit goods on the platform.
+‎\>x<‎‎ prohibits the sale of or promoting the sale of counterfeit goods on the platform.
 
 ##### What are counterfeit goods?
 
 Counterfeit goods are goods, including digital goods, that are promoted, sold, or otherwise distributed using a trademark or brand that is identical to, or substantially indistinguishable from, the registered trademark or brand of another, without authorization from the trademark or brand owner. Counterfeit goods attempt to deceive consumers into believing the counterfeit is a genuine product of the brand owner, or to represent themselves as faux, replicas or imitations of the genuine product.
 
-##### How is this policy different from ‎\>x<‎’s trademark policy?
+##### How is this policy different from ‎\>x<‎‎’s trademark policy?
 
-‎\>x<‎’s trademark policy applies to uses of trademarks that may mislead or confuse others about one’s brand affiliation, other than sale or promotion of counterfeit goods. ‎\>x<‎’s counterfeit policy applies to the sale or promotion of counterfeit goods.
+‎\>x<‎‎’s trademark policy applies to uses of trademarks that may mislead or confuse others about one’s brand affiliation, other than sale or promotion of counterfeit goods. ‎\>x<‎‎’s counterfeit policy applies to the sale or promotion of counterfeit goods.
 
-##### What is a violation of ‎\>x<‎’s counterfeit policy?
+##### What is a violation of ‎\>x<‎‎’s counterfeit policy?
 
-Selling or promoting counterfeit goods on the platform is a violation of ‎\>x<‎’s counterfeit policy. ‎\>x<‎’s counterfeit policy prohibits but is not limited to:
+Selling or promoting counterfeit goods on the platform is a violation of ‎\>x<‎‎’s counterfeit policy. ‎\>x<‎‎’s counterfeit policy prohibits but is not limited to:
 
 *   Non-genuine products that attempt to pass themselves off as genuine products of the trademark or brand owner.
 *   Products described as faux, replicas, or imitations, etc., using a trademark or brand name, without authorization of the trademark or brand owner.
 *   The offer, promotion, sale, or facilitation of unauthorized access to content, including digital goods.
 
-##### How does ‎\>x<‎ respond to counterfeit reports?
+##### How does ‎\>x<‎‎ respond to counterfeit reports?
 
 We review each report and do the following:
 
 *   If we determine that there is a violation of our counterfeit policy, we may suspend the account or disable access to the material.
-*   If you are an advertiser on the ‎\>x<‎ Ads Platform: Promoted content that violates this policy will be rejected and we may remove you from the ‎\>x<‎ Ads platform.
+*   If you are an advertiser on the ‎\>x<‎‎ Ads Platform: Promoted content that violates this policy will be rejected and we may remove you from the ‎\>x<‎‎ Ads platform.
 
 ##### What is not a counterfeit policy violation?
 
@@ -1513,7 +1513,7 @@ We review each report and do the following:
 
 ##### How do I report a counterfeit policy violation?
 
-If you are concerned about an account violating ‎\>x<‎’s counterfeit policy, please file a report through our [support form](https://help.x.com/forms/counterfeit). Using the appropriate form ensures we have all the information necessary to process your report quickly. Please provide all information requested in the form. If you submit a report with incomplete information, we will follow up with you to request that information. Please note that this will result in a delay in processing your report.
+If you are concerned about an account violating ‎\>x<‎‎’s counterfeit policy, please file a report through our [support form](https://help.x.com/forms/counterfeit). Using the appropriate form ensures we have all the information necessary to process your report quickly. Please provide all information requested in the form. If you submit a report with incomplete information, we will follow up with you to request that information. Please note that this will result in a delay in processing your report.
 
 If you have trouble using the form, try updating your browser or switching to another browser.
 
@@ -1527,24 +1527,24 @@ Learn more about [our range of enforcement options](https://help.x.com/rules-and
 
 - - -
 
-About public-interest exceptions on ‎\>x<‎
-==========================================
+About public-interest exceptions on ‎\>x<‎‎
+===========================================
 
 We may exceptionally allow posts from elected officials that violate our policies if they're in the public interest. Such posts are placed behind a notice and their reach is limited.
 
 ##### Defining the public interest
 
-‎\>x<‎ has clear policies on content and behavior that violates ‎\>x<‎ rules and we take the appropriate action against content and accounts that violate our rules. However, we recognize that sometimes it may be in the public interest to allow people to view posts that would otherwise violate our policies. We consider content to be in the public interest if it directly contributes to understanding or discussion of a matter of public concern.
+‎\>x<‎‎ has clear policies on content and behavior that violates ‎\>x<‎‎ rules and we take the appropriate action against content and accounts that violate our rules. However, we recognize that sometimes it may be in the public interest to allow people to view posts that would otherwise violate our policies. We consider content to be in the public interest if it directly contributes to understanding or discussion of a matter of public concern.
 
-In certain and rare instances, we may choose to leave up a post from an elected or government official that would otherwise violate our policies, given the significant public interest in knowing and being able to discuss their actions and statements. Instead we will place it behind a notice providing context about the rule violation that allows people to click through to see the post. Placing a post behind this notice also limits the ability to engage with the post through likes, Reposts, or sharing on ‎\>x<‎, and makes sure the post isn't algorithmically recommended by ‎\>x<‎. These actions are meant to limit the post’s reach while maintaining the public’s ability to view and discuss it.
+In certain and rare instances, we may choose to leave up a post from an elected or government official that would otherwise violate our policies, given the significant public interest in knowing and being able to discuss their actions and statements. Instead we will place it behind a notice providing context about the rule violation that allows people to click through to see the post. Placing a post behind this notice also limits the ability to engage with the post through likes, Reposts, or sharing on ‎\>x<‎‎, and makes sure the post isn't algorithmically recommended by ‎\>x<‎‎. These actions are meant to limit the post’s reach while maintaining the public’s ability to view and discuss it.
 
 ##### When is it in the public interest to preserve access to a post?
 
-We decide whether a post that would otherwise violate the ‎\>x<‎ Rules is in the public interest using the following criteria and process:
+We decide whether a post that would otherwise violate the ‎\>x<‎‎ Rules is in the public interest using the following criteria and process:
 
 ###### Criteria for exceptions
 
-1.  The post violates one or more [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules);
+1.  The post violates one or more [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules);
 2.  The post was shared by a high profile account; and,
 3.  The account represents a current or potential member of a local, state, national, or supra-national governmental or legislative body:
     1.  Current holders of an elected or appointed leadership position in a governmental or legislative body, OR
@@ -1559,7 +1559,7 @@ We decide whether a post that would otherwise violate the ‎\>x<‎ Rules is in
 
 ##### How we balance risk of harm vs. the public interest
 
-The public interest exception does not mean that any eligible public official can post whatever they want, even if it violates the ‎\>x<‎ Rules. When deciding whether to remove a post or place it behind a notice, we weigh the potential risk and severity of harm against the public-interest value of the post. Where the risk of harm is higher and/or more severe, we are less likely to make an exception. We are more likely to apply the notice to a violative post if:
+The public interest exception does not mean that any eligible public official can post whatever they want, even if it violates the ‎\>x<‎‎ Rules. When deciding whether to remove a post or place it behind a notice, we weigh the potential risk and severity of harm against the public-interest value of the post. Where the risk of harm is higher and/or more severe, we are less likely to make an exception. We are more likely to apply the notice to a violative post if:
 
 *   The post is directed at other government or elected officials or institutions as part of a public debate or call to protest;
 *   There is a larger point to the post that is relevant to the author or target’s public role;
@@ -1573,47 +1573,47 @@ We are more likely to remove the post without applying the notice if:
 
 We recognize the desire for these decisions to be clearcut yes/no binaries. Unfortunately, the reality is that they can't be. This is new territory for everyone – a service being used by world leaders to communicate directly to their constituents or other leaders, and at times, announce policy – and every decision we make sets a new precedent. We believe it is critical that we evaluate every case individually and in a way that accounts for context and history. Over time, as we evaluate more posts and make more of these decisions, we will be establishing a case history that makes these calls easier to make.
 
-The table below provides a high-level overview of the thinking behind how we evaluate whether to remove or apply the notice across a range of the ‎\>x<‎ Rules. As with all our policies, we continue to respect local laws and balance other principles, including freedom of expression, when enforcing our rules. Even when content qualifies for the public-interest exception, we will continue to comply with applicable local laws, as provided by our [country-withheld content](https://help.x.com/en/rules-and-policies/post-withheld-by-country) policy.
+The table below provides a high-level overview of the thinking behind how we evaluate whether to remove or apply the notice across a range of the ‎\>x<‎‎ Rules. As with all our policies, we continue to respect local laws and balance other principles, including freedom of expression, when enforcing our rules. Even when content qualifies for the public-interest exception, we will continue to comply with applicable local laws, as provided by our [country-withheld content](https://help.x.com/en/rules-and-policies/post-withheld-by-country) policy.
 
 ###### When we're less likely to make exceptions
 
 **[Terrorism / violent extremism](https://help.x.com/rules-and-policies/perpetrators-of-violent-attacks): _You may not threaten or promote terrorism or violent extremism._**
 
-There is no place on ‎\>x<‎ for terrorist organizations or violent extremist groups and individuals who affiliate with and promote their illicit activities. Given the severe physical harm that can result from the activities of these groups, we do not anticipate cases where the public-interest exception would apply.
+There is no place on ‎\>x<‎‎ for terrorist organizations or violent extremist groups and individuals who affiliate with and promote their illicit activities. Given the severe physical harm that can result from the activities of these groups, we do not anticipate cases where the public-interest exception would apply.
 
 **[Violence](https://help.x.com/en/rules-and-policies/violent-content): _You may not threaten violence against an individual or a group of people. We also prohibit the glorification of violence._**
 
-Content that threatens or glorifies violence can result in some of the most severe and immediate harms our rules are meant to address, and public-interest exceptions are therefore unlikely. We will especially err on the side of removal in cases where there is evidence the content may be leading to actual or likely offline harm. In very rare instances, we may decide that content is worthy of a public-interest exception if there is a more attenuated connection to actual violence, or if ‎\>x<‎ is the only source of the information.
+Content that threatens or glorifies violence can result in some of the most severe and immediate harms our rules are meant to address, and public-interest exceptions are therefore unlikely. We will especially err on the side of removal in cases where there is evidence the content may be leading to actual or likely offline harm. In very rare instances, we may decide that content is worthy of a public-interest exception if there is a more attenuated connection to actual violence, or if ‎\>x<‎‎ is the only source of the information.
 
 **[Illegal or certain regulated goods or services](https://help.x.com/en/rules-and-policies/illegal-regulated-behaviors): _You may not use our service for any unlawful purpose or in furtherance of illegal activities. This includes selling, buying, or facilitating transactions in illegal goods or services, as well as certain types of regulated goods or services._**
 
-In an effort to address the potential for offline harm, we do not allow the use of ‎\>x<‎ for any unlawful behavior or to further illegal activities. In rare instances, for example if there is significant documentary or accountability value in preserving the content as a matter of public record, we may choose to leave the content up behind the notice.
+In an effort to address the potential for offline harm, we do not allow the use of ‎\>x<‎‎ for any unlawful behavior or to further illegal activities. In rare instances, for example if there is significant documentary or accountability value in preserving the content as a matter of public record, we may choose to leave the content up behind the notice.
 
 **[Suicide or self-harm](https://help.x.com/rules-and-policies/glorifying-self-harm.html): _You may not promote or encourage suicide or self-harm._**
 
 Social contagion as a result of self-harming content is a severe and immediate harm that can occur on the service, and the public-interest exception is unlikely to override the potential for offline harm. We may sometimes leave content up behind the notice for cases of hyperbolic political statements, particularly if they target other public figures in the context of some relevant public debate. But we will err toward removal for content that targets private figures or where it is likely to cause offline harm.
 
-**[Election integrity](https://help.x.com/rules-and-policies/election-integrity-policy.html): _You may not use ‎\>x<‎’s services for the purpose of manipulating or interfering in elections. This includes posting or sharing content that may suppress voter turnout or mislead people about when, where, or how to vote._**
+**[Election integrity](https://help.x.com/rules-and-policies/election-integrity-policy.html): _You may not use ‎\>x<‎‎’s services for the purpose of manipulating or interfering in elections. This includes posting or sharing content that may suppress voter turnout or mislead people about when, where, or how to vote._**
 
-Participation in free and fair elections is a fundamental human right — and ‎\>x<‎ views activity that interferes in someone’s ability to participate in an election, or which attempts to mislead about or deter them from participating, as a significant harm. There may be high public interest in the fact that an official has shared violative content, but, given the severity of the harm if viewers are misled or influenced by the content, it is very unlikely that such content would remain on the platform.
+Participation in free and fair elections is a fundamental human right — and ‎\>x<‎‎ views activity that interferes in someone’s ability to participate in an election, or which attempts to mislead about or deter them from participating, as a significant harm. There may be high public interest in the fact that an official has shared violative content, but, given the severity of the harm if viewers are misled or influenced by the content, it is very unlikely that such content would remain on the platform.
 
 **[Private information](https://help.x.com/rules-and-policies/personal-information.html): _You may not publish or post other people's private information (such as home phone number and address) without their express authorization and permission. We also prohibit threatening to expose private information or incentivizing others to do so._**
 
-Sharing the personal information of an individual has the potential to generate severe and immediate harm both on and off ‎\>x<‎, and public-interest exceptions are unlikely to outweigh this harm, given the need to protect victims. However, there may be high public interest in the fact that an official is threatening to share violative content, and we may make exceptions where the personal information itself is not present.
+Sharing the personal information of an individual has the potential to generate severe and immediate harm both on and off ‎\>x<‎‎, and public-interest exceptions are unlikely to outweigh this harm, given the need to protect victims. However, there may be high public interest in the fact that an official is threatening to share violative content, and we may make exceptions where the personal information itself is not present.
 
 ###### When we're more likely to make exceptions
 
 **[Hateful conduct](https://help.x.com/rules-and-policies/hateful-conduct-policy.html):** _Content promoting violence against, threatening, or harassing other people on the basis of race, ethnicity, national origin, sexual orientation, gender, gender identity, religious affiliation, age, disability, or serious disease. This includes content that dehumanizes or incites fear about people based on their protected characteristics._
 
-‎\>x<‎ stands for the value of direct access to powerful figures, and maintaining a robust public record provides benefits to accountability. This value will be weighed against the likelihood and severity of actual or potential offline harm associated with a violation of these policies. For example, we may leave political statements that are part of a public debate up behind a notice. We take various factors into account when assessing for Hateful Conduct and will determine the penalty, such as making the content less visible or removing, based on the evidence of actual or likelihood of offline harm.
+‎\>x<‎‎ stands for the value of direct access to powerful figures, and maintaining a robust public record provides benefits to accountability. This value will be weighed against the likelihood and severity of actual or potential offline harm associated with a violation of these policies. For example, we may leave political statements that are part of a public debate up behind a notice. We take various factors into account when assessing for Hateful Conduct and will determine the penalty, such as making the content less visible or removing, based on the evidence of actual or likelihood of offline harm.
 
 **[Abuse / harassment](https://help.x.com/rules-and-policies/abusive-behavior.html):** _You may not engage in the targeted harassment of someone, or incite other people to do so. This includes content denying that mass murder or other mass casualty events took place, where we can verify that the event occurred, and when the content is shared with abusive context or using aggressive insults with the purpose of harassing or intimidating others._
 
-‎\>x<‎ stands for the value of direct access to government and elected officials, and maintaining a robust public record provides benefits to accountability. This value will be weighed against the severity of the harm associated with the violation of these policies and the likelihood of offline harm. For example, insults may be present in posts related to heated debate over matters of public policy. We are more likely to remove a post if the content targets a private individual without any relevant political context.
+‎\>x<‎‎ stands for the value of direct access to government and elected officials, and maintaining a robust public record provides benefits to accountability. This value will be weighed against the severity of the harm associated with the violation of these policies and the likelihood of offline harm. For example, insults may be present in posts related to heated debate over matters of public policy. We are more likely to remove a post if the content targets a private individual without any relevant political context.
 
 **[Sensitive media](https://help.x.com/en/rules-and-policies/adult-content): _You may not share any media that depicts excessively graphic or gruesome content related to death, violence or severe physical harm, or violent content that is shared for sadistic purposes._**
 
-‎\>x<‎ stands for the value of direct access to powerful figures, and maintaining a robust public record for an important historical event provides benefits to accountability. This value will be weighed against the likelihood and severity of the actual or potential harm associated with the violation of this policy.
+‎\>x<‎‎ stands for the value of direct access to powerful figures, and maintaining a robust public record for an important historical event provides benefits to accountability. This value will be weighed against the likelihood and severity of the actual or potential harm associated with the violation of this policy.
 
 ###### Note
 
@@ -1621,16 +1621,16 @@ Given the acute harm that media involving child sexual exploitation, non-consens
 
 - - -
 
-About ‎\>x<‎ limits
-===================
+About ‎\>x<‎‎ limits
+====================
 
-‎\>x<‎ enforces rate limits on account actions to maintain reliability and reduce errors. Learn what limits apply, why they exist, and how to stay within them.
+‎\>x<‎‎ enforces rate limits on account actions to maintain reliability and reduce errors. Learn what limits apply, why they exist, and how to stay within them.
 
 ##### Why have limits?
 
-Limits alleviate some of the strain on the behind-the-scenes part of ‎\>x<‎ and reduce downtime and error pages. For the sake of reliability, we've placed some limits on the account actions below.
+Limits alleviate some of the strain on the behind-the-scenes part of ‎\>x<‎‎ and reduce downtime and error pages. For the sake of reliability, we've placed some limits on the account actions below.
 
-##### Current ‎\>x<‎ limits
+##### Current ‎\>x<‎‎ limits
 
 The current technical limits for accounts are:
 
@@ -1642,7 +1642,7 @@ The current technical limits for accounts are:
 
 These limits include actions from all devices, including web, mobile, phone, API, etc. API requests from all third-party applications are tracked against the hourly API limit. People who use multiple third-party applications with their account will therefore reach the API limit more quickly.
 
-These limits may be temporarily reduced during periods of heavy site usage. In such cases, we will post an update on the [‎\>x<‎ status](https://status.twitterstat.us/) site.
+These limits may be temporarily reduced during periods of heavy site usage. In such cases, we will post an update on the [‎\>x<‎‎ status](https://status.twitterstat.us/) site.
 
 ##### What happens if I hit a limit?
 
@@ -1659,25 +1659,25 @@ If you've hit a follow limit, please see this [follow limit troubleshooting](htt
 About specific instances when a post’s reach may be limited
 ===========================================================
 
-‎\>x<‎ limits post reach to protect user experience when content violates policies or fails quality checks. This isn't about your opinions—it's about safety and relevance.
+‎\>x<‎‎ limits post reach to protect user experience when content violates policies or fails quality checks. This isn't about your opinions—it's about safety and relevance.
 
-People may express themselves on ‎\>x<‎ as long as they do not violate our [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). We do not block, limit, or remove content based on an individual’s views or opinions. In some situations, your post may not be seen by everyone, as outlined below:
+People may express themselves on ‎\>x<‎‎ as long as they do not violate our [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). We do not block, limit, or remove content based on an individual’s views or opinions. In some situations, your post may not be seen by everyone, as outlined below:
 
-##### 1\. Violation of the ‎\>x<‎ Rules
+##### 1\. Violation of the ‎\>x<‎‎ Rules
 
-Where appropriate, we will restrict the reach of posts that violate our policies and create a negative experience for other users by making the post less discoverable on ‎\>x<‎. Learn more here about our [range of enforcement options](https://help.x.com/en/rules-and-policies/enforcement-options).
+Where appropriate, we will restrict the reach of posts that violate our policies and create a negative experience for other users by making the post less discoverable on ‎\>x<‎‎. Learn more here about our [range of enforcement options](https://help.x.com/en/rules-and-policies/enforcement-options).
 
 ##### 2\. Tools and controls
 
-We’ve developed a set of tools that enable people to control what they see on ‎\>x<‎.
+We’ve developed a set of tools that enable people to control what they see on ‎\>x<‎‎.
 
-*   Block — Block enables people to prevent someone from seeing their content or contacting them when logged in to ‎\>x<‎.
+*   Block — Block enables people to prevent someone from seeing their content or contacting them when logged in to ‎\>x<‎‎.
 *   Mute — Mute enables people to avoid content they don’t want to see without letting other people know they’ve been muted. People can mute other accounts, specific keywords from appearing in Notifications, their Home timeline, and entire conversations.
 *   Notification filters — We enable people to filter their notifications so they do not need to see posts from certain types of accounts, like those without a profile photo, unverified email address or phone numbers, and from accounts they do not follow.
 
 ##### 3\. Quality and safety ranking
 
-We are constantly working on improving core parts of the ‎\>x<‎ experience, including the timeline, conversations, and [search](https://help.x.com/en/using-x/x-search) so that people see content that they are most interested in and contributes to the conversation in a meaningful way, such as content that is relevant, credible, and safe.
+We are constantly working on improving core parts of the ‎\>x<‎‎ experience, including the timeline, conversations, and [search](https://help.x.com/en/using-x/x-search) so that people see content that they are most interested in and contributes to the conversation in a meaningful way, such as content that is relevant, credible, and safe.
 
 We have also developed "safe search" functionality which removes posts that contain potentially sensitive content and posts from blocked and muted accounts from search results. As part of this, our team has been working on identifying and collapsing potentially abusive and low-quality replies so the most relevant conversations are brought forward. These post replies are still accessible to those who seek them out.
 
@@ -1685,13 +1685,13 @@ We use a variety of behavior-based signals to inform how we rank content, such a
 
 ##### 4\. Experiments
 
-We are constantly running experiments on ‎\>x<‎ which may limit the reach of certain posts. If we decide to make a feature or experience generally available, we will update the community and this Help Center page.
+We are constantly running experiments on ‎\>x<‎‎ which may limit the reach of certain posts. If we decide to make a feature or experience generally available, we will update the community and this Help Center page.
 
 ##### 5\. Legal, quality, and technical issues
 
-We may limit a post’s reach if it violates our [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) or applicable laws, or is determined to be low quality. For more information on instances where we may withhold a post in a specific country, please see this Help Center [article](https://help.x.com/en).
+We may limit a post’s reach if it violates our [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) or applicable laws, or is determined to be low quality. For more information on instances where we may withhold a post in a specific country, please see this Help Center [article](https://help.x.com/en).
 
-Some people report issues related to their posts not appearing on ‎\>x<‎ or their replies detaching from an original post that happen outside of enforcement actions and safety features. These cases may be the result of a post being identified as spam by our systems or may be due to some current technical issues and limitations of the service. We use @Support to update the community about technical issues like these.
+Some people report issues related to their posts not appearing on ‎\>x<‎‎ or their replies detaching from an original post that happen outside of enforcement actions and safety features. These cases may be the result of a post being identified as spam by our systems or may be due to some current technical issues and limitations of the service. We use @Support to update the community about technical issues like these.
 
 If you notice other instances where posts are not appearing, we encourage you to let us know by [reporting the issue](https://help.x.com/forms).
 
@@ -1700,19 +1700,19 @@ If you notice other instances where posts are not appearing, we encourage you to
 How we enforce our rules
 ========================
 
-‎\>x<‎ uses a range of enforcement actions at the post, direct message, and account levels. Learn how we limit visibility, remove content, and suspend accounts.
+‎\>x<‎‎ uses a range of enforcement actions at the post, direct message, and account levels. Learn how we limit visibility, remove content, and suspend accounts.
 
 ##### Our range of enforcement options
 
-When we take enforcement actions, we may do so either on a specific piece of content (e.g., an individual post or Direct Message), on an account, or employ a combination of these options. In some instances, this is because the behavior violates the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Other times, it may be in response to a valid legal request from an authorized entity in a given country. Below are some of the enforcement actions that we may take.
+When we take enforcement actions, we may do so either on a specific piece of content (e.g., an individual post or Direct Message), on an account, or employ a combination of these options. In some instances, this is because the behavior violates the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Other times, it may be in response to a valid legal request from an authorized entity in a given country. Below are some of the enforcement actions that we may take.
 
 ###### Post-level enforcement
 
-We take action at the post level when a specific post violates the ‎\>x<‎ Rules, including posts that share or reproduce other posts by posting screenshots, quote-posting, or sharing post URLs that violate our Rules.
+We take action at the post level when a specific post violates the ‎\>x<‎‎ Rules, including posts that share or reproduce other posts by posting screenshots, quote-posting, or sharing post URLs that violate our Rules.
 
 A few of the ways in which we might take action at the post level include:
 
-**Limiting post visibility:** Where appropriate, we will restrict the reach of posts that violate our policies and create a negative experience for other users by making the post less discoverable on ‎\>x<‎. This can include:
+**Limiting post visibility:** Where appropriate, we will restrict the reach of posts that violate our policies and create a negative experience for other users by making the post less discoverable on ‎\>x<‎‎. This can include:
 
 *   Excluding the post from search results, trends, and recommended notifications
 *   Removing the post from the For you and Following timelines
@@ -1724,7 +1724,7 @@ A few of the ways in which we might take action at the post level include:
 
 Authors will be able to submit an appeal on the label if they think we incorrectly limited their post’s visibility.
 
-**Requiring post removal:** When we determine that a post violated the ‎\>x<‎ Rules and the violation is severe enough to warrant post removal, we will require the violator to remove it before they can post again. They will need to go through the process of removing the violating post or [appealing](https://help.x.com/en/forms/account-access/appeals.html) our removal request if they believe we made an error. The post will be hidden from public view with a [notice](https://help.x.com/en/rules-and-policies/notices-on-x.html) during this process.
+**Requiring post removal:** When we determine that a post violated the ‎\>x<‎‎ Rules and the violation is severe enough to warrant post removal, we will require the violator to remove it before they can post again. They will need to go through the process of removing the violating post or [appealing](https://help.x.com/en/forms/account-access/appeals.html) our removal request if they believe we made an error. The post will be hidden from public view with a [notice](https://help.x.com/en/rules-and-policies/notices-on-x.html) during this process.
 
 **Labeling a post:** If we determine a post contains misleading or disputed information per our policies that could potentially lead to harm, we may [add a label](https://help.x.com/en/rules-and-policies/notices-on-x.html) to the content to provide context and additional information to users. In these cases, [Community Notes](https://help.x.com/en/using-x/community-notes) may also be visible on posts to provide additional context.
 
@@ -1738,7 +1738,7 @@ Stopping conversations between a reported violator and the reporter’s account:
 
 ###### Account-level enforcement
 
-We take action to suspend an account if we determine that a user has engaged in repeated violations of our policies and/or violated specific policies that cause significant risk to ‎\>x<‎ (i.e. posting illegal content, attempts to manipulate our platform or spam users, using our platform to incite violence, etc.) or pose a threat to our users (fraud, user privacy violations, violent threats, targeted harassment, etc.).
+We take action to suspend an account if we determine that a user has engaged in repeated violations of our policies and/or violated specific policies that cause significant risk to ‎\>x<‎‎ (i.e. posting illegal content, attempts to manipulate our platform or spam users, using our platform to incite violence, etc.) or pose a threat to our users (fraud, user privacy violations, violent threats, targeted harassment, etc.).
 
 **Placing an account in read-only mode:** We may temporarily limit an account’s ability to post, Repost, or Like. The user can read their timelines and will only be able to send Direct Messages to their followers.
 
@@ -1756,22 +1756,22 @@ Users can appeal account suspensions if they believe we made an error. They can 
 
 - - -
 
-‎\>x<‎ Moments guidelines and principles
-========================================
+‎\>x<‎‎ Moments guidelines and principles
+=========================================
 
-‎\>x<‎ Moments are curated collections of posts about current events, topics, or stories. Understand how ‎\>x<‎ selects and curates Moments and the principles behind the curation process.
+‎\>x<‎‎ Moments are curated collections of posts about current events, topics, or stories. Understand how ‎\>x<‎‎ selects and curates Moments and the principles behind the curation process.
 
-##### How does ‎\>x<‎ curate Moments?
+##### How does ‎\>x<‎‎ curate Moments?
 
-Out of hundreds of millions of posts a day, Moments surface the best of what’s happening on ‎\>x<‎. Through Moments, millions of people can enjoy the power of ‎\>x<‎—at the center of a protest, the front row at the Oscars, on the field at the World Cup, or from outer space. What you see on ‎\>x<‎ is what’s happening in the world.
+Out of hundreds of millions of posts a day, Moments surface the best of what’s happening on ‎\>x<‎‎. Through Moments, millions of people can enjoy the power of ‎\>x<‎‎—at the center of a protest, the front row at the Oscars, on the field at the World Cup, or from outer space. What you see on ‎\>x<‎‎ is what’s happening in the world.
 
 Moments are created in multiple ways. Some Moments, such as those covering sporting events or TV shows, are created algorithmically to reflect the unfolding conversation while the event is happening. Others are prepared manually by our Curation team, following standards and guidelines that are explained in more detail below.
 
 ##### The Curation team
 
-The Curation team’s goal is to find and highlight great posts, including text, video, GIFs and live streams, that provide insight and context to the conversations happening right now on ‎\>x<‎. Curators don’t act as reporters or creators of original work, they organize and present compelling content that already exists on ‎\>x<‎. This content appears in Moments, explanatory content on Trends, in lists and more.
+The Curation team’s goal is to find and highlight great posts, including text, video, GIFs and live streams, that provide insight and context to the conversations happening right now on ‎\>x<‎‎. Curators don’t act as reporters or creators of original work, they organize and present compelling content that already exists on ‎\>x<‎‎. This content appears in Moments, explanatory content on Trends, in lists and more.
 
-Our curators are a global, multilingual team looking for the best things happening on ‎\>x<‎ across news, sports, entertainment, and fun. We currently serve 16 markets in five languages (English, Japanese, Arabic, Spanish and Portuguese). Curators receive regular training on accuracy, impartiality, and identifying high-quality content.
+Our curators are a global, multilingual team looking for the best things happening on ‎\>x<‎‎ across news, sports, entertainment, and fun. We currently serve 16 markets in five languages (English, Japanese, Arabic, Spanish and Portuguese). Curators receive regular training on accuracy, impartiality, and identifying high-quality content.
 
 ##### Curation policy
 
@@ -1781,34 +1781,34 @@ We aim to uphold high standards of accuracy, impartiality and fairness in our cu
 
 Moments are intended to feature compelling, original, and diverse content. When selecting posts and video for a Moment, we consider the content and media as well as the avatar and username of the poster.
 
-*   Impartiality: We make data-driven decisions when choosing posts around controversial topics, seeking posts already receiving significant engagement on ‎\>x<‎. On topics of public debate, we seek to represent a variety of viewpoints whenever feasible. Curators receive ongoing training on impartiality and strive to objectively reflect the conversation as it appears on the platform.
+*   Impartiality: We make data-driven decisions when choosing posts around controversial topics, seeking posts already receiving significant engagement on ‎\>x<‎‎. On topics of public debate, we seek to represent a variety of viewpoints whenever feasible. Curators receive ongoing training on impartiality and strive to objectively reflect the conversation as it appears on the platform.
 *   Accuracy: Our goal is to highlight quality posts that represent accurate information. Our team receives regular training on social media verification practices and most Moments undergo a review process before they are featured.
-*   Corrections: If we become aware that we have highlighted inaccurate information, we will update the Moment with a visible correction and issue an updated post. In rare cases, we may delete the Moment and post a retraction using the relevant country ‎\>x<‎ account.
+*   Corrections: If we become aware that we have highlighted inaccurate information, we will update the Moment with a visible correction and issue an updated post. In rare cases, we may delete the Moment and post a retraction using the relevant country ‎\>x<‎‎ account.
 *   Standards: Profanity, violence, nudity and other types of potentially sensitive content are avoided except when it’s necessary to highlight a newsworthy conversation. We will not include content that promotes or depicts illegal conduct. Any Moment that may contain potentially sensitive content will include a warning.
 
 ##### Avoiding conflicts of interest
 
-Our Curation team isn’t responsible for driving revenue, user growth, or managing ‎\>x<‎’s partner relationships. We feature posts and videos, and select Moments topics based on what best serves our audience. These decisions aren’t influenced by advertisers, partners, or ‎\>x<‎’s business interests.
+Our Curation team isn’t responsible for driving revenue, user growth, or managing ‎\>x<‎‎’s partner relationships. We feature posts and videos, and select Moments topics based on what best serves our audience. These decisions aren’t influenced by advertisers, partners, or ‎\>x<‎‎’s business interests.
 
-The Curation team will generally avoid creating Moments that cover our industry, our company, or our competitors. If ‎\>x<‎, or its competitors, become a significant part of the conversation on the platform (for instance, if the issue becomes a [trending topic](https://help.x.com/en/using-x/x-trending-faqs)), our Curation team may curate a factual summary of the conversation, including a response from the company where available.
+The Curation team will generally avoid creating Moments that cover our industry, our company, or our competitors. If ‎\>x<‎‎, or its competitors, become a significant part of the conversation on the platform (for instance, if the issue becomes a [trending topic](https://help.x.com/en/using-x/x-trending-faqs)), our Curation team may curate a factual summary of the conversation, including a response from the company where available.
 
 ##### Selecting Moments topics
 
-Moments highlight remarkable posts that are engaging, informative or unique. They should appeal to a broad audience and the content should be appropriate for all parts of the ‎\>x<‎ community.
+Moments highlight remarkable posts that are engaging, informative or unique. They should appeal to a broad audience and the content should be appropriate for all parts of the ‎\>x<‎‎ community.
 
-Some Moments will reflect world and media events, while others will be based on unique “only on ‎\>x<‎” content. We select Moments topics based on what people are discussing on ‎\>x<‎. When curating around controversial topics, we look to demonstrably large conversations on ‎\>x<‎ and big news in the region’s mainstream press.
+Some Moments will reflect world and media events, while others will be based on unique “only on ‎\>x<‎‎” content. We select Moments topics based on what people are discussing on ‎\>x<‎‎. When curating around controversial topics, we look to demonstrably large conversations on ‎\>x<‎‎ and big news in the region’s mainstream press.
 
-We avoid creating Moments that may invade privacy, encourage illegal activities, or exploit or harm minors. Content that violates the ‎\>x<‎ rules will never be featured. We do not duplicate curated collections or sets of posts embedded on third-party websites, or those reposted from a single ‎\>x<‎ account.
+We avoid creating Moments that may invade privacy, encourage illegal activities, or exploit or harm minors. Content that violates the ‎\>x<‎‎ rules will never be featured. We do not duplicate curated collections or sets of posts embedded on third-party websites, or those reposted from a single ‎\>x<‎‎ account.
 
 ##### Selecting great posts
 
-Moments is about highlighting the smart, witty, and innovative content created by people on ‎\>x<‎. We will be faithful to individual voices when we include them in Moments, and will not include posts in a way that misleads, substantially changes a post’s original context, or includes content from protected accounts. We avoid featuring content created by ‎\>x<‎ employees.
+Moments is about highlighting the smart, witty, and innovative content created by people on ‎\>x<‎‎. We will be faithful to individual voices when we include them in Moments, and will not include posts in a way that misleads, substantially changes a post’s original context, or includes content from protected accounts. We avoid featuring content created by ‎\>x<‎‎ employees.
 
 ##### Annotations
 
-Some Moments created by the ‎\>x<‎ Curation team may include additional text beneath the title or between posts, called Annotations. This text is meant to add context to the Moment and may be a summary of a developing situation, historical details, or a translation of a post in the Moment. If Annotations are not sourced from a post in the Moment, they should be easily verifiable or attributed to a source.
+Some Moments created by the ‎\>x<‎‎ Curation team may include additional text beneath the title or between posts, called Annotations. This text is meant to add context to the Moment and may be a summary of a developing situation, historical details, or a translation of a post in the Moment. If Annotations are not sourced from a post in the Moment, they should be easily verifiable or attributed to a source.
 
-If you have a comment, question, or concern about the curated content you see on ‎\>x<‎ Moments, let us know.
+If you have a comment, question, or concern about the curated content you see on ‎\>x<‎‎ Moments, let us know.
 
 - - -
 
@@ -1828,7 +1828,7 @@ Whether or not a certain use of copyrighted material constitutes a fair use is u
 *   The effect on the copied work’s value.
     *   Will the copying harm the potential market for the copyrighted work by effectively creating a substitute or replacement for that work? If so, the use is probably not fair use.
 
-Fair use determinations are made on a case by case basis, and there is no clear formula to determine whether a use may be found to be fair. If you are unsure whether a particular use of copyrighted work might be a fair use, you may want to seek legal advice. ‎\>x<‎ is unable to advise whether your use may be considered fair use or not.
+Fair use determinations are made on a case by case basis, and there is no clear formula to determine whether a use may be found to be fair. If you are unsure whether a particular use of copyrighted work might be a fair use, you may want to seek legal advice. ‎\>x<‎‎ is unable to advise whether your use may be considered fair use or not.
 
 For more information on fair use:
 
@@ -1842,15 +1842,15 @@ For more information on fair use:
 Our approach to policy development and enforcement philosophy
 =============================================================
 
-‎\>x<‎ is reflective of real conversations happening in the world and that sometimes includes perspectives that may be offensive, controversial, and/or bigoted to others. While we welcome everyone to express themselves on our service, we will not tolerate behavior that harasses, threatens, or uses fear to silence the voices of others.
+‎\>x<‎‎ is reflective of real conversations happening in the world and that sometimes includes perspectives that may be offensive, controversial, and/or bigoted to others. While we welcome everyone to express themselves on our service, we will not tolerate behavior that harasses, threatens, or uses fear to silence the voices of others.
 
-We have the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) in place to help ensure everyone feels safe expressing their beliefs and we strive to enforce them with uniform consistency. Learn more about [different enforcement actions](https://support.x.com/articles/20175435).
+We have the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) in place to help ensure everyone feels safe expressing their beliefs and we strive to enforce them with uniform consistency. Learn more about [different enforcement actions](https://support.x.com/articles/20175435).
 
 ##### Our policy development process
 
 Creating a new policy or making a policy change requires in-depth research around trends in online behavior, developing clear external language that sets expectations around what’s allowed, and creating enforcement guidance for reviewers that can be scaled across millions of posts.
 
-While drafting policy language, we gather feedback from a variety of internal teams as well as our Trust & Safety Council. This is vital to ensure we are considering global perspectives around the changing nature of online speech, including how our rules are applied and interpreted in different cultural and social contexts. Finally, we train our global review teams, update the ‎\>x<‎ Rules, and start enforcing the new policy.
+While drafting policy language, we gather feedback from a variety of internal teams as well as our Trust & Safety Council. This is vital to ensure we are considering global perspectives around the changing nature of online speech, including how our rules are applied and interpreted in different cultural and social contexts. Finally, we train our global review teams, update the ‎\>x<‎‎ Rules, and start enforcing the new policy.
 
 ##### Our enforcement philosophy
 
@@ -1878,11 +1878,11 @@ We start from a position of assuming that people do not intend to violate our Ru
 
 ###### What is the severity of the violation?
 
-Certain types of behavior may pose serious safety and security risks and/or result in physical, emotional, and financial hardship for the people involved. These egregious violations of the ‎\>x<‎ Rules — such as posting violent threats, non-consensual intimate media, or content that sexually exploits children — result in the immediate and permanent suspension of an account. Other violations could lead to a range of different steps, like requiring someone to remove the offending post(s) and/or temporarily limiting their ability to post new post(s).
+Certain types of behavior may pose serious safety and security risks and/or result in physical, emotional, and financial hardship for the people involved. These egregious violations of the ‎\>x<‎‎ Rules — such as posting violent threats, non-consensual intimate media, or content that sexually exploits children — result in the immediate and permanent suspension of an account. Other violations could lead to a range of different steps, like requiring someone to remove the offending post(s) and/or temporarily limiting their ability to post new post(s).
 
 ###### Is the behavior newsworthy and in the legitimate public interest?
 
-‎\>x<‎ moves at the speed of public consciousness and people come to the service to stay informed about what matters. Exposure to different viewpoints can help people learn from one another, become more tolerant, and make decisions about the type of society we want to live in.
+‎\>x<‎‎ moves at the speed of public consciousness and people come to the service to stay informed about what matters. Exposure to different viewpoints can help people learn from one another, become more tolerant, and make decisions about the type of society we want to live in.
 
 To help ensure people have an opportunity to see every side of an issue, there may be the rare occasion when we allow controversial content or behavior which may otherwise violate our Rules to remain on our service because we believe there is a legitimate public interest in its availability. Each situation is evaluated on a case by case basis and ultimately decided upon by a cross-functional team.
 
@@ -1890,48 +1890,48 @@ Some of the factors that help inform our decision-making about content are the i
 
 Public impact of the content: A topic of legitimate public interest is different from a topic in which the public may be curious. We will consider what the impact is to citizens if they do **not** know about this content. If the post does have the potential to impact the lives of large numbers of people, the running of a country, and/or it speaks to an important societal issue then we may allow the the content to remain on the service. Likewise, if the impact on the public is minimal we will most likely remove content in violation of our policies.
 
-Source of the content: Some people, groups, organizations and the content they post on ‎\>x<‎ may be considered a topic of legitimate public interest by virtue of their being in the public consciousness. This does not mean that their posts will always remain on the service. Rather, we will consider if there is a legitimate public interest for a particular post to remain up so it can be openly discussed.
+Source of the content: Some people, groups, organizations and the content they post on ‎\>x<‎‎ may be considered a topic of legitimate public interest by virtue of their being in the public consciousness. This does not mean that their posts will always remain on the service. Rather, we will consider if there is a legitimate public interest for a particular post to remain up so it can be openly discussed.
 
 Availability of coverage: Everyday people play a crucial role in providing firsthand accounts of what’s happening in the world, counterpoints to establishment views, and, in some cases, exposing the abuse of power by someone in a position of authority. As a situation unfolds, removing access to certain information could inadvertently hide context and/or prevent people from seeing every side of the issue. Thus, before actioning a potentially violating post, we will take into account the role it plays in showing the larger story and whether that content can be found elsewhere.
 
 - - -
 
-‎\>x<‎ Media Literacy Action Plan
-=================================
+‎\>x<‎‎ Media Literacy Action Plan
+==================================
 
-‎\>x<‎ is a real-time information service committed to supporting media literacy through refined rules, tools, and resources to help users develop media literacy skills.
+‎\>x<‎‎ is a real-time information service committed to supporting media literacy through refined rules, tools, and resources to help users develop media literacy skills.
 
 **July 2026**
 
-‎\>x<‎ is a real-time global information service with the mission to serve the public conversation and help ensure the freedom of expression and access to information of its users. ‎\>x<‎ employs a multi-faceted approach to support media literacy. Our approach includes refining rules and policies, offering tools and functionalities that support media literacy, and providing resources to help users develop media literacy skills.
+‎\>x<‎‎ is a real-time global information service with the mission to serve the public conversation and help ensure the freedom of expression and access to information of its users. ‎\>x<‎‎ employs a multi-faceted approach to support media literacy. Our approach includes refining rules and policies, offering tools and functionalities that support media literacy, and providing resources to help users develop media literacy skills.
 
 This plan is published in accordance with Section 17.1 under Ireland’s Online Safety Code.
 
-##### ‎\>x<‎ Measures To Promote Media Literacy
+##### ‎\>x<‎‎ Measures To Promote Media Literacy
 
-###### A. The ‎\>x<‎ Help Center
+###### A. The ‎\>x<‎‎ Help Center
 
-The [‎\>x<‎ Help Center](https://help.x.com/) is a comprehensive online resource designed to empower users with the tools, information, educational resources, and guidance needed to help navigate the ‎\>x<‎ platform effectively and responsibly.
+The [‎\>x<‎‎ Help Center](https://help.x.com/) is a comprehensive online resource designed to empower users with the tools, information, educational resources, and guidance needed to help navigate the ‎\>x<‎‎ platform effectively and responsibly.
 
-###### B. ‎\>x<‎'s Rules and Policies
+###### B. ‎\>x<‎‎'s Rules and Policies
 
 ###### General
 
-‎\>x<‎’s [Rules and Policies](https://help.x.com/rules-and-policies/x-rules) are designed to promote a safe and healthy environment for public conversation. The policies cover various areas, including but not limited to safety, privacy, authenticity, and platform integrity.
+‎\>x<‎‎’s [Rules and Policies](https://help.x.com/rules-and-policies/x-rules) are designed to promote a safe and healthy environment for public conversation. The policies cover various areas, including but not limited to safety, privacy, authenticity, and platform integrity.
 
 ###### Advertising Policies
 
-‎\>x<‎ developed the [‎\>x<‎ Ads policies](https://help.x.com/en/business-and-advertising/ads-policies), which promote transparency, restrict misleading content, and encourage critical evaluation of ads. Users are also provided with an in-app tool directly accessible from the relevant ad, providing information on why they are seeing the ad. More information can be found on the [How ‎\>x<‎ Ads work](https://help.x.com/en/business-and-advertising/how-x-ads-work) help page.
+‎\>x<‎‎ developed the [‎\>x<‎‎ Ads policies](https://help.x.com/en/business-and-advertising/ads-policies), which promote transparency, restrict misleading content, and encourage critical evaluation of ads. Users are also provided with an in-app tool directly accessible from the relevant ad, providing information on why they are seeing the ad. More information can be found on the [How ‎\>x<‎‎ Ads work](https://help.x.com/en/business-and-advertising/how-x-ads-work) help page.
 
 ###### Inauthentic Activities and Misleading Content
 
-‎\>x<‎’s [Authenticity policy](https://help.x.com/rules-and-policies/authenticity) aims to foster genuine interactions, safeguard the integrity of public conversation, and maintain user trust. This policy provides clear guidance and tools to enhance media literacy.
+‎\>x<‎‎’s [Authenticity policy](https://help.x.com/rules-and-policies/authenticity) aims to foster genuine interactions, safeguard the integrity of public conversation, and maintain user trust. This policy provides clear guidance and tools to enhance media literacy.
 
-‎\>x<‎ further addresses misleading content through [Community Notes](https://communitynotes.x.com/guide/about/introduction), a collaborative way to add helpful contextual to posts that might be misleading, providing additional information or corrections, to keep people better informed.
+‎\>x<‎‎ further addresses misleading content through [Community Notes](https://communitynotes.x.com/guide/about/introduction), a collaborative way to add helpful contextual to posts that might be misleading, providing additional information or corrections, to keep people better informed.
 
-‎\>x<‎ has further strengthened Community Notes to promote media literacy for users by integrating AI-assisted drafting, accelerating the addition of helpful context to potentially misleading posts while maintaining rigorous community oversight. Additionally, users who replied to, Liked or reposted a Post receive a notification when a Community Note later appears on it, enabling timely awareness of the information. More information can be found on the [About Community Notes on ‎\>x<‎](https://help.x.com/using-x/community-notes#:~:text=Community%20Notes%20aim%20to%20create,publicly%20shown%20on%20a%20post.) help page and our [Community Notes Guide](https://communitynotes.x.com/guide/about/introduction).
+‎\>x<‎‎ has further strengthened Community Notes to promote media literacy for users by integrating AI-assisted drafting, accelerating the addition of helpful context to potentially misleading posts while maintaining rigorous community oversight. Additionally, users who replied to, Liked or reposted a Post receive a notification when a Community Note later appears on it, enabling timely awareness of the information. More information can be found on the [About Community Notes on ‎\>x<‎‎](https://help.x.com/using-x/community-notes#:~:text=Community%20Notes%20aim%20to%20create,publicly%20shown%20on%20a%20post.) help page and our [Community Notes Guide](https://communitynotes.x.com/guide/about/introduction).
 
-###### ‎\>x<‎'s Enforcement Philosophy
+###### ‎\>x<‎‎'s Enforcement Philosophy
 
 Our enforcement principles are grounded in human rights, taking a holistic approach towards freedom of expression by developing a broad range of remediations, with a particular focus on education, rehabilitation, and deterrence. More information can be found on [Our range of enforcement options](https://help.x.com/rules-and-policies/enforcement-options) help page. In the EU, our [Digital Services Act Transparency Reports](https://transparency.x.com/reports/dsa-transparency-report) cover a broad array of content moderation efforts in line with our enforcement philosophy.
 
@@ -1939,40 +1939,40 @@ Our enforcement principles are grounded in human rights, taking a holistic appro
 
 ###### Algorithm Transparency and User Control
 
-‎\>x<‎ is committed to providing greater transparency and increasing users’ awareness about the content users see on our platform. More information can be found on the [Recommender Systems](#) help page. In addition, ‎\>x<‎’s recommendation algorithm is publicly available for scrutiny through our open-source repository on GitHub, allowing anyone to examine in detail how the system operates. ‎\>x<‎ has recently updated the open-sourced algorithm on GitHub and publicised these updates on the platform to ensure the recommendation system remains open to independent review.
+‎\>x<‎‎ is committed to providing greater transparency and increasing users’ awareness about the content users see on our platform. More information can be found on the [Recommender Systems](#) help page. In addition, ‎\>x<‎‎’s recommendation algorithm is publicly available for scrutiny through our open-source repository on GitHub, allowing anyone to examine in detail how the system operates. ‎\>x<‎‎ has recently updated the open-sourced algorithm on GitHub and publicised these updates on the platform to ensure the recommendation system remains open to independent review.
 
-‎\>x<‎ also provides users with a variety of tools to manage and control their online experience on our platform. For example, users have the option to mute Posts that contain particular words, phrases, usernames, emojis or hashtags. Similarly, users can decide whether they want to see a warning over media in Posts that may contain sensitive content. For “For You” recommendations, users can provide feedback by selecting “Not interested in this post” or “Not interested in this Topic”, which ‎\>x<‎ uses as a signal to recommend less of that type of content to that user. Most recently, ‎\>x<‎ has introduced a ‘Snooze’ functionality which gives certain users more control about the topics that they would like to see or not on their “For You” feed, for example allowing such users to restrict Posts about “Politics” from their feed. More information can be found on [Our approach to recommendations](https://help.x.com/rules-and-policies/recommendations) help page.
+‎\>x<‎‎ also provides users with a variety of tools to manage and control their online experience on our platform. For example, users have the option to mute Posts that contain particular words, phrases, usernames, emojis or hashtags. Similarly, users can decide whether they want to see a warning over media in Posts that may contain sensitive content. For “For You” recommendations, users can provide feedback by selecting “Not interested in this post” or “Not interested in this Topic”, which ‎\>x<‎‎ uses as a signal to recommend less of that type of content to that user. Most recently, ‎\>x<‎‎ has introduced a ‘Snooze’ functionality which gives certain users more control about the topics that they would like to see or not on their “For You” feed, for example allowing such users to restrict Posts about “Politics” from their feed. More information can be found on [Our approach to recommendations](https://help.x.com/rules-and-policies/recommendations) help page.
 
 ###### Reporting and Flagging Mechanisms
 
-‎\>x<‎ makes available easy-to-use and easily accessible reporting channels to report both content and accounts that violate ‎\>x<‎’s Rules and Policies, as well as potentially illegal content. Several education resources available on the Help Center clearly explain how to report and flag content, including the [Report violations](https://help.x.com/rules-and-policies/x-report-violation) and [Reporting content in the EU](https://help.x.com/forms/dsa/report/) help pages.
+‎\>x<‎‎ makes available easy-to-use and easily accessible reporting channels to report both content and accounts that violate ‎\>x<‎‎’s Rules and Policies, as well as potentially illegal content. Several education resources available on the Help Center clearly explain how to report and flag content, including the [Report violations](https://help.x.com/rules-and-policies/x-report-violation) and [Reporting content in the EU](https://help.x.com/forms/dsa/report/) help pages.
 
 ###### Content Labels
 
 Content labels are valuable tools to allow for informed decision-making by users on whether to engage with content.
 
-*   **Sensitive content labels**: ‎\>x<‎ applies warning labels for sensitive content, which require users who have chosen in their settings to not see sensitive content to click through an interstitial to view it.
-*   **Restricted reach labels:** Where appropriate, ‎\>x<‎ will restrict the reach of Posts by making the Post less discoverable on ‎\>x<‎. Users will see a visible label on these Posts.
-*   **Made with AI labels:** ‎\>x<‎ has also expanded labeling for manipulated and AI-generated media, including 'Made with AI' indicators, to help users in the EU to better identify synthetic content. These tools, combined with ongoing improvements in detection technology, empower users to critically evaluate visual and multimedia posts in an era of rapidly advancing generative AI.
+*   **Sensitive content labels**: ‎\>x<‎‎ applies warning labels for sensitive content, which require users who have chosen in their settings to not see sensitive content to click through an interstitial to view it.
+*   **Restricted reach labels:** Where appropriate, ‎\>x<‎‎ will restrict the reach of Posts by making the Post less discoverable on ‎\>x<‎‎. Users will see a visible label on these Posts.
+*   **Made with AI labels:** ‎\>x<‎‎ has also expanded labeling for manipulated and AI-generated media, including 'Made with AI' indicators, to help users in the EU to better identify synthetic content. These tools, combined with ongoing improvements in detection technology, empower users to critically evaluate visual and multimedia posts in an era of rapidly advancing generative AI.
 
 ###### Checkmarks and Profile Labels
 
-At ‎\>x<‎, checkmarks and labels distinguish different types of accounts, like the grey checkmark denoting government or multilateral organizations or officials. These labels support our core value of transparency. Detailed information can be found on the [About profile labels and checkmarks](https://help.x.com/rules-and-policies/profile-labels) help page.
+At ‎\>x<‎‎, checkmarks and labels distinguish different types of accounts, like the grey checkmark denoting government or multilateral organizations or officials. These labels support our core value of transparency. Detailed information can be found on the [About profile labels and checkmarks](https://help.x.com/rules-and-policies/profile-labels) help page.
 
 ###### Grok capabilities
 
-‎\>x<‎ continues to expand direct access to truth-seeking tools with Grok integration. Users can now tap the Grok icon on any Post to open a context menu and instantly receive an AI-generated analysis, summary, or background facts about that specific Post.
+‎\>x<‎‎ continues to expand direct access to truth-seeking tools with Grok integration. Users can now tap the Grok icon on any Post to open a context menu and instantly receive an AI-generated analysis, summary, or background facts about that specific Post.
 
 ###### Other Measures
 
-‎\>x<‎ remains open to constructive dialogue with relevant authorities and organisations on media literacy matters relevant for our users.
+‎\>x<‎‎ remains open to constructive dialogue with relevant authorities and organisations on media literacy matters relevant for our users.
 
 - - -
 
 Our policy on illegal or certain regulated goods and services
 =============================================================
 
-This policy prohibits using ‎\>x<‎ to facilitate illegal and regulated behaviors including human trafficking, drugs, weapons, and endangered species sales.
+This policy prohibits using ‎\>x<‎‎ to facilitate illegal and regulated behaviors including human trafficking, drugs, weapons, and endangered species sales.
 
 Illegal and Regulated Behaviors
 
@@ -1982,7 +1982,7 @@ Illegal and Regulated Behaviors
 
 In order to keep our users safe both on and off the platform, we have rules that govern a dynamic range of transactions and behaviors. When our rules do not apply to a situation, we may rely on legal or law enforcement requests in order to comply with local rules and regulations.
 
-We have rules regarding the following types of illegal and regulated behavior, in addition to the broader ‎\>x<‎ rules:
+We have rules regarding the following types of illegal and regulated behavior, in addition to the broader ‎\>x<‎‎ rules:
 
 **Human Exploitation:** Human exploitation refers to an act of taking advantage of individuals for personal gain, often through coercion, deception, or abuse of power. You may not attempt to smuggle, sell, or facilitate the selling or trafficking of other human beings or body parts (including your own), for sexual, labor, or other illegal purposes. This includes seeking trafficked individuals for hire or purchase.
 
@@ -2057,13 +2057,13 @@ If you believe we made a mistake, you can [submit an appeal](https://help.x.com/
 Automation rules
 ================
 
-Automation on ‎\>x<‎ refers to accounts or apps that take repeated actions without a person actively performing them. Understand what's allowed, what violates our rules, and how we detect and handle violations.
+Automation on ‎\>x<‎‎ refers to accounts or apps that take repeated actions without a person actively performing them. Understand what's allowed, what violates our rules, and how we detect and handle violations.
 
 _Updated April 2026_
 
 This page is primarily intended for **developers**.
 
-**For ‎\>x<‎ users:** You are ultimately responsible for the actions taken with your account, or by applications associated with your account. Before authorizing a third-party application to access or use your account, make sure you've thoroughly investigated the application and understand what it will do. If automated activity on your account violates the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) or these automation rules, ‎\>x<‎ may take action on your account, including [filtering your posts from search results](https://help.x.com/en/rules-and-policies/x-search-policies) or suspending your account.
+**For ‎\>x<‎‎ users:** You are ultimately responsible for the actions taken with your account, or by applications associated with your account. Before authorizing a third-party application to access or use your account, make sure you've thoroughly investigated the application and understand what it will do. If automated activity on your account violates the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) or these automation rules, ‎\>x<‎‎ may take action on your account, including [filtering your posts from search results](https://help.x.com/en/rules-and-policies/x-search-policies) or suspending your account.
 
 For more information on third-party applications, please see our article on [connecting and revoking third-party applications](https://help.x.com/en/managing-your-account/connect-or-revoke-access-to-third-party-apps.html).
 
@@ -2082,54 +2082,54 @@ For more information on third-party applications, please see our article on [con
 ###### Don’t!
 
 *   Violate these or other policies. Be extra mindful of our rules about abuse and user privacy.
-*   Abuse the ‎\>x<‎ API or attempt to circumvent rate limits.
-*   Use non-API-based forms of automation, such as scripting the ‎\>x<‎ website. The use of these techniques may result in the permanent suspension of your account.
+*   Abuse the ‎\>x<‎‎ API or attempt to circumvent rate limits.
+*   Use non-API-based forms of automation, such as scripting the ‎\>x<‎‎ website. The use of these techniques may result in the permanent suspension of your account.
 *   Spam or bother users, or otherwise send them unsolicited messages.
 
-###### A. The ‎\>x<‎ Rules and the Developer Agreement and Policy
+###### A. The ‎\>x<‎‎ Rules and the Developer Agreement and Policy
 
-As with all activity on ‎\>x<‎, automated activity is subject to the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) and, if you’re a developer using the ‎\>x<‎ API, the [Developer Agreement and Policy](https://dev.x.com/overview/terms/agreement-and-policy).
+As with all activity on ‎\>x<‎‎, automated activity is subject to the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) and, if you’re a developer using the ‎\>x<‎‎ API, the [Developer Agreement and Policy](https://dev.x.com/overview/terms/agreement-and-policy).
 
-You should carefully review these policies to ensure that your automated activity is compliant. Automated applications or activities that violate these policies, or that facilitate or induce users to violate them, may be subject to enforcement action, potentially including suspension of associated ‎\>x<‎ accounts. We may also rate limit, suspend, or terminate developers’ access to the ‎\>x<‎ API based on violations of these policies.
+You should carefully review these policies to ensure that your automated activity is compliant. Automated applications or activities that violate these policies, or that facilitate or induce users to violate them, may be subject to enforcement action, potentially including suspension of associated ‎\>x<‎‎ accounts. We may also rate limit, suspend, or terminate developers’ access to the ‎\>x<‎‎ API based on violations of these policies.
 
-Although all aspects of the ‎\>x<‎ Rules and the Developer Agreement and Policy apply to automated activity, you should keep the following rules top of mind:
+Although all aspects of the ‎\>x<‎‎ Rules and the Developer Agreement and Policy apply to automated activity, you should keep the following rules top of mind:
 
 **Spamming:** You may not send automated posts or Direct Messages that are spam, or otherwise engage in spamming activity. Some examples of spammy behavior to avoid with automation include:
 
-*   _Trending topics:_ You may not automatically post about trending topics on ‎\>x<‎, or use automation to attempt to influence or manipulate trending topics.
+*   _Trending topics:_ You may not automatically post about trending topics on ‎\>x<‎‎, or use automation to attempt to influence or manipulate trending topics.
 *   _Multiple posts/accounts:_ You may not post duplicative or substantially similar posts on one account or over multiple accounts you operate.
 *   **Duplicate accounts:** You may not create and/or automate multiple accounts for duplicative or substantially similar use cases.
 *   However, automating multiple accounts for related but non-duplicative use cases is permitted. For example, you may automate separate accounts to post when the Hubble Space Telescope passes over different cities, such as [San Francisco](https://x.com/oversanfran) or [Hong Kong](https://x.com/overhongkong).
 
 **Misleading links:** You may not send automated posts or Direct Messages containing links that are misleading, including links that maliciously or deceptively redirect through landing pages or ad pages before displaying the final content.
 
-**Sensitive media:** Automated posts and Direct Messages must comply with the [‎\>x<‎ media policy](https://help.x.com/en/rules-and-policies/adult-content), and you should mark your account as potentially sensitive if you intend to post graphic, pornographic, or potentially sensitive media.
+**Sensitive media:** Automated posts and Direct Messages must comply with the [‎\>x<‎‎ media policy](https://help.x.com/en/rules-and-policies/adult-content), and you should mark your account as potentially sensitive if you intend to post graphic, pornographic, or potentially sensitive media.
 
-**Abusive behavior:** You may not engage in any automated activity that encourages, promotes, or incites abuse, violence, hateful conduct, or harassment, on or off ‎\>x<‎.
+**Abusive behavior:** You may not engage in any automated activity that encourages, promotes, or incites abuse, violence, hateful conduct, or harassment, on or off ‎\>x<‎‎.
 
 **Private information:** You may not post private or confidential information about a person without their prior express authorization.
 
 ###### B. Other Ground Rules for Automated Activity
 
-In addition to the policies above, the following ground rules apply to all automated activity on ‎\>x<‎:
+In addition to the policies above, the following ground rules apply to all automated activity on ‎\>x<‎‎:
 
 *   **Don’t surprise or mislead users:** Automated activity should honor users’ expectations. Ask for the user’s permission before taking an action if you aren’t sure.
 *   **Mature content or profanity:** Don’t Direct Message, mention, or reply to users with potentially sensitive content (including profanity), unless they’ve clearly indicated an intent to receive it in advance.
-*   **Be thoughtful about the information you request or exchange on ‎\>x<‎**
+*   **Be thoughtful about the information you request or exchange on ‎\>x<‎‎**
     *   posts: Don’t ask users to send you personal or private information via a public post. If you need additional personal or private information from a user to provide them with customer service (or other similar use cases), you should ask the user to share such information by Direct Message or another private channel. You might even consider adding a [Direct Message deep link](https://help.x.com/en/business-and-advertising/direct-messages) to your post.
     *   Direct Messages: You should only ask users for the minimum amount of information you need to provide them with service. If you need to request or exchange particularly sensitive information (such as credit card information), you should consider directing users to your website or other appropriate channel to do so.
 
 ##### II. Activity-Specific Rules
 
-The activity-specific rules in this section apply to taking specific automated actions on ‎\>x<‎. Please read these rules carefully, as they outline both permitted and prohibited use cases of automation.
+The activity-specific rules in this section apply to taking specific automated actions on ‎\>x<‎‎. Please read these rules carefully, as they outline both permitted and prohibited use cases of automation.
 
-Automated applications or activities that violate these rules, or that facilitate or induce users to violate them, may be subject to enforcement action, including suspension of associated ‎\>x<‎ accounts. We may also rate limit, suspend, or terminate developers’ access the ‎\>x<‎ API based on violations of these rules. As a reminder, you should also carefully review the spam guidelines in the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) to avoid having activities performed by you, your app, or other users through your app or service flagged as spam.
+Automated applications or activities that violate these rules, or that facilitate or induce users to violate them, may be subject to enforcement action, including suspension of associated ‎\>x<‎‎ accounts. We may also rate limit, suspend, or terminate developers’ access the ‎\>x<‎‎ API based on violations of these rules. As a reminder, you should also carefully review the spam guidelines in the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) to avoid having activities performed by you, your app, or other users through your app or service flagged as spam.
 
 ###### A. Automated Actions Through Another User’s Account
 
-‎\>x<‎ users may authorize your app or service to [access their ‎\>x<‎ account through OAuth](https://dev.x.com/oauth). A user authorizing your app or service to access their ‎\>x<‎ account through OAuth does not by itself constitute sufficient consent to take automated actions through that user’s account.
+‎\>x<‎‎ users may authorize your app or service to [access their ‎\>x<‎‎ account through OAuth](https://dev.x.com/oauth). A user authorizing your app or service to access their ‎\>x<‎‎ account through OAuth does not by itself constitute sufficient consent to take automated actions through that user’s account.
 
-You may only take automated actions through another ‎\>x<‎ user’s account if you:
+You may only take automated actions through another ‎\>x<‎‎ user’s account if you:
 
 *   clearly describe to the user the types of automated actions that will occur;
 *   receive express consent from the user to take those automated actions; and
@@ -2137,7 +2137,7 @@ You may only take automated actions through another ‎\>x<‎ user’s account 
 
 If you substantially change the purpose or functionality of your app or service, you must re-obtain express consent from the user to take automated action through their account before doing so.
 
-These requirements apply to any automated action taken through another ‎\>x<‎ user’s account, including posting posts, sending Direct Messages, deleting posts or Direct Messages, or following/unfollowing other accounts. For applications that offer users the ability to delete posts in a bulk or automated manner, you must also clearly state that posts are not recoverable once deleted.
+These requirements apply to any automated action taken through another ‎\>x<‎‎ user’s account, including posting posts, sending Direct Messages, deleting posts or Direct Messages, or following/unfollowing other accounts. For applications that offer users the ability to delete posts in a bulk or automated manner, you must also clearly state that posts are not recoverable once deleted.
 
 ###### B. Automated posts
 
@@ -2149,11 +2149,11 @@ These requirements apply to any automated action taken through another ‎\>x<�
 
 ###### 2\. Posting automated mentions and replies
 
-The reply and mention functions are intended to make communication between ‎\>x<‎ users easier. Automating these actions to reach many users on an unsolicited basis is an abuse of the feature, and is not permitted. For example, sending automated replies to posts based on keyword searches alone is not permitted. Spammy or duplicative use of mentions and replies may result in enforcement action, such as the removal of your posts from Search or the suspension of your app or account.
+The reply and mention functions are intended to make communication between ‎\>x<‎‎ users easier. Automating these actions to reach many users on an unsolicited basis is an abuse of the feature, and is not permitted. For example, sending automated replies to posts based on keyword searches alone is not permitted. Spammy or duplicative use of mentions and replies may result in enforcement action, such as the removal of your posts from Search or the suspension of your app or account.
 
-However, you may send automated replies or mentions to ‎\>x<‎ users so long as:
+However, you may send automated replies or mentions to ‎\>x<‎‎ users so long as:
 
-*   in advance of sending the automated reply, the recipient or mentioned user(s) have requested or have clearly indicated an intent on ‎\>x<‎ to be contacted by you (i.e. opted in), for example by replying to a post from your account, or by sending you a Direct Message;
+*   in advance of sending the automated reply, the recipient or mentioned user(s) have requested or have clearly indicated an intent on ‎\>x<‎‎ to be contacted by you (i.e. opted in), for example by replying to a post from your account, or by sending you a Direct Message;
 *   you provide a clear and easy way for such users to opt-out of receiving automated replies and mentions, and promptly honor all such opt-out requests;
 *   you only send one automated reply or mention per user interaction; and
 *   the automated reply or mention is a reply to the user’s original post (if your campaign is based on users posting a reply to your post).
@@ -2167,16 +2167,16 @@ Note that a user following your account is not on its own a sufficient indicatio
 
 ###### Note
 
-**Advertisers, publishers, and brands using auto-response campaigns must request approval from ‎\>x<‎ and may be subject to additional rules.** Please reach out to your account or partner manager for assistance. If you do not have a partner manager but are interested in managed client services, you can learn more [here](https://business.x.com/).
+**Advertisers, publishers, and brands using auto-response campaigns must request approval from ‎\>x<‎‎ and may be subject to additional rules.** Please reach out to your account or partner manager for assistance. If you do not have a partner manager but are interested in managed client services, you can learn more [here](https://business.x.com/).
 
 Additionally, we recommend that any accounts that will communicate with users via automated mentions or replies:
 
 1.  Appropriately filter responses based on potentially sensitive language in user handles, display names, and post text, as well as potentially sensitive media;
-2.  Check that the post you are mentioning or replying to still exists (for example, using the statuses/lookup endpoint on the ‎\>x<‎ API).
+2.  Check that the post you are mentioning or replying to still exists (for example, using the statuses/lookup endpoint on the ‎\>x<‎‎ API).
 
 ###### 3\. AI-Powered Automated Replies
 
-Provided you comply with all other rules, you may leverage artificial intelligence (AI) technologies to create automated reply bots that generate dynamic, context-aware responses, as these can enhance user engagement, provide timely assistance, and foster innovative interactions on ‎\>x<‎. However, to safeguard user experience, prevent potential misuse, and ensure alignment with our rules, the deployment or operation of any AI reply bot requires prior written and explicit approval from ‎\>x<‎. Contact your dedicated point of contact or submit a request through the developer portal for review.
+Provided you comply with all other rules, you may leverage artificial intelligence (AI) technologies to create automated reply bots that generate dynamic, context-aware responses, as these can enhance user engagement, provide timely assistance, and foster innovative interactions on ‎\>x<‎‎. However, to safeguard user experience, prevent potential misuse, and ensure alignment with our rules, the deployment or operation of any AI reply bot requires prior written and explicit approval from ‎\>x<‎‎. Contact your dedicated point of contact or submit a request through the developer portal for review.
 
 ###### C. Automated Direct Messages
 
@@ -2186,14 +2186,14 @@ You may not send unsolicited Direct Messages in a bulk or automated manner, and 
 
 You may send automated Direct Messages to users so long as:
 
-*   in advance of sending the Direct Message, the recipient(s) have requested or have clearly indicated an intent on ‎\>x<‎ to be contacted by you via Direct Message, for example by sending you a Direct Message; **and**
+*   in advance of sending the Direct Message, the recipient(s) have requested or have clearly indicated an intent on ‎\>x<‎‎ to be contacted by you via Direct Message, for example by sending you a Direct Message; **and**
 *   you provide a clear and easy way for such users to opt-out of receiving automated Direct Messages, and promptly honor all such opt-out requests.
 
 The fact that a user is technically able to receive a Direct Message from you (e.g. because the user follows you, has enabled the ability to receive Direct Messages from any account, or because the user is in a pre-existing Direct Message conversation with you) does not necessarily mean they have requested or expect to receive automated Direct Messages from you.
 
 ###### Interacting with users via Direct Message
 
-Per the Ground Rules, remember to be thoughtful about the amount and type of information you request or exchange with users via Direct Messages. If you will be asking a user to provide personal or private information via an automated Direct Message, you must clearly explain how you will use the information you’re collecting. Consider including a link to your privacy policy in your Direct Message to the user, as well as in your ‎\>x<‎ profile bio.
+Per the Ground Rules, remember to be thoughtful about the amount and type of information you request or exchange with users via Direct Messages. If you will be asking a user to provide personal or private information via an automated Direct Message, you must clearly explain how you will use the information you’re collecting. Consider including a link to your privacy policy in your Direct Message to the user, as well as in your ‎\>x<‎‎ profile bio.
 
 Don’t publicly share information received in a Direct Message conversation with a user without first obtaining explicit consent from the user. For example, if a user asks you via Direct Message about a purchase they made from you, you may not mention the user in a public post that includes information about their purchase unless you have the user’s explicit consent to do so.
 
@@ -2203,18 +2203,18 @@ After a user-initiated interaction ends, don’t send additional follow-up Direc
 
 **Automated likes or hide replies:** You may not like posts or hide replies in an automated manner.
 
-**Automated Reposts:** Provided you comply with all other rules, you may Repost or Quote post in an automated manner for entertainment, informational, or novelty purposes. Automated Reposts often lead to negative user experiences, and bulk, aggressive, or spammy Reposting is a violation of the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
+**Automated Reposts:** Provided you comply with all other rules, you may Repost or Quote post in an automated manner for entertainment, informational, or novelty purposes. Automated Reposts often lead to negative user experiences, and bulk, aggressive, or spammy Reposting is a violation of the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
 
-**Automated following/unfollowing:** You may not follow or unfollow ‎\>x<‎ accounts in a bulk, aggressive, or indiscriminate manner. Aggressive following is a violation of the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Please also review our [following rules and best practices](https://help.x.com/en) to ensure you are in compliance. Note that applications that claim to get users more followers are also prohibited under the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
+**Automated following/unfollowing:** You may not follow or unfollow ‎\>x<‎‎ accounts in a bulk, aggressive, or indiscriminate manner. Aggressive following is a violation of the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Please also review our [following rules and best practices](https://help.x.com/en) to ensure you are in compliance. Note that applications that claim to get users more followers are also prohibited under the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
 
-**Automated adding to lists or collections:** You may not add ‎\>x<‎ users to lists or add posts to collections in a bulk or indiscriminate manner. Adding a large number of unrelated users to lists is a violation of the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
+**Automated adding to lists or collections:** You may not add ‎\>x<‎‎ users to lists or add posts to collections in a bulk or indiscriminate manner. Adding a large number of unrelated users to lists is a violation of the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
 
 - - -
 
-Guidelines for Promotions on ‎\>x<‎
-===================================
+Guidelines for Promotions on ‎\>x<‎‎
+====================================
 
-Businesses, organizations, and even some creative individuals have hosted contests and sweepstakes through their ‎\>x<‎ profile. Contests and sweepstakes on ‎\>x<‎ may offer prizes for posting a particular update, for following a particular account, or for posting updates with a specific hashtag. If you’ve been thinking about hosting a contest using your ‎\>x<‎ profile, here are some simple guidelines to follow to ensure your contest doesn't ask anyone to violate any of ‎\>x<‎'s rules or guidelines:
+Businesses, organizations, and even some creative individuals have hosted contests and sweepstakes through their ‎\>x<‎‎ profile. Contests and sweepstakes on ‎\>x<‎‎ may offer prizes for posting a particular update, for following a particular account, or for posting updates with a specific hashtag. If you’ve been thinking about hosting a contest using your ‎\>x<‎‎ profile, here are some simple guidelines to follow to ensure your contest doesn't ask anyone to violate any of ‎\>x<‎‎'s rules or guidelines:
 
 ##### Discourage the creation of multiple accounts
 
@@ -2222,7 +2222,7 @@ If people create a lot of accounts in order to enter a contest more than once, t
 
 ##### Discourage posting the same post repeatedly
 
-Posting duplicate, or near duplicate, updates or links is a violation of the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) and jeopardizes search quality. Please don’t set rules to encourage lots of duplicate updates (e.g., “whoever Reposts this the most wins”). Your contest or sweepstakes could cause people to be automatically filtered out of [‎\>x<‎ search](https://help.x.com/en/rules-and-policies/x-search-policies). We recommend setting clear contest rules stating that multiple entries in a single day will not be accepted.
+Posting duplicate, or near duplicate, updates or links is a violation of the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) and jeopardizes search quality. Please don’t set rules to encourage lots of duplicate updates (e.g., “whoever Reposts this the most wins”). Your contest or sweepstakes could cause people to be automatically filtered out of [‎\>x<‎‎ search](https://help.x.com/en/rules-and-policies/x-search-policies). We recommend setting clear contest rules stating that multiple entries in a single day will not be accepted.
 
 ##### Ask people to mention you in their update so you can see all the entries
 
@@ -2230,11 +2230,11 @@ When it comes to picking a winner, you’ll want to see all the contestants. If 
 
 ##### Encourage the use of topics relevant to the contest
 
-You might decide to have people include relevant hashtag topics along with the updates (e.g., #contest or #yourcompanyname). Keep in mind that hashtag topics need to be relevant to the update; encouraging people to add your hashtag to totally unrelated updates might cause them to violate the ‎\>x<‎ Rules.
+You might decide to have people include relevant hashtag topics along with the updates (e.g., #contest or #yourcompanyname). Keep in mind that hashtag topics need to be relevant to the update; encouraging people to add your hashtag to totally unrelated updates might cause them to violate the ‎\>x<‎‎ Rules.
 
-##### Follow the ‎\>x<‎ Rules
+##### Follow the ‎\>x<‎‎ Rules
 
-While these guidelines should help keep your contest entrants in good standing, please make sure you also review both the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) and our [search best practices](https://help.x.com/en/rules-and-policies/x-search-policies) before starting your contest. If you’re a business on ‎\>x<‎, you might also want to check out [business.x.com](https://business.x.com/) for more information and tips.
+While these guidelines should help keep your contest entrants in good standing, please make sure you also review both the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) and our [search best practices](https://help.x.com/en/rules-and-policies/x-search-policies) before starting your contest. If you’re a business on ‎\>x<‎‎, you might also want to check out [business.x.com](https://business.x.com/) for more information and tips.
 
 ##### Applicable laws and regulations
 
@@ -2253,7 +2253,7 @@ Paid partnerships are when brands compensate creators or users to promote their 
 
 ##### What are Paid Partnerships?
 
-‎\>x<‎ defines paid partnerships as the involvement of a third-party brand providing compensation or incentives to a user, such as an influencer or content creator, to promote their product or service.
+‎\>x<‎‎ defines paid partnerships as the involvement of a third-party brand providing compensation or incentives to a user, such as an influencer or content creator, to promote their product or service.
 
 This includes mentions or endorsements of products or services under the following conditions:
 
@@ -2262,11 +2262,11 @@ This includes mentions or endorsements of products or services under the followi
 *   These products or services generate a commission for you from sales, for instance, through affiliate links or discount codes.
 *   You have a commercial agreement involving these products or services, such as your role as a brand ambassador.
 
-Our policies for Paid Partnerships are distinct from our Advertising policies. Content prohibited under paid partnerships may be permissible in ‎\>x<‎ Ads. If you are interested in promoting ‎\>x<‎ Ads, please refer to our [‎\>x<‎ Advertising Policies.](https://help.x.com/en/business-and-advertising/ads-policies)
+Our policies for Paid Partnerships are distinct from our Advertising policies. Content prohibited under paid partnerships may be permissible in ‎\>x<‎‎ Ads. If you are interested in promoting ‎\>x<‎‎ Ads, please refer to our [‎\>x<‎‎ Advertising Policies.](https://help.x.com/en/business-and-advertising/ads-policies)
 
 ###### Rules for Paid Partnerships
 
-*   All content on ‎\>x<‎ must comply with the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
+*   All content on ‎\>x<‎‎ must comply with the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
 *   Posts that are part of a Paid Partnership published as an organic Post must have the “Paid Partnership” disclosure on. You can access this in the Content Disclosure settings when creating your post.
 *   Once the toggle is on and you indicate that the post is on behalf of a third party, your content will be automatically labeled to show that it is Paid Partnership content.
 *   You are responsible for ensuring that any Paid Partnership that you post complies with all applicable laws and regulations including all advertising laws and, where applicable, FTC regulations including the FTC’s Guides Concerning the Use of Endorsements and Testimonials in Advertising.
@@ -2288,7 +2288,7 @@ The following content categories are not eligible for Paid Partnership promotion
 *   Weapons and weapons-related products or services (including ammunition and weapons training/certification)
 *   Weight loss products and services and content focused on weight loss (including fat burning pills, appetite suppressants, fasting and detox teas)
 
-_Upon a request, ‎\>x<‎ may consider exceptions to this policy on a case-by-case basis, subject to restrictions that might be applicable. For more information, please contact your internal Sales Representative._
+_Upon a request, ‎\>x<‎‎ may consider exceptions to this policy on a case-by-case basis, subject to restrictions that might be applicable. For more information, please contact your internal Sales Representative._
 
 *   ###### Country Specific Policies
     
@@ -2339,7 +2339,7 @@ _Upon a request, ‎\>x<‎ may consider exceptions to this policy on a case-by-
 
 ##### How to Report
 
-Anyone can report violations of this policy via the [‎\>x<‎ paid partnerships reporting form](https://help.x.com/forms/safety-and-sensitive-content/paid-partnerships). An ‎\>x<‎ account is not needed to report potential violations.
+Anyone can report violations of this policy via the [‎\>x<‎‎ paid partnerships reporting form](https://help.x.com/forms/safety-and-sensitive-content/paid-partnerships). An ‎\>x<‎‎ account is not needed to report potential violations.
 
 ##### What happens if you violate this policy?
 
@@ -2357,15 +2357,15 @@ To learn more, please see our [range of enforcement options](https://help.x.com/
 About search rules and restrictions
 ===================================
 
-This article details the rules for using ‎\>x<‎ search, and explains reasons why content may not show up in ‎\>x<‎ search.
+This article details the rules for using ‎\>x<‎‎ search, and explains reasons why content may not show up in ‎\>x<‎‎ search.
 
-##### Why doesn't all content show up in ‎\>x<‎ search?
+##### Why doesn't all content show up in ‎\>x<‎‎ search?
 
-In order to keep your search results relevant, ‎\>x<‎ filters search results for quality posts and accounts. Material that jeopardizes search quality or creates a bad search experience for other people may be automatically removed from ‎\>x<‎ search. Read more about this [here](https://help.x.com/en/using-x/x-search-not-working).
+In order to keep your search results relevant, ‎\>x<‎‎ filters search results for quality posts and accounts. Material that jeopardizes search quality or creates a bad search experience for other people may be automatically removed from ‎\>x<‎‎ search. Read more about this [here](https://help.x.com/en/using-x/x-search-not-working).
 
-##### General rules for using ‎\>x<‎ search
+##### General rules for using ‎\>x<‎‎ search
 
-The [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) explain what behaviors are permitted on ‎\>x<‎. In addition to these rules, we've included some tips below to keep your content relevant (and your posts in ‎\>x<‎ search).
+The [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) explain what behaviors are permitted on ‎\>x<‎‎. In addition to these rules, we've included some tips below to keep your content relevant (and your posts in ‎\>x<‎‎ search).
 
 ###### Please do not:
 
@@ -2376,21 +2376,21 @@ The [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) explain
 *   Post similar messages over multiple accounts.
 *   Aggressively follow and unfollow people.
 
-‎\>x<‎ may automatically remove accounts engaging in these behaviors from search (or even suspend in some cases) in order to ensure the best experience for everyone.
+‎\>x<‎‎ may automatically remove accounts engaging in these behaviors from search (or even suspend in some cases) in order to ensure the best experience for everyone.
 
 ##### Search results filtering
 
-To learn how to filter your search results, including how to disable or enable safe search, read our [Using ‎\>x<‎ search](https://help.x.com/en/using-x/x-search) article.
+To learn how to filter your search results, including how to disable or enable safe search, read our [Using ‎\>x<‎‎ search](https://help.x.com/en/using-x/x-search) article.
 
 ##### Search results filtering in third-party applications
 
 Accounts may be filtered from search for posting similar messages over several accounts. Your account may be filtered from search if you are logged into a third-party application that is updating many accounts with similar or duplicate content.
 
-##### Rules for participating in contests on ‎\>x<‎
+##### Rules for participating in contests on ‎\>x<‎‎
 
-Businesses sometimes host contests and offer prizes to Repost an update, following a particular account, or posting posts with a specific hashtag topic or reply. If you’re running a contest, check out this [article](https://help.x.com/en/rules-and-policies/x-contest-rules) for guidelines for contests on ‎\>x<‎.
+Businesses sometimes host contests and offer prizes to Repost an update, following a particular account, or posting posts with a specific hashtag topic or reply. If you’re running a contest, check out this [article](https://help.x.com/en/rules-and-policies/x-contest-rules) for guidelines for contests on ‎\>x<‎‎.
 
-If you repeatedly post near-duplicate updates or duplicate links in order to enter contests, you may be filtered from search. Please keep in mind that you are responsible for the updates that you post to your ‎\>x<‎ account.
+If you repeatedly post near-duplicate updates or duplicate links in order to enter contests, you may be filtered from search. Please keep in mind that you are responsible for the updates that you post to your ‎\>x<‎‎ account.
 
 ##### What to do if you are missing from search
 
@@ -2400,16 +2400,16 @@ If you are being filtered from search, rest assured that your followers will sti
 
 ##### Having trouble?
 
-You can learn more about searching by keyword, location, and trending topics in our [Using ‎\>x<‎ search](https://help.x.com/en/using-x/x-search) help article.
+You can learn more about searching by keyword, location, and trending topics in our [Using ‎\>x<‎‎ search](https://help.x.com/en/using-x/x-search) help article.
 
 - - -
 
 About rules and best practices with account behaviors
 =====================================================
 
-Learn ‎\>x<‎'s common rules and best practices for following, replying, trends, and automation. This guide answers the most frequently asked policy questions.
+Learn ‎\>x<‎‎'s common rules and best practices for following, replying, trends, and automation. This guide answers the most frequently asked policy questions.
 
-Below, we’ve outlined a basic introduction to ‎\>x<‎'s rules and best practices related to some of the most common questions we come across. For a comprehensive list of account behaviors that could lead to potential account violations, please see the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
+Below, we’ve outlined a basic introduction to ‎\>x<‎‎'s rules and best practices related to some of the most common questions we come across. For a comprehensive list of account behaviors that could lead to potential account violations, please see the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules).
 
 ##### Following
 
@@ -2421,7 +2421,7 @@ You can direct a post to a specific person using [replies and mentions](https://
 
 ##### Trending topics
 
-Participating in ‎\>x<‎ trends is a great way to join a worldwide public conversation. Our [FAQs about trends on ‎\>x<‎](https://help.x.com/en/using-x/x-trending-faqs) article has information on how to join in. However, posting unrelated posts to trends in order to get attention could result in your account being suspended.
+Participating in ‎\>x<‎‎ trends is a great way to join a worldwide public conversation. Our [FAQs about trends on ‎\>x<‎‎](https://help.x.com/en/using-x/x-trending-faqs) article has information on how to join in. However, posting unrelated posts to trends in order to get attention could result in your account being suspended.
 
 ##### Paid Partnerships
 
@@ -2429,7 +2429,7 @@ Organic Posts that involve a third-party brand providing compensation or incenti
 
 ##### Search (and contests)
 
-‎\>x<‎ search is a powerful way to find out what people are talking about, right now. We may filter accounts from search if they're degrading the search experience for other people (by posting lots of duplicate links, for example). Read about our [‎\>x<‎ search rules and restrictions](https://help.x.com/en/rules-and-policies/x-search-policies) for more information. To learn how to run a contest, read about our [Guidelines for Promotions](https://help.x.com/en/rules-and-policies/x-contest-rules) on ‎\>x<‎.
+‎\>x<‎‎ search is a powerful way to find out what people are talking about, right now. We may filter accounts from search if they're degrading the search experience for other people (by posting lots of duplicate links, for example). Read about our [‎\>x<‎‎ search rules and restrictions](https://help.x.com/en/rules-and-policies/x-search-policies) for more information. To learn how to run a contest, read about our [Guidelines for Promotions](https://help.x.com/en/rules-and-policies/x-contest-rules) on ‎\>x<‎‎.
 
 ##### Automation
 
@@ -2441,20 +2441,20 @@ Check out our complete list of articles outlining our [policies, guidelines and 
 
 - - -
 
-Notices on ‎\>x<‎ and what they mean
-====================================
+Notices on ‎\>x<‎‎ and what they mean
+=====================================
 
-‎\>x<‎ may add notices to posts and accounts to provide context or inform you about content, either due to rule violations or legal requests.
+‎\>x<‎‎ may add notices to posts and accounts to provide context or inform you about content, either due to rule violations or legal requests.
 
-We may sometimes add a notice to an account or post to give you more context on the actions our systems or teams may take. In some instances, this is because the behavior violates the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Other times, it may be in response to a valid and properly scoped request from an authorized entity in a given country. Below is a range of the notices you may come across when viewing an account or post.
+We may sometimes add a notice to an account or post to give you more context on the actions our systems or teams may take. In some instances, this is because the behavior violates the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules). Other times, it may be in response to a valid and properly scoped request from an authorized entity in a given country. Below is a range of the notices you may come across when viewing an account or post.
 
 ##### Notices on posts
 
 Our systems and teams may add notices on posts to give you more context or notice before you click through. A few of the times when we may add notices on posts include:
 
-**Placing a post behind an interstitial:** We may place some forms of [sensitive media](https://help.x.com/en/rules-and-policies/adult-content) like adult content or graphic violence behind an interstitial advising viewers to be aware that they will see sensitive media if they click through. (**Note**: you cannot click through on ‎\>x<‎ for iOS.) This allows us to identify potentially sensitive content that some people may not wish to see. Learn more about [how to control whether you see sensitive media](https://help.x.com/safety-and-security/sensitive-media#settings).
+**Placing a post behind an interstitial:** We may place some forms of [sensitive media](https://help.x.com/en/rules-and-policies/adult-content) like adult content or graphic violence behind an interstitial advising viewers to be aware that they will see sensitive media if they click through. (**Note**: you cannot click through on ‎\>x<‎‎ for iOS.) This allows us to identify potentially sensitive content that some people may not wish to see. Learn more about [how to control whether you see sensitive media](https://help.x.com/safety-and-security/sensitive-media#settings).
 
-**Age Restricted Content:** We restrict viewers who are under 18, or who do not include a birth date on their profile, from viewing adult content. You can learn [how to add a birth date](https://help.x.com/en/managing-your-account/how-to-customize-your-profile.html) to your profile, [adjust birth date visibility settings](https://help.x.com/en/safety-and-security/birthday-visibility-settings.html) (visibility of your birth date is defaulted to private if you update it after January 2022), and [learn how ‎\>x<‎ uses your](https://help.x.com/en/safety-and-security/birthday-visibility-settings.html) age to show you more relevant content, including ads, in accordance with our [Privacy Policy](https://x.com/en/privacy). People over 18 can opt-out of viewing sensitive media on ‎\>x<‎ by updating their settings [here](https://help.x.com/en/rules-and-policies/media-settings.html).
+**Age Restricted Content:** We restrict viewers who are under 18, or who do not include a birth date on their profile, from viewing adult content. You can learn [how to add a birth date](https://help.x.com/en/managing-your-account/how-to-customize-your-profile.html) to your profile, [adjust birth date visibility settings](https://help.x.com/en/safety-and-security/birthday-visibility-settings.html) (visibility of your birth date is defaulted to private if you update it after January 2022), and [learn how ‎\>x<‎‎ uses your](https://help.x.com/en/safety-and-security/birthday-visibility-settings.html) age to show you more relevant content, including ads, in accordance with our [Privacy Policy](https://x.com/en/privacy). People over 18 can opt-out of viewing sensitive media on ‎\>x<‎‎ by updating their settings [here](https://help.x.com/en/rules-and-policies/media-settings.html).
 
 **Placing a post in violation behind an interstitial:** We may allow controversial content or behavior which may otherwise violate our rules to remain on our service because we believe there is a legitimate public interest in its availability. When this happens, we limit engagement with the post and add a notice to clarify that the post violates our rules, but we believe it should be left up to serve this purpose. You can read more on how we review posts that may be in the legitimate [public interest](https://help.x.com/en/rules-and-policies/public-interest.html).
 
@@ -2462,18 +2462,18 @@ Notice for a removed post that violated the rules: If a post was found to be in 
 
 Labeling a post that may contain disputed or misleading information: If we determine a post contains misleading or disputed information that could lead to harm, we may add a label to the content to provide context. For posts containing media determined to have been significantly and deceptively altered or fabricated, we may add a "Manipulated media" label.
 
-Tapping these labels may link to a ‎\>x<‎ Moment or other trusted source to provide additional information. Learn more about our policy on synthetic and manipulated media and our approach to handling misleading information.
+Tapping these labels may link to a ‎\>x<‎‎ Moment or other trusted source to provide additional information. Learn more about our policy on synthetic and manipulated media and our approach to handling misleading information.
 
-Hiding a violating post while awaiting its removal: Once ‎\>x<‎ takes an enforcement action and the person removes their post, another notice will be available for 14 days after to acknowledge its removal.
+Hiding a violating post while awaiting its removal: Once ‎\>x<‎‎ takes an enforcement action and the person removes their post, another notice will be available for 14 days after to acknowledge its removal.
 
 ###### Where this notice is available:
 
-*   The details page of the post in violation on ‎\>x<‎ for iOS and Android, and ‎\>x<‎.com.
-*   The profile page of the account in violation on ‎\>x<‎ for iOS and Android, and ‎\>x<‎.com.
+*   The details page of the post in violation on ‎\>x<‎‎ for iOS and Android, and ‎\>x<‎‎.com.
+*   The profile page of the account in violation on ‎\>x<‎‎ for iOS and Android, and ‎\>x<‎‎.com.
 
 ###### Where this notice is not available:
 
-*   Areas outside of profiles and post details pages, such as Home timeline, notifications, and search of any ‎\>x<‎ client.
+*   Areas outside of profiles and post details pages, such as Home timeline, notifications, and search of any ‎\>x<‎‎ client.
 
 Notice for a post from a suspended account: If an account was found to be in [violation](https://help.x.com/en/managing-your-account/suspended-x-accounts) of our rules, any posts from that account will be hidden behind a notice.
 
@@ -2506,34 +2506,34 @@ Inactive account policy
 
 Accounts may be removed due to prolonged inactivity. Log in at least every 30 days to keep your account active.
 
-##### What is ‎\>x<‎'s inactive account policy?
+##### What is ‎\>x<‎‎'s inactive account policy?
 
-We encourage people to actively log in and use ‎\>x<‎ when they register an account. To keep your account active, be sure to log in at least every 30 days. Accounts may be permanently removed due to prolonged inactivity.
+We encourage people to actively log in and use ‎\>x<‎‎ when they register an account. To keep your account active, be sure to log in at least every 30 days. Accounts may be permanently removed due to prolonged inactivity.
 
-##### How does ‎\>x<‎ determine inactivity?
+##### How does ‎\>x<‎‎ determine inactivity?
 
 Inactivity is based on logging in. Please note that you may not be able to tell whether an account is currently inactive, as not all signs of account activity are publicly visible.
 
 ##### What if a potentially inactive account is using my registered trademark as its username or account name?
 
-If you believe your trademark rights are being infringed and the account seems inactive, please see ‎\>x<‎'s [trademark policy](https://help.x.com/en/rules-and-policies/x-trademark-policy) for additional information.
+If you believe your trademark rights are being infringed and the account seems inactive, please see ‎\>x<‎‎'s [trademark policy](https://help.x.com/en/rules-and-policies/x-trademark-policy) for additional information.
 
 ##### What if I have a request for a username from an account that looks inactive, but I don't have a registered trademark?
 
-We cannot release inactive usernames at this time. If a username you would like is being used by an account that seems inactive, you should consider selecting an available variation for your use on ‎\>x<‎. In general, adding numbers, underscores, or abbreviations can help you come up with an available username.
+We cannot release inactive usernames at this time. If a username you would like is being used by an account that seems inactive, you should consider selecting an available variation for your use on ‎\>x<‎‎. In general, adding numbers, underscores, or abbreviations can help you come up with an available username.
 
 - - -
 
-About profile labels and checkmarks on ‎\>x<‎
-=============================================
+About profile labels and checkmarks on ‎\>x<‎‎
+==============================================
 
-‎\>x<‎ applies visual identity signals like labels and checkmarks on account profiles to provide more context about — and help distinguish — different types of accounts. Some of these indicators are applied by ‎\>x<‎, while others are triggered by user action.
+‎\>x<‎‎ applies visual identity signals like labels and checkmarks on account profiles to provide more context about — and help distinguish — different types of accounts. Some of these indicators are applied by ‎\>x<‎‎, while others are triggered by user action.
 
-##### ‎\>x<‎\-applied
+##### ‎\>x<‎‎\-applied
 
 ###### Blue checkmark
 
-The blue checkmark means that an account has an active subscription to [‎\>x<‎ Premium](https://help.x.com/using-x/x-premium) or a Plus, Premium, Super, or Ultra plan on The X Subscription and meets our eligibility requirements. These accounts may represent an individual or an organization. Accounts that receive the blue checkmark as part of an ‎\>x<‎ Premium subscription or a paid plan on The X Subscription will not undergo review to confirm that they meet the active, notable and authentic criteria that was used in the previous process. If a Premium subscriber also opts for ID verification, the account will undergo review to confirm that it meets the ID verification criteria. Learn more about the blue checkmark [here](https://help.x.com/en/managing-your-account/about-x-bluecheck), and about ID verification [here](https://help.x.com/rules-and-policies/verification-policy).
+The blue checkmark means that an account has an active subscription to [‎\>x<‎‎ Premium](https://help.x.com/using-x/x-premium) or a Plus, Premium, Super, or Ultra plan on The X Subscription and meets our eligibility requirements. These accounts may represent an individual or an organization. Accounts that receive the blue checkmark as part of an ‎\>x<‎‎ Premium subscription or a paid plan on The X Subscription will not undergo review to confirm that they meet the active, notable and authentic criteria that was used in the previous process. If a Premium subscriber also opts for ID verification, the account will undergo review to confirm that it meets the ID verification criteria. Learn more about the blue checkmark [here](https://help.x.com/en/managing-your-account/about-x-bluecheck), and about ID verification [here](https://help.x.com/rules-and-policies/verification-policy).
 
 Gold checkmark and square profile picture
 
@@ -2547,7 +2547,7 @@ Learn more [here](https://help.x.com/using-x/grey-checkmark).
 
 ###### Affiliation badges
 
-Affiliation badges indicates that an account is connected to an organization on ‎\>x<‎. The affiliation badge contains the profile photo of a Verified Organization and is applied to all the affiliates of that organization. Affiliated accounts can have gold, grey, or blue checkmarks depending on the type of account. Affiliation badges are displayed on profiles, posts, timelines, notifications, DMs, search results and elsewhere.
+Affiliation badges indicates that an account is connected to an organization on ‎\>x<‎‎. The affiliation badge contains the profile photo of a Verified Organization and is applied to all the affiliates of that organization. Affiliated accounts can have gold, grey, or blue checkmarks depending on the type of account. Affiliation badges are displayed on profiles, posts, timelines, notifications, DMs, search results and elsewhere.
 
 Automated account labels
 
@@ -2557,36 +2557,36 @@ Automated labels provide transparency by helping you identify if an account is a
 
 ###### Parody, Fan, and Commentary labels
 
-Parody, Fan, and Commentary (PCF) labels are selected by people on ‎\>x<‎ to indicate that the account depicts another person, group, or organization in their profile to discuss, satirize, or share information about that entity. This label distinguishes these accounts to ensure they do not cause confusion for others or incorrectly imply any affiliation. These accounts must still adhere to our [Authenticity policy](https://help.x.com/rules-and-policies/authenticity).
+Parody, Fan, and Commentary (PCF) labels are selected by people on ‎\>x<‎‎ to indicate that the account depicts another person, group, or organization in their profile to discuss, satirize, or share information about that entity. This label distinguishes these accounts to ensure they do not cause confusion for others or incorrectly imply any affiliation. These accounts must still adhere to our [Authenticity policy](https://help.x.com/rules-and-policies/authenticity).
 
 You can add the PCF label to your account by navigating to your Settings and Privacy > Your account > Account information, and then selecting Parody, commentary and fan account.
 
 Professional category labels
 
-Professional category labels are selected by people on ‎\>x<‎ when they [convert to a Professional Account.](https://help.x.com/en/business-and-advertising/professional-accounts) ‎\>x<‎ does not control the selection of these labels, and users may change their professional category at any time.
+Professional category labels are selected by people on ‎\>x<‎‎ when they [convert to a Professional Account.](https://help.x.com/en/business-and-advertising/professional-accounts) ‎\>x<‎‎ does not control the selection of these labels, and users may change their professional category at any time.
 
 - - -
 
 ID Verification Policy & Privacy
 ================================
 
-‎\>x<‎ offers voluntary ID verification for Premium users and some features, and may require it for safety or creator revenue-share programs. Verified users get a badge and priority support.
+‎\>x<‎‎ offers voluntary ID verification for Premium users and some features, and may require it for safety or creator revenue-share programs. Verified users get a badge and priority support.
 
 ##### Overview
 
 ###### February 2025
 
-###### ‎\>x<‎ uses ID verification for
+###### ‎\>x<‎‎ uses ID verification for
 
-1.  **User Experience Enhancement:** ‎\>x<‎ will provide a voluntary ID verification option for certain ‎\>x<‎ features to increase the overall integrity and trust on our platform. We collect this data when ‎\>x<‎ Premium subscribers optionally choose to apply for an ID verified badge by verifying their identity using a government-issued ID. Once confirmed, a verified label is added to the user's profile for transparency and potentially unlocking additional benefits associated with specific ‎\>x<‎ features in the future. This option is currently only available to individual users and not businesses or organizations.
-2.  **Safety and Security Purposes:** In certain instances, ‎\>x<‎ may require your government-issued ID when needed to ensure the safety and security of accounts on our platform. We collect this data when investigating and enforcing our policies, and may request an ID verification in response to moment of death requests, impersonation reports, grey badge applications and political ads certifications. Currently, ‎\>x<‎ focuses on account authentication to prevent impersonation and may add measures to ensure age-appropriate content and protect against spam and malicious accounts, maintaining platform integrity and healthy interactions.
-3.  **Creator Subscriptions or Ads Revenue Share Programs:** ‎\>x<‎ also requires ID verification for all creators receiving funds through Ad Revenue Sharing and Creator Subscriptions programs to further promote authenticity and fight fraud on the platform.
+1.  **User Experience Enhancement:** ‎\>x<‎‎ will provide a voluntary ID verification option for certain ‎\>x<‎‎ features to increase the overall integrity and trust on our platform. We collect this data when ‎\>x<‎‎ Premium subscribers optionally choose to apply for an ID verified badge by verifying their identity using a government-issued ID. Once confirmed, a verified label is added to the user's profile for transparency and potentially unlocking additional benefits associated with specific ‎\>x<‎‎ features in the future. This option is currently only available to individual users and not businesses or organizations.
+2.  **Safety and Security Purposes:** In certain instances, ‎\>x<‎‎ may require your government-issued ID when needed to ensure the safety and security of accounts on our platform. We collect this data when investigating and enforcing our policies, and may request an ID verification in response to moment of death requests, impersonation reports, grey badge applications and political ads certifications. Currently, ‎\>x<‎‎ focuses on account authentication to prevent impersonation and may add measures to ensure age-appropriate content and protect against spam and malicious accounts, maintaining platform integrity and healthy interactions.
+3.  **Creator Subscriptions or Ads Revenue Share Programs:** ‎\>x<‎‎ also requires ID verification for all creators receiving funds through Ad Revenue Sharing and Creator Subscriptions programs to further promote authenticity and fight fraud on the platform.
 
-###### ‎\>x<‎ Premium ID Verification Benefits
+###### ‎\>x<‎‎ Premium ID Verification Benefits
 
 *   Receive a visibly labeled ID verification in the pop-up that appears when clicking on your blue check mark
 *   Benefit from increased trust from other users who will see your ID verification label when they hover over your blue check mark
-*   Receive prioritized support from ‎\>x<‎ Services, allowing you to quickly receive the support you need
+*   Receive prioritized support from ‎\>x<‎‎ Services, allowing you to quickly receive the support you need
 
 _More benefits to come:_
 
@@ -2599,36 +2599,36 @@ _More benefits to come:_
     
 *   ###### Where is ID verification available?
     
-    ID Verification is available globally for ‎\>x<‎ Premium. Stripe will be offered to creators in the US, with a gradual rollout to other markets to follow.
+    ID Verification is available globally for ‎\>x<‎‎ Premium. Stripe will be offered to creators in the US, with a gradual rollout to other markets to follow.
     
 *   ###### What does ID verification mean?
     
-    Our ID verification process focuses on ensuring that a real person with valid identification is the owner of the account. Please note that an ID verification label does not mean an endorsement from ‎\>x<‎ nor an indicator of an account holder’s importance.
+    Our ID verification process focuses on ensuring that a real person with valid identification is the owner of the account. Please note that an ID verification label does not mean an endorsement from ‎\>x<‎‎ nor an indicator of an account holder’s importance.
     
-    Accounts that are not in compliance with the ‎\>x<‎’s [Terms of Service](https://x.com/tos) or [Rules and policies](https://help.x.com/rules-and-policies) are subject to losing their ID verified label.
+    Accounts that are not in compliance with the ‎\>x<‎‎’s [Terms of Service](https://x.com/tos) or [Rules and policies](https://help.x.com/rules-and-policies) are subject to losing their ID verified label.
     
 *   ###### What are the eligibility criteria for optional ID verification?
     
     While there are no eligibility requirements for ID verification if it relates to safety and security purposes, the following are eligibility requirements for the elective ID verification option:
     
     *   The account must have been active in the past 30 days
-    *   The account must be in compliance with the ‎\>x<‎ Terms of Service.
+    *   The account must be in compliance with the ‎\>x<‎‎ Terms of Service.
     
-*   ###### What data does ‎\>x<‎ collect?
+*   ###### What data does ‎\>x<‎‎ collect?
     
     For users that complete the ID verification flow, we collect an image of the ID and the selfie, which include face data and data extracted from the ID.
     
 *   ###### How long is this data retained?
     
-    Persona delete images of the IDs, selfies and data extracted from the ID after 30 days. This helps ‎\>x<‎ provide you an opportunity to appeal a verification decision and for ‎\>x<‎ to review your appeal. For creators, Stripe will retain the data as long as the user remains a creator.
+    Persona delete images of the IDs, selfies and data extracted from the ID after 30 days. This helps ‎\>x<‎‎ provide you an opportunity to appeal a verification decision and for ‎\>x<‎‎ to review your appeal. For creators, Stripe will retain the data as long as the user remains a creator.
     
-*   ###### Does ‎\>x<‎ retain this data or share it with any third parties?
+*   ###### Does ‎\>x<‎‎ retain this data or share it with any third parties?
     
-    ‎\>x<‎ does not directly retain this data in connection with the User Experience Enhancement and the Safety and Security Purposes noted above. ‎\>x<‎ will retain full name, address, when possible, and a hash of the document ID number in connection with the Creator Subscription and Ads Revenue Share identity verification process. We share face data and data extracted from the ID with our third party processors who process and store the data as detailed above.
+    ‎\>x<‎‎ does not directly retain this data in connection with the User Experience Enhancement and the Safety and Security Purposes noted above. ‎\>x<‎‎ will retain full name, address, when possible, and a hash of the document ID number in connection with the Creator Subscription and Ads Revenue Share identity verification process. We share face data and data extracted from the ID with our third party processors who process and store the data as detailed above.
     
 *   ###### Re-verification
     
-    Re-verifying your identification helps us ensure that the platform remains secure and that each user’s verification has the highest levels of accuracy. ‎\>x<‎ may request you to re-verify your identification for the following reasons, amongst others:
+    Re-verifying your identification helps us ensure that the platform remains secure and that each user’s verification has the highest levels of accuracy. ‎\>x<‎‎ may request you to re-verify your identification for the following reasons, amongst others:
     
 
 *   If the account name changes
@@ -2637,20 +2637,20 @@ _More benefits to come:_
 *   If the account violates our [Inactive Account Policy](https://help.x.com/en/rules-and-policies/inactive-x-accounts)
 *   If the ownership of the account has been transferred to a different user
 
-Any identity-related information shared with ‎\>x<‎ is handled safely, securely, and used only for the purposes we share with you.
+Any identity-related information shared with ‎\>x<‎‎ is handled safely, securely, and used only for the purposes we share with you.
 
 - - -
 
 Report violations
 =================
 
-This article provides an overview of how to report potential violations of the ‎\>x<‎ Rules and Terms of Service.
+This article provides an overview of how to report potential violations of the ‎\>x<‎‎ Rules and Terms of Service.
 
 How to report directly from a post, List, or profile
 
 [How to report specific content in a Moment](#how-to-report-specific-content-in-a-moment)
 
-[How to report a ‎\>x<‎ Space or person in a Space](#how-to-report-a-x-space-or-person-in-a-space)
+[How to report a ‎\>x<‎‎ Space or person in a Space](#how-to-report-a-x-space-or-person-in-a-space)
 
 [How to report a product](#how-to-report-a-product)
 
@@ -2664,7 +2664,7 @@ Learn [how to report posts, Lists, or Direct Messages for violations](https://he
 
 ###### How to report media for violations:
 
-Learn how to [report posts for media](https://help.x.com/en/safety-and-security/sensitive-media.html), and read the [‎\>x<‎ media policy](https://help.x.com/en/rules-and-policies/adult-content).
+Learn how to [report posts for media](https://help.x.com/en/safety-and-security/sensitive-media.html), and read the [‎\>x<‎‎ media policy](https://help.x.com/en/rules-and-policies/adult-content).
 
 ###### How to report profiles for violations:
 
@@ -2673,7 +2673,7 @@ Learn how to [report posts for media](https://help.x.com/en/safety-and-security/
 3.  Select **Report** and then select the type of issue you’d like to report.
 4.  If you select **They’re being abusive or harmful**, we’ll ask you to provide additional information about the issue you’re reporting. We may also ask you to select additional posts from the account you’re reporting so we have better context to evaluate your report.
 5.  We will include the text of the posts you reported in our follow-up emails and notifications to you. To opt-out of receiving this information, please uncheck the box next to **Updates about this report can show these posts**.
-6.  Once you’ve submitted your report, we’ll provide recommendations for additional actions you can take to improve your ‎\>x<‎ experience.
+6.  Once you’ve submitted your report, we’ll provide recommendations for additional actions you can take to improve your ‎\>x<‎‎ experience.
 
 ##### How to report specific content in a Moment
 
@@ -2683,7 +2683,7 @@ Learn how to [report posts for media](https://help.x.com/en/safety-and-security/
 2.  Click or tap the icon.
 3.  Click or tap **Report post**.
 4.  Choose the type of issue you’d like to report to us.
-5.  Once you’ve submitted your report, we’ll provide recommendations for actions you can take to improve your ‎\>x<‎ experience.
+5.  Once you’ve submitted your report, we’ll provide recommendations for actions you can take to improve your ‎\>x<‎‎ experience.
 
 ###### How to report Moment for violations:
 
@@ -2700,11 +2700,11 @@ Once you’ve identified the type of violation you need to report, follow the in
 1.  Chose one of the forms listed above.
 2.  Enter the Moment URL that you would like to report.
 3.  Provide us with up to 5 posts within the Moment that may be in violation.
-4.  Once you’ve submitted your report, we’ll provide recommendations for actions you can take to improve your ‎\>x<‎ experience.
+4.  Once you’ve submitted your report, we’ll provide recommendations for actions you can take to improve your ‎\>x<‎‎ experience.
 
-##### How to report a ‎\>x<‎ Space or person in a Space
+##### How to report a ‎\>x<‎‎ Space or person in a Space
 
-If you think a Space or someone in a Space violates the [‎\>x<‎ Rules and policies](https://help.x.com/en/rules-and-policies/x-rules), you can report them. Speakers and listeners can report a Space and any account in a Space.
+If you think a Space or someone in a Space violates the [‎\>x<‎‎ Rules and policies](https://help.x.com/en/rules-and-policies/x-rules), you can report them. Speakers and listeners can report a Space and any account in a Space.
 
 ###### How to report a Space for violations:
 
@@ -2722,7 +2722,7 @@ If you think a Space or someone in a Space violates the [‎\>x<‎ Rules and po
 
 ##### How to report a product
 
-If you think a product from a merchant on ‎\>x<‎ violates our [Shopping Policies,](https://help.x.com/en/rules-and-policies/help-twitter/en/rules-and-policies/shopping-policies.html) you can report them directly from your ‎\>x<‎ for iOS or Android App.
+If you think a product from a merchant on ‎\>x<‎‎ violates our [Shopping Policies,](https://help.x.com/en/rules-and-policies/help-twitter/en/rules-and-policies/shopping-policies.html) you can report them directly from your ‎\>x<‎‎ for iOS or Android App.
 
 ###### How to report a product from a Shop Spotlight :
 
@@ -2732,9 +2732,9 @@ If you think a product from a merchant on ‎\>x<‎ violates our [Shopping Poli
 4.  Select **Intellectual property violation** if you’re reporting a product for issues with [intellectual property rights.](https://help.x.com/en/rules-and-policies#intellectual-property) You’ll need to include the [product ID.](https://help.x.com/en/using-x/post-and-moment-url#productid) You can also submit an intellectual property violation directly [here](https://help.x.com/en/forms/ipi).
 5.  Select **Other violation** if you’re reporting a product for a different reason.
 
-###### How to report a product from a ‎\>x<‎ Shop:
+###### How to report a product from a ‎\>x<‎‎ Shop:
 
-1.  From the ‎\>x<‎ Shop, navigate to the product you wish to report.
+1.  From the ‎\>x<‎‎ Shop, navigate to the product you wish to report.
 2.  Long-press on the product tile until the report product button appears.
 3.  Select **Report product.**
 4.  Select **Intellectual property violation** if you’re reporting a product for issues with [intellectual property rights.](https://help.x.com/en/rules-and-policies#intellectual-property) You’ll need to include the [product ID.](https://help.x.com/en/using-x/post-and-moment-url#productid) You can also submit an intellectual property violation directly [here](https://help.x.com/en/forms/ipi).
@@ -2744,21 +2744,21 @@ If you think a product from a merchant on ‎\>x<‎ violates our [Shopping Poli
 
 The information below outlines the types of violations you can report to us through our Help Center.
 
-*   **Unauthorized trademark use:** Learn more about ‎\>x<‎’s [trademark policy](https://help.x.com/en/rules-and-policies/x-trademark-policy) and [file a report here](https://help.x.com/en/forms/ipi/trademark.html).
-*   **Unauthorized use of copyrighted materials:** Learn more about ‎\>x<‎’s [copyright policy](https://help.x.com/en/rules-and-policies/copyright-policy.html) and [file a report here](https://help.x.com/en/forms/ipi/dmca.html).
-*   **Sale or promotion of counterfeit goods:** Learn more about ‎\>x<‎’s [counterfeit goods policy](https://help.x.com/en/rules-and-policies/counterfeit-goods-policy.html) and [file a report here](https://help.x.com/en/forms/ipi/counterfeit.html).
+*   **Unauthorized trademark use:** Learn more about ‎\>x<‎‎’s [trademark policy](https://help.x.com/en/rules-and-policies/x-trademark-policy) and [file a report here](https://help.x.com/en/forms/ipi/trademark.html).
+*   **Unauthorized use of copyrighted materials:** Learn more about ‎\>x<‎‎’s [copyright policy](https://help.x.com/en/rules-and-policies/copyright-policy.html) and [file a report here](https://help.x.com/en/forms/ipi/dmca.html).
+*   **Sale or promotion of counterfeit goods:** Learn more about ‎\>x<‎‎’s [counterfeit goods policy](https://help.x.com/en/rules-and-policies/counterfeit-goods-policy.html) and [file a report here](https://help.x.com/en/forms/ipi/counterfeit.html).
 *   **Privacy policy towards children:** Our Services are not directed to persons under 13. If you become aware that your child has provided us with personal information without your consent, please contact us via our [privacy form](https://help.x.com/en/forms/privacy.html). Learn more about our policy towards children in our [Privacy Policy](https://x.com/en/privacy.html).
 *   **Child sexual exploitation:** Learn more about our [child sexual exploitation policy](https://help.x.com/en/rules-and-policies/child-safety) and [file a report here](https://help.x.com/en/forms/safety-and-sensitive-content/cse.html).
-*   **Pornography:** To report obscene or pornographic images being used in profile photos and/or header photos on ‎\>x<‎, follow our instructions on [reporting sensitive media](https://help.x.com/en/safety-and-security/sensitive-media.html).
+*   **Pornography:** To report obscene or pornographic images being used in profile photos and/or header photos on ‎\>x<‎‎, follow our instructions on [reporting sensitive media](https://help.x.com/en/safety-and-security/sensitive-media.html).
 *   **Impersonation of an individual or brand:** Learn more about our [impersonation policy](https://help.x.com/en/safety-and-security/report-x-impersonation) and [file a report here](https://help.x.com/en/forms/authenticity/impersonation.html).
-*   **Private information posted on ‎\>x<‎:** Learn more about our [private information policy](https://help.x.com/en/rules-and-policies/personal-information.html) and [file a report here](https://help.x.com/en/forms/privacy.html).
+*   **Private information posted on ‎\>x<‎‎:** Learn more about our [private information policy](https://help.x.com/en/rules-and-policies/personal-information.html) and [file a report here](https://help.x.com/en/forms/privacy.html).
 *   **Abusive behavior and violent threats:** Learn more about our [abusive behavior policy](https://help.x.com/en/rules-and-policies/abusive-behavior.html) and [file a report here](https://help.x.com/en/forms/safety-and-sensitive-content/abuse.html).
-*   **Spam and system abuse:** If you are experiencing a spam or malware issue that’s impacting your use of ‎\>x<‎, [file a report here](https://help.x.com/en/forms/authenticity/spam.html).
-*   **Violation of ‎\>x<‎ Ads policy:** Learn how to [recognize ‎\>x<‎ Ads](https://help.x.com/en/safety-and-security/reporting-x-ads) and the steps you can take to resolve issues without filing a report. [Report a ‎\>x<‎ Ad](https://help.x.com/en/forms/safety-and-sensitive-content/ads.html) that may be in violation of our policies.
+*   **Spam and system abuse:** If you are experiencing a spam or malware issue that’s impacting your use of ‎\>x<‎‎, [file a report here](https://help.x.com/en/forms/authenticity/spam.html).
+*   **Violation of ‎\>x<‎‎ Ads policy:** Learn how to [recognize ‎\>x<‎‎ Ads](https://help.x.com/en/safety-and-security/reporting-x-ads) and the steps you can take to resolve issues without filing a report. [Report a ‎\>x<‎‎ Ad](https://help.x.com/en/forms/safety-and-sensitive-content/ads.html) that may be in violation of our policies.
 
 ###### Note
 
-When reporting potential violations of the [‎\>x<‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) and [Terms of Service](https://x.com/tos) through the Help Center, you may be asked to allow us to share parts of your report with third parties, such as the affected account.
+When reporting potential violations of the [‎\>x<‎‎ Rules](https://help.x.com/en/rules-and-policies/x-rules) and [Terms of Service](https://x.com/tos) through the Help Center, you may be asked to allow us to share parts of your report with third parties, such as the affected account.
 
 ##### How to report on behalf of someone else
 
@@ -2766,14 +2766,14 @@ You can report violations on behalf of another person. Refer to the categories a
 
 ###### Response timeframe
 
-‎\>x<‎ acknowledges properly submitted reports within twenty-four hours. Although reports are typically resolved within a few days, resolution times vary and may take thirtydays to reach resolution based on factors that are often outside of ‎\>x<‎'s control, such as the need for user input and whether a user chooses to appeal.
+‎\>x<‎‎ acknowledges properly submitted reports within twenty-four hours. Although reports are typically resolved within a few days, resolution times vary and may take thirtydays to reach resolution based on factors that are often outside of ‎\>x<‎‎'s control, such as the need for user input and whether a user chooses to appeal.
 
 - - -
 
-About parental consent on ‎\>x<‎
-================================
+About parental consent on ‎\>x<‎‎
+=================================
 
-‎\>x<‎ requires people using our service to be 13 years of age or older. In some countries, the law requires a parent or guardian to give consent for people older than 13, but under the age of consent in their country, to use our service. If you do not meet our age requirements, we’ll lock your ‎\>x<‎ account and you’ll receive a notice from us letting you know that we need parental consent in order to re-activate it.
+‎\>x<‎‎ requires people using our service to be 13 years of age or older. In some countries, the law requires a parent or guardian to give consent for people older than 13, but under the age of consent in their country, to use our service. If you do not meet our age requirements, we’ll lock your ‎\>x<‎‎ account and you’ll receive a notice from us letting you know that we need parental consent in order to re-activate it.
 
 ##### Why is this happening?
 
@@ -2783,7 +2783,7 @@ To meet legal requirements for online services where you live, if you do not mee
 
 If you receive a parent consent notice for your account, and you otherwise meet the requirements to continue using our service, you’ll be prompted to have your parent or guardian fill out this [form](https://help.x.com/forms/parental_consent). We recommend completing the form as soon as possible, as it can take up to 60 days to process your request.
 
-We’ll notify you through ‎\>x<‎ when your account is up and running again.
+We’ll notify you through ‎\>x<‎‎ when your account is up and running again.
 
 ###### Note
 
@@ -2793,7 +2793,7 @@ When your account is eligible for restoration, you’ll have 30 days to complete
 
 We’ve aimed to make this as straightforward as possible for you. Here’s the rundown:
 
-*   We’ll notify you through ‎\>x<‎ that your account has been locked, and we’ll need a parent or guardian to give consent to re-activate your ‎\>x<‎ account.
+*   We’ll notify you through ‎\>x<‎‎ that your account has been locked, and we’ll need a parent or guardian to give consent to re-activate your ‎\>x<‎‎ account.
 *   Your parent or guardian fills out this [form](https://help.x.com/forms/parental_consent) –– note that we require proof of identification and guardianship. (Any supporting documentation you send to us will be kept confidential and deleted from our systems after we review them.)
 *   Should we need more information as we start the process, we’ll follow up with your parent or guardian.
 *   When you’re approved and cleared to get back into your account, we’ll let you know.
