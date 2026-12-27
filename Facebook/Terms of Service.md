@@ -672,12 +672,12 @@ Facebook is a community where people use their authentic identities. It's agains
 
 - - -
 
-Joint Facebook account or sharing a Facebook account with someone else
-======================================================================
+About joint or shared Facebook accounts
+=======================================
 
-We don't allow joint accounts. Additionally, you can only create an account for one Facebook account per email address.
+We don't allow joint Facebook accounts, where two or more people share one account. Additionally, you can only create one Facebook account per email address.
 
-As each account belongs to one person, we require everyone to use their authentic name on their account. This way, you always know who you're connecting with. Learn more about our [name policies](https://www.facebook.com/help/229715077154790?helpref=faq_content).
+As each Facebook account belongs to one person, we require everyone to use their authentic name on their account. This way, you always know who you're connecting with. Learn more about our [name policies](https://www.facebook.com/help/229715077154790?helpref=faq_content).
 
 - - -
 
