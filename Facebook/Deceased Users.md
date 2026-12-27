@@ -128,12 +128,12 @@ Learn more about what happens when [an account is deleted](https://www.facebook.
 
 - - -
 
-Ask a question about a deceased person's account on Facebook
-============================================================
+How to ask a question about a deceased person's account on Facebook
+===================================================================
 
 We can help with questions or requests from family members, including requests to remove their loved one's account. Learn more about what happens when [an account is removed](https://www.facebook.com/help/125338004213029?helpref=faq_content) from Facebook.
 
-If you'd like to submit a question or request regarding your loved one's account, please [contact us](https://www.facebook.com/help/contact/228813257197480).
+If you'd like to submit a question or request regarding your loved one's account, [contact us](https://www.facebook.com/help/contact/228813257197480).
 
 - - -
 
