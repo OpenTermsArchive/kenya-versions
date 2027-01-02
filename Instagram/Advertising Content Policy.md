@@ -2231,6 +2231,7 @@ Financial products and services that may require a license include but are not l
 For ads targeting the United States ads can’t
 
 *   Promote any investment products or opportunities, including in the context of educational or informational content, unless the advertiser is an accredited brokerage or licensed financial advisor verified through Meta’s financial services verification process.
+*   Promote any investment products or opportunities, including in the context of educational or informational content, unless the advertiser is an accredited brokerage or licensed financial advisor verified through Meta’s financial services verification process.
 
 *   Promote investment products or opportunities that suggest user interaction with the advertiser via on-platform or off-platform direct messaging services.
 
@@ -2419,7 +2420,7 @@ Meta defines online gambling and games as any product or service where anything 
 
 Overview
 
-To run ads that promote online gambling and gaming, advertisers will need to request authorization from Meta through the [Authorizations and Verifications tab in Meta Business Suite](https://business.facebook.com/latest/settings/authorizations_verifications) (MBS) and provide evidence that the gambling activities are appropriately licensed by a regulator or otherwise established as lawful in the territory they want to target. Additionally, Meta doesn’t allow targeting for online gambling and gaming ads to people under the age of 18.
+To run ads that promote online gambling and gaming, advertisers will need to request authorization from Meta through the [Authorizations and Verifications tab in Meta Business Suite](https://business.facebook.com/latest/settings/authorizations_verifications) (MBS) and provide evidence that the gambling activities are appropriately licensed by a regulator or otherwise established as lawful in the territory they want to target. Additionally, Meta doesn’t allow targeting for online gambling and gaming ads to people under the age of 18 and enables users to toggle off “gambling” in Ad Preferences in our [Account Center](https://accountscenter.facebook.com/ads/ad_topics).
 
 Advertisers must follow our [Community Standards](https://www.facebook.com/communitystandards/), in addition to our Advertising Standards.
 
@@ -2479,6 +2480,7 @@ Social Casino Games, Free to play Games
 
 Ads for social casino games, which are online games that simulate casino gambling (e.g., poker, slots, roulette etc.) where there is no opportunity to win money or money’s worth including content that indicates the opportunity to win coins of no monetary value. Ads are allowed in supported markets only if they are targeted to people 18 years or older. Social Casino and Free to Play ads are not permitted in the following countries:
 
+\]*   Australia
 *   Azerbaijan
 *   Bangladesh
 *   Cambodia
